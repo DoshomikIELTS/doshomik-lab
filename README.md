@@ -42,7 +42,10 @@ codebase.
    and get a Vercel preview.
 4. Submit the task on your [board](https://doshomikielts.com/dev/board) with the
    repo link, the PR link and the `*.vercel.app` demo link.
-5. A reviewer accepts it or asks for changes. Merge once accepted.
+5. A reviewer accepts it on the board, or reviews your pull request on GitHub.
+   **Connect GitHub on your board** once: when a program reviewer approves your
+   task's pull request on GitHub and you merge it, the task clears by itself.
+   Merging without an approval does not count.
 
 Task N unlocks when Task N−1 has been submitted. Accepted tasks raise your
 level: Recruit → Apprentice (2) → Builder (4) → Engineer (7) → Contributor (10).

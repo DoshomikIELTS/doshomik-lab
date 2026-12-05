@@ -60,7 +60,11 @@ Then:
    link and the `https://<something>.vercel.app` demo link. A video walkthrough
    (2 minutes max) is optional but helps reviewers.
 4. Answer review comments with new commits on the same branch, then resubmit.
-5. Merge once the task is accepted.
+5. Merge once the task is accepted, or once a program reviewer approves the
+   pull request on GitHub. If you have clicked **Connect GitHub** on your board,
+   an approved and merged pull request clears the task automatically (the board
+   checks GitHub when it loads, or click **Check GitHub now**). Use one pull
+   request per task, opened from your own GitHub account into your own repo.
 
 ## 4. Conventions (same as production)
 
