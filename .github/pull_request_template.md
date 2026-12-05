@@ -2,17 +2,28 @@
 
 Task # :  <!-- 1 to 10, with a link to the issue in DoshomikIELTS/doshomik-lab -->
 
+## Live demo (Vercel)
+
+<!-- Required. Paste the Vercel deployment URL for this PR. It must open and
+     work on a phone. PRs without a working link are not reviewed. -->
+
+**URL:** <!-- https://your-project-xxxx.vercel.app -->
+
 ## What I built
 
 <!-- A few lines in plain language. What can a learner do now? -->
 
-## How I tested it
+## Checks (all must pass)
 
-- [ ] `npm run lint`
-- [ ] `npm test`
-- [ ] `npm run build`
-- [ ] Checked the Vercel preview on a phone
-- [ ] Checked dark mode
+- [ ] `npm run lint` passes with no errors
+- [ ] `npm test` passes
+- [ ] `npm run build` succeeds
+- [ ] `npx tsc --noEmit` has no type errors
+- [ ] The Vercel link above opens and works
+- [ ] Works on a phone (375px wide) with no horizontal scroll
+- [ ] Works in both light and dark mode
+- [ ] No errors in the browser console
+- [ ] Keyboard navigation works and focus is visible
 
 ## Screenshots
 
