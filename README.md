@@ -10,7 +10,11 @@ the real platform yourself, and you are ready to work in the production
 codebase.
 
 - **The tasks:** the ten [issues in this repo](../../issues) (Task 1 to Task 10)
+- **Where you are going:** [the roadmap](docs/roadmap/README.md) (Month 0 → Month 3) and [skills by level](docs/roadmap/skills.md)
+- **What to learn for each task:** [the learning path](docs/learning-path/README.md), week by week
+- **How the real system is built:** [the system design handbook](docs/system-design/README.md)
 - **How to work:** [the developer guide](docs/guide/README.md)
+- **Everything in one place:** [docs index](docs/README.md) and [glossary](docs/glossary.md)
 - **The real system, for reference:** [DoshomikIELTS/intro](https://github.com/DoshomikIELTS/intro)
 - **Your board, submissions and reviews:** [doshomikielts.com/dev/board](https://doshomikielts.com/dev/board)
 

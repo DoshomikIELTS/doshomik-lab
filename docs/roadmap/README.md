@@ -1,0 +1,125 @@
+# Roadmap
+
+Where a student developer goes, from the first day to shipping in the
+production codebase.
+
+```mermaid
+flowchart LR
+  M0[Month 0<br/>Prerequisites] --> M1[Month 1<br/>Doshomik Lab<br/>10 tasks]
+  M1 --> M2[Month 2<br/>Production codebase<br/>guided issues]
+  M2 --> M3[Month 3<br/>Own a feature<br/>end to end]
+  M3 --> C[Core team]
+```
+
+| Stage | Goal | You finish with | Level |
+|---|---|---|---|
+| Month 0 (self-paced) | Fill gaps in the basics | The [prerequisite checklist](../learning-path/week-0-prerequisites.md) ticked | Recruit |
+| Month 1 | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
+| Month 2 | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
+| Month 3 | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
+
+## Month 1, week by week
+
+```mermaid
+flowchart LR
+  subgraph W1[Week 1 · Foundations]
+    T1[1 Design system] --> T2[2 App shell]
+  end
+  subgraph W2[Week 2 · Data and auth]
+    T3[3 Database and vocabulary] --> T4[4 Sign-in] --> T5[5 Route protection]
+  end
+  subgraph W3[Week 3 · Learning engine]
+    T6[6 API and services] --> T7[7 Flashcard study] --> T8[8 Vocabulary quiz]
+  end
+  subgraph W4[Week 4 · Progress and content]
+    T9[9 Progress dashboard] --> T10[10 Lessons and player]
+  end
+  T2 --> T3
+  T5 --> T6
+  T8 --> T9
+```
+
+| Week | Theme | Tasks | Milestone at the end of the week | Learning path |
+|---|---|---|---|---|
+| 1 | Foundations | 1, 2 | A themed, accessible, responsive shell live on Vercel | [Week 1](../learning-path/week-1-foundations.md) |
+| 2 | Data and auth | 3, 4, 5 | Real data from Postgres, Google sign-in, protected routes, first test suite | [Week 2](../learning-path/week-2-data-and-auth.md) |
+| 3 | Learning engine | 6, 7, 8 | A learner can study a set with flashcards and a quiz, and progress is saved | [Week 3](../learning-path/week-3-learning-engine.md) |
+| 4 | Progress and content | 9, 10 | Dashboard with XP, streaks and reviews; lessons and an exam player; architecture write-up | [Week 4](../learning-path/week-4-progress-and-content.md) |
+
+The days are a guide, not a deadline. Week 2 and Week 3 are the heaviest. If
+you fall behind, finish the acceptance criteria first and leave stretch goals
+for later.
+
+### Levels
+
+Accepted tasks raise your level on the [board](https://doshomikielts.com/dev/board):
+
+| Level | Accepted tasks | What it means |
+|---|---|---|
+| Recruit | 0 | You have joined and set up your lab |
+| Apprentice | 2 | You can build a themed, accessible UI |
+| Builder | 4 | You can connect a UI to a database and sign users in |
+| Engineer | 7 | You can design APIs, business rules and interactive study screens |
+| Contributor | 10 | You understand the whole system and get access to the production codebase |
+
+Task N unlocks once Task N−1 has been submitted, so you can start the next
+task while a review is pending. Fix review comments before you go two tasks
+ahead.
+
+### Weekly rhythm
+
+| Day | Do |
+|---|---|
+| Monday | Read the week's learning path and the task issue. Read the real system files listed in the issue. Write a short plan in a draft PR. |
+| Tuesday – Thursday | Build in small commits. Test as you go. Ask in the team channel after one hour of being stuck. |
+| Friday | Run `lint`, `test` and `build`, check the preview on a phone and in dark mode, fill in the PR template, submit on the board. |
+| Weekend | Review one other student's PR if you are a reviewer; otherwise read one [system design chapter](../system-design/README.md). |
+
+## After Month 1
+
+### Month 2: production codebase
+
+When you reach Contributor, a lead gives you access to the production
+repository and a first issue. Expect:
+
+- Issues labelled `good first issue`, then `help wanted`, picked with your mentor
+- The production workflow: `development` branch → CI → PR to `master` → deploy (see the real `AGENTS.md`)
+- A required `development_log.md` entry on every push
+- Reviews from a lead on every PR; you also start reviewing lab PRs
+
+Good first areas, in rising difficulty:
+
+1. Tests for an untested pure helper in `src/lib/`
+2. Accessibility fixes found with Lighthouse or a screen reader
+3. A content import (a vocabulary set, a grammar lesson)
+4. A small feature behind an existing page (a filter, an empty state)
+5. A new API route plus service plus tests
+
+### Month 3: own a feature
+
+You pick (or are given) one feature from the product roadmap and own it:
+
+1. Write a short design doc in `docs/features/<feature>.md` (purpose, architecture, database changes, API contract, risks)
+2. Get it reviewed by a lead before writing code
+3. Build it in small PRs, with tests and a migration if needed
+4. Ship it to production and watch it for a week
+5. Present it to the team in 10 minutes
+
+### Where the product is going
+
+The real platform is a modular monolith that grows module by module. Areas
+where student developers will be needed after Month 1:
+
+| Area | Examples |
+|---|---|
+| IELTS modules | Reading and listening question engines, writing submissions, speaking practice with Dot |
+| Learning engine | Better spaced repetition, adaptive study plans, readiness score |
+| Community | Posts, friends, public profiles, notifications |
+| Platform | Performance on low-end Android phones, observability, Redis-backed rate limiting, background jobs |
+| AI | Writing and speaking feedback (feedback only, never official band scores) |
+
+## More
+
+- [Skills by level](skills.md): the checklist of what you should be able to do at each level
+- [Learning path](../learning-path/README.md)
+- [System design handbook](../system-design/README.md)

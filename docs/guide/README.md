@@ -3,6 +3,9 @@
 Everything you need to finish the ten Doshomik Lab tasks. Read it once before
 Task 1 and come back when you get stuck.
 
+For what to study before each task, see the [learning path](../learning-path/README.md).
+For how the real system works, see the [system design handbook](../system-design/README.md).
+
 ## 1. Set up
 
 You need:
