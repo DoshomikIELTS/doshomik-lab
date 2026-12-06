@@ -31,6 +31,7 @@ read as "now build the thing you just investigated," not "follow these
 instructions blindly."
 
 - **Week by week, one page:** [weekly instructions](docs/weeks/README.md) — what to do this week, right now
+- **Issues, in order:** the three week trackers are [pinned to the top](../../issues), and every issue has a [milestone](../../milestones) for its week — see [finding the right issue](docs/weeks/README.md#finding-the-right-issue-in-order)
 - **Weeks 1–3, Audit & Feedback:** [the assessment phase](docs/weeks/README.md) — two weeks of product QA, then system research
 - **Weeks 4–7, Build:** the ten [Lab issues](../../issues) (Task 1 to Task 10, Month 1)
 - **Where you are going:** [the roadmap](docs/roadmap/README.md) (Month 0 → Month 3) and [skills by level](docs/roadmap/skills.md)

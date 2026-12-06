@@ -10,6 +10,21 @@ are intentionally closed until you reach them — see
 below. If you can't find an issue you expect, you're not meant to have it
 yet.
 
+## Finding the right issue, in order
+
+- The three week trackers ([#11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11),
+  [#12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12),
+  [#13](https://github.com/DoshomikIELTS/doshomik-lab/issues/13)) are
+  **pinned** to the top of the [issue list](https://github.com/DoshomikIELTS/doshomik-lab/issues),
+  Week 1 first, in that order — start from the top.
+- Every issue also has a **milestone** (Week 1, Week 2, Week 3, or Month 1
+  once it reopens): filter the issue list to just your current week with
+  `milestone:"Week 1 — Product QA"` (swap the title for your week), or pick
+  it from the [Milestones tab](https://github.com/DoshomikIELTS/doshomik-lab/milestones).
+- To browse the full list oldest-first, which is the same as week order,
+  use [this sorted view](https://github.com/DoshomikIELTS/doshomik-lab/issues?q=is%3Aopen+sort%3Acreated-asc) —
+  GitHub's default "Newest" sort shows them backwards.
+
 | Folder | Overall week | Phase | Goal |
 |---|---|---|---|
 | [`week-1/`](week-1/README.md) | 1 | Audit & Feedback | Product QA: explore the live site, file bug reports |
