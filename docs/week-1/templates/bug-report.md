@@ -1,14 +1,32 @@
 # Bug Report
 
-**Bug ID:** BUG-001
+> **How to use this:** copy this file once per genuine, reproducible bug —
+> don't reuse one file for several bugs. Save it in your own repo under
+> `reports/week-1/bugs/`, named `BUG-<issue#>-<n>.md` (e.g. `BUG-14-01.md`
+> for the first bug found while working issue #14). Reproduce it at least
+> twice and rule out expected behaviour before you write it up — quality
+> over quantity, no invented bugs to hit a quota.
 
-**Title:** <!-- Short description -->
+**Bug ID:** <!-- BUG-<issue#>-<n>, e.g. BUG-14-01 -->
 
-**Module:** <!-- Affected module/page/feature -->
+**Reported by:** <!-- your GitHub username -->
 
-**Severity:** Critical / High / Medium / Low
+**Area / Issue:** <!-- which Week 1 issue this came from, e.g. #14 Landing page — Mobile QA -->
 
-**Environment:** <!-- Browser, operating system and device -->
+**Title:** <!-- One line, specific enough to tell two bugs apart at a glance -->
+
+**Module:** <!-- Affected page/feature/component -->
+
+**Severity:** <!-- Critical / High / Medium / Low — see the table below -->
+
+| Severity | Meaning |
+|---|---|
+| Critical | Blocks a core flow entirely, or loses/corrupts user data |
+| High | A major feature is broken with no workaround |
+| Medium | Broken, but a workaround exists, or it's a secondary feature |
+| Low | Cosmetic, minor annoyance, edge case unlikely to affect most users |
+
+**Environment:** <!-- Browser + version, OS, device, viewport width if relevant -->
 
 **Steps to reproduce:**
 
@@ -21,10 +39,10 @@
 
 **Actual behaviour:** <!-- What happens instead? -->
 
-**Evidence:** <!-- Screenshot or screen recording -->
+**Evidence:** <!-- Link to a screenshot or screen recording, not pasted inline -->
 
-**Reproducibility:** Always / Sometimes / Once
+**Reproducibility:** Always / Sometimes / Once <!-- pick one -->
 
-**Suggested investigation:** <!-- What might be causing the issue? -->
+**Suggested investigation:** <!-- What might be causing it, and where in the product you'd start looking -->
 
-**Proposed solution:** <!-- If known, explain the possible fix. -->
+**Proposed solution:** <!-- If you have a concrete idea. Leave blank otherwise — a guess isn't required. -->

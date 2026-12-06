@@ -5,6 +5,11 @@ as a learner would, without looking at its source code yet (that's
 [Week 3](../week-3/README.md)). Your job is to understand the
 product and find real problems, not to hit a quota of bugs.
 
+**Status:** this week's tracker ([#11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11))
+and its 20 sub-issues are the only ones open right now. Week 2 and Week 3's
+issues are closed as "not planned" until this week is submitted and
+accepted - they get reopened then, not before, so don't start them early.
+
 ## The 10 areas, split by viewport across 2 developers
 
 Ten core-journey areas, each tested separately on mobile and desktop — 20
@@ -17,18 +22,26 @@ mobile, 5 desktop), not 10 of the same one. **kzmdsamir** and
 [issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)
 says who has which one.
 
-| # | Area | Paths |
+The table is ordered **easiest to most complex** — work through it top to
+bottom instead of jumping around. Static/view-only pages and single-step
+forms come first; multi-step, stateful and timed flows (quizzes, practice
+sets, mock tests) come last, once you've already built up context on
+shared components and auth state from the earlier areas. Each issue's
+title is tagged `[Step N/10]` with this same number, so the order is
+visible straight from the GitHub issue list without opening anything.
+
+| Step | Area | Paths |
 |---|---|---|
 | 1 | Landing page | `/` |
 | 2 | Register & email verification | `/register`, `/verify-email` |
 | 3 | Login & password recovery | `/login`, `/forgot-password`, `/reset-password` |
 | 4 | Dashboard | `/dashboard` |
 | 5 | Vocabulary | `/vocabulary`, `/vocabulary/[setId]` |
-| 6 | Flashcards & study | `/flashcards`, `/flashcards/[id]`, `/study/flashcards` |
-| 7 | Vocabulary quiz | `/study/vocab-quiz` |
-| 8 | Fundamentals (grammar & vocabulary lessons) | `/fundamentals`, `/fundamentals/grammar`, `/fundamentals/vocabulary` |
-| 9 | Mock tests | `/mock-tests`, `/mock-tests/[mockId]` |
-| 10 | Practice | `/practice`, `/practice/[setId]` |
+| 6 | Fundamentals (grammar & vocabulary lessons) | `/fundamentals`, `/fundamentals/grammar`, `/fundamentals/vocabulary` |
+| 7 | Flashcards & study | `/flashcards`, `/flashcards/[id]`, `/study/flashcards` |
+| 8 | Vocabulary quiz | `/study/vocab-quiz` |
+| 9 | Practice | `/practice`, `/practice/[setId]` |
+| 10 | Mock tests | `/mock-tests`, `/mock-tests/[mockId]` |
 
 Each area gets its own mobile-view issue and desktop-view issue, assigned
 to whichever of you doesn't have the other one for that area — see the
