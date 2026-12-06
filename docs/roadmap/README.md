@@ -21,7 +21,7 @@ calendar date.
 | Stage | Goal | You finish with | Level |
 |---|---|---|---|
 | Month 0 (self-paced) | Fill gaps in the basics | The [prerequisite checklist](../learning-path/week-0-prerequisites.md) ticked | Recruit |
-| Assessment phase (Weeks 1–3 — Observe) | Understand the real product and one real system component before touching code | Two product assessments with bug reports, and a technical system assessment — see [the assessment phase](../assessment/README.md) | Recruit |
+| Assessment phase (Weeks 1–3 — Observe) | Understand the real product and one real system component before touching code | Two product assessments with bug reports, and a technical system assessment — see [the assessment phase](../weeks/README.md) | Recruit |
 | Month 1 (4 weeks — Build) | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
 | Month 2 (Contribute, supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
 | Month 3 (Contribute, owned) | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
@@ -30,14 +30,14 @@ calendar date.
 
 Before anyone opens Task 1, two weeks of product QA against the live site,
 then a week of system research with read-only repo access — see
-[the assessment phase](../assessment/README.md) for the full assignments
+[the assessment phase](../weeks/README.md) for the full assignments
 and deliverable templates.
 
 | Week | Focus | Deliverable | Guide |
 |---|---|---|---|
-| 1 | Product QA on the live site, 20 issues split by viewport | A product assessment report and bug reports | [Week 1](../assessment/week-1-product-qa.md) |
-| 2 | Product QA, second batch, another 20 issues | A product assessment report and bug reports | [Week 2](../assessment/week-2-product-qa.md) |
-| 3 | System research on one assigned component | A technical system assessment and an implementation proposal | [Week 3](../assessment/week-3-system-research.md) |
+| 1 | Product QA on the live site, 20 issues split by viewport | A product assessment report and bug reports | [Week 1](../weeks/week-1/README.md) |
+| 2 | Product QA, second batch, another 20 issues | A product assessment report and bug reports | [Week 2](../weeks/week-2/README.md) |
+| 3 | System research on one assigned component | A technical system assessment and an implementation proposal | [Week 3](../weeks/week-3/README.md) |
 
 See [developer assignment](../team/developer-assignment.md) for how
 Weeks 1–2's 40 issues split between 2 developers by viewport, and how

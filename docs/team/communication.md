@@ -46,7 +46,7 @@ onward (Doshomik Lab and beyond).
 
 Keep individual assessment reports (Weeks 1–2) in their own GitHub
 repositories or the board, not posted publicly in `#bug-reports` — see
-[the assessment phase](../assessment/README.md#submitting). Don't make
+[the assessment phase](../weeks/README.md#submitting). Don't make
 developers compete publicly over bug counts.
 
 ## How each channel is meant to be used

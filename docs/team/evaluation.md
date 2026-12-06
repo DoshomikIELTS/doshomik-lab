@@ -6,7 +6,7 @@ a real issue in Month 2 with a mentor, and a real subsystem in Month 3.
 
 ## Weeks 1–3: Observe
 
-The [assessment phase](../assessment/README.md) uses a different rubric
+The [assessment phase](../weeks/README.md) uses a different rubric
 from Month 1 — it isn't measuring code, so don't force code-shaped
 criteria onto it.
 

@@ -27,11 +27,11 @@ functionality, usability and overall experience, just like a real learner
 would — 20 areas of the site, 10 each week, each tested on both mobile and
 desktop.
 
-Between the two of you, this is split **by viewport, not by area**:
-Developer A owns every mobile-view issue across both weeks, Developer B
-owns every desktop-view issue — so you'll each build real depth on one
-viewport, and you'll compare notes with each other on every area, not just
-your own.
+Between the two of you, this is split **by viewport, not by area**: for
+every area, one of you tests mobile and the other tests desktop — never
+both — but who gets which viewport alternates area by area, so you each
+end up with a genuine mix of both, not twenty of the same one. You'll
+compare notes with each other on every area, not just your own.
 
 Your activities will include:
 

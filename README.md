@@ -29,8 +29,8 @@ already used the real feature you're about to rebuild and seen some of the
 engineering problems behind it — so the Lab tasks read as "now build the
 thing you just investigated," not "follow these instructions blindly."
 
-- **Week by week, one page:** [weekly instructions](docs/weekly-instructions.md) — what to do this week, right now
-- **Weeks 1–3, Observe:** [the assessment phase](docs/assessment/README.md) — two weeks of product QA, then system research
+- **Week by week, one page:** [weekly instructions](docs/weeks/README.md) — what to do this week, right now
+- **Weeks 1–3, Observe:** [the assessment phase](docs/weeks/README.md) — two weeks of product QA, then system research
 - **Month 1, Build:** the ten [Lab issues](../../issues) (Task 1 to Task 10)
 - **Where you are going:** [the roadmap](docs/roadmap/README.md) (Month 0 → Month 3) and [skills by level](docs/roadmap/skills.md)
 - **What to learn for each Lab task:** [the learning path](docs/learning-path/README.md), week by week
@@ -51,11 +51,11 @@ system research:
 
 | Week | Assignment | Deliverable |
 |---|---|---|
-| 1 | [Product QA](docs/assessment/week-1-product-qa.md) ([issue #11](../../issues/11), 20 sub-issues) — use the real site, find and document real bugs and usability issues | A product assessment report and your bug reports |
-| 2 | [Product QA, second batch](docs/assessment/week-2-product-qa.md) ([issue #12](../../issues/12), 20 sub-issues) — the rest of the site | A product assessment report and your bug reports |
-| 3 | [System research](docs/assessment/week-3-system-research.md) ([issue #13](../../issues/13)) — read-only access to one real component, trace its architecture and data flow | A technical system assessment and an implementation proposal for a bug you found in Weeks 1–2 |
+| 1 | [Product QA](docs/weeks/week-1/README.md) ([issue #11](../../issues/11), 20 sub-issues) — use the real site, find and document real bugs and usability issues | A product assessment report and your bug reports |
+| 2 | [Product QA, second batch](docs/weeks/week-2/README.md) ([issue #12](../../issues/12), 20 sub-issues) — the rest of the site | A product assessment report and your bug reports |
+| 3 | [System research](docs/weeks/week-3/README.md) ([issue #13](../../issues/13)) — read-only access to one real component, trace its architecture and data flow | A technical system assessment and an implementation proposal for a bug you found in Weeks 1–2 |
 
-See [the assessment phase](docs/assessment/README.md) for the full
+See [the assessment phase](docs/weeks/README.md) for the full
 assignments, templates and what reviewers look for. Once this phase is
 done, Month 1 — Doshomik Lab — begins.
 

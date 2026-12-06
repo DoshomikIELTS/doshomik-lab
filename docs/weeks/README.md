@@ -1,0 +1,93 @@
+# Weeks
+
+One folder per week — the whole programme, in order. Each folder's
+`README.md` is the short version: what to do this week, right now. For the
+full story behind the structure see [the roadmap](../roadmap/README.md).
+
+**Only the current week's issues are open.** Task issues for later weeks
+are intentionally closed until you reach them — see
+["Why issues are closed, not deleted"](#why-issues-are-closed-not-deleted)
+below. If you can't find an issue you expect, you're not meant to have it
+yet.
+
+| Folder | Phase | Goal |
+|---|---|---|
+| [`week-1/`](week-1/README.md) | Assessment — Observe | Product QA: explore the live site, file bug reports |
+| [`week-2/`](week-2/README.md) | Assessment — Observe | Product QA, second batch: the rest of the site |
+| [`week-3/`](week-3/README.md) | Assessment — Observe | System research: one real component, read-only |
+| [`lab-week-1/`](lab-week-1/README.md) | Month 1 — Build | Understand & Build: design system, app shell |
+| [`lab-week-2/`](lab-week-2/README.md) | Month 1 — Build | Data & Security: database, sign-in, route protection |
+| [`lab-week-3/`](lab-week-3/README.md) | Month 1 — Build | Application Logic: API, flashcards, quiz |
+| [`lab-week-4/`](lab-week-4/README.md) | Month 1 — Build | Product Integration: dashboard, lessons, practice player |
+| [`templates/`](templates/) | Assessment | Copy-paste templates: bug report, product assessment, technical system assessment |
+
+## Assessment phase (Weeks 1–3)
+
+### Week 1 — Product QA
+
+- Read [issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11) and your 10 linked sub-issues. Who tests mobile vs. desktop alternates area by area — see the issue for which one is yours this time.
+- Explore [doshomikielts.com](https://doshomikielts.com) like a real learner. No code of your own yet.
+- File a [bug report](templates/bug-report.md) for every genuine, reproducible issue.
+- Fill in the [product assessment report](templates/product-assessment-report.md) as you go.
+- End of week: keep your reports in your own repo, link them on [your board](https://doshomikielts.com/dev/board).
+
+Full detail: [`week-1/README.md`](week-1/README.md).
+
+### Week 2 — Product QA, second batch
+
+- Read [issue #12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12) and your 10 linked sub-issues (viewports alternate again this week — check which one is yours per area).
+- Same method, ten different areas: community, profile, settings, notifications and more.
+- Watch for a bug that's actually the same root cause as something you saw in Week 1.
+- End of week: reports in your own repo, linked on your board.
+
+Full detail: [`week-2/README.md`](week-2/README.md).
+
+### Week 3 — System research
+
+- Read [issue #13](https://github.com/DoshomikIELTS/doshomik-lab/issues/13).
+- Your lead assigns you one real component. Read-only access to the public reference repo ([`DoshomikIELTS/intro`](https://github.com/DoshomikIELTS/intro)) and the [system design handbook](../system-design/README.md) — never the real production codebase.
+- Fill in the [technical system assessment](templates/technical-system-assessment.md).
+- Pick one Weeks 1–2 bug in your component and investigate a root cause and a possible fix.
+- End of week: report in your own repo, linked on your board. Once this is accepted, Month 1 opens.
+
+Full detail: [`week-3/README.md`](week-3/README.md).
+
+## Month 1 — Doshomik Lab (Weeks 1–4 of the Lab)
+
+Opens once all three assessment weeks are accepted. Create your own copy
+of this repo (see [the main README](../../README.md#how-it-works-in-one-minute))
+if you haven't already, then build in it, one pull request per task.
+
+| Lab week | Tasks |
+|---|---|
+| [`lab-week-1/`](lab-week-1/README.md) | [1](https://github.com/DoshomikIELTS/doshomik-lab/issues/1) Design system, [2](https://github.com/DoshomikIELTS/doshomik-lab/issues/2) App shell |
+| [`lab-week-2/`](lab-week-2/README.md) | [3](https://github.com/DoshomikIELTS/doshomik-lab/issues/3) Database and vocabulary, [4](https://github.com/DoshomikIELTS/doshomik-lab/issues/4) Sign-in, [5](https://github.com/DoshomikIELTS/doshomik-lab/issues/5) Route protection |
+| [`lab-week-3/`](lab-week-3/README.md) | [6](https://github.com/DoshomikIELTS/doshomik-lab/issues/6) API and services, [7](https://github.com/DoshomikIELTS/doshomik-lab/issues/7) Flashcard study, [8](https://github.com/DoshomikIELTS/doshomik-lab/issues/8) Vocabulary quiz |
+| [`lab-week-4/`](lab-week-4/README.md) | [9](https://github.com/DoshomikIELTS/doshomik-lab/issues/9) Progress dashboard, [10](https://github.com/DoshomikIELTS/doshomik-lab/issues/10) Lessons and practice player |
+
+Full detail: [the developer guide](../guide/README.md) and
+[the learning path](../learning-path/README.md).
+
+## Submitting
+
+Keep your reports in your own repo (or wherever your board submission
+points to) rather than posting bug counts publicly on the central
+`doshomik-lab` issues — this isn't a competition, and a quiet, well
+documented report is worth more than a loud one. Link your reports from
+[your board](https://doshomikielts.com/dev/board) the same way you'll link
+a PR and demo for every Lab task later.
+
+## Evaluation
+
+See [the evaluation framework](../team/evaluation.md#weeks-13-observe) for
+how leads score the assessment weeks — it isn't the same rubric used for
+Doshomik Lab.
+
+## Why issues are closed, not deleted
+
+Tasks 1–10 (Month 1) are closed right now, not missing — they open the
+same week they become relevant, so the issue list only ever shows what you
+should be looking at. Nothing is deleted or lost; a lead reopens each one
+when its week starts. If you're curious what's coming, this page already
+tells you — reading ahead is fine, starting early is not: the point of the
+assessment phase is to understand the product and system before you build.

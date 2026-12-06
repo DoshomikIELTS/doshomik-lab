@@ -3,31 +3,30 @@
 Don't hand out ten separate tasks on day one and let everyone disappear into
 their own repo. Start with shared ground, then let people spread out.
 
-## Weeks 1–2 (product QA): split by viewport, not by area
+## Weeks 1–2 (product QA): split by viewport, alternating area by area
 
 With 2 developers, Weeks 1–2 run as 40 granular GitHub issues (10 areas ×
 mobile/desktop × 2 weeks) — see [issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)
 and [#12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12). Split
 by **viewport, not by area**, so nobody ends up owning both views of the
-same page — that defeats the point of having two people look:
-
-| Developer | Owns | Count |
-|---|---|---|
-| Developer A | Every Mobile-view issue, both weeks | 20 |
-| Developer B | Every Desktop-view issue, both weeks | 20 |
+same page — that defeats the point of having two people look. But don't
+fix it so one developer always gets mobile and the other always gets
+desktop either: **who gets which viewport alternates area by area**, so
+each developer ends the two weeks with 20 issues, a genuine mix of both
+viewports (10 mobile, 10 desktop), not 20 of the same one. The checklist
+on #11 and #12 lists who has which issue for each area.
 
 If a third developer joins, don't add a third viewport (there isn't one) —
-instead split one of the two viewports in half by area, or have them
-shadow-test the other's reports as a second pair of eyes before anything
-is filed. Hold one joint discussion at the end of each week where both
-developers present their findings (`#weekly-showcase`): this is also how
-each one learns what the other viewport looked like, since they never
-tested it themselves.
+instead split one area's two issues between two people and have the third
+shadow-test both as a second pair of eyes before anything is filed. Hold
+one joint discussion at the end of each week where both developers present
+their findings (`#weekly-showcase`): this is also how each one learns what
+the other found on the viewport they didn't personally test that area on.
 
 ## Week 3 (system research): one component each
 
 Assign one real system component per developer (see
-[Week 3: system research](../assessment/week-3-system-research.md)) —
+[Week 3: system research](../weeks/week-3/README.md)) —
 ideally the component closest to the areas they personally tested in
 Weeks 1–2, since they already have context on it. Then rotate or assign a
 second component if time allows.
