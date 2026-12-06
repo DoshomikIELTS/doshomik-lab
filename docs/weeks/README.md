@@ -10,18 +10,18 @@ are intentionally closed until you reach them — see
 below. If you can't find an issue you expect, you're not meant to have it
 yet.
 
-| Folder | Phase | Goal |
-|---|---|---|
-| [`week-1/`](week-1/README.md) | Assessment — Observe | Product QA: explore the live site, file bug reports |
-| [`week-2/`](week-2/README.md) | Assessment — Observe | Product QA, second batch: the rest of the site |
-| [`week-3/`](week-3/README.md) | Assessment — Observe | System research: one real component, read-only |
-| [`lab-week-1/`](lab-week-1/README.md) | Month 1 — Build | Understand & Build: design system, app shell |
-| [`lab-week-2/`](lab-week-2/README.md) | Month 1 — Build | Data & Security: database, sign-in, route protection |
-| [`lab-week-3/`](lab-week-3/README.md) | Month 1 — Build | Application Logic: API, flashcards, quiz |
-| [`lab-week-4/`](lab-week-4/README.md) | Month 1 — Build | Product Integration: dashboard, lessons, practice player |
-| [`templates/`](templates/) | Assessment | Copy-paste templates: bug report, product assessment, technical system assessment |
+| Folder | Overall week | Phase | Goal |
+|---|---|---|---|
+| [`week-1/`](week-1/README.md) | 1 | Audit & Feedback | Product QA: explore the live site, file bug reports |
+| [`week-2/`](week-2/README.md) | 2 | Audit & Feedback | Product QA, second batch: the rest of the site |
+| [`week-3/`](week-3/README.md) | 3 | Audit & Feedback | System research: one real component, read-only |
+| [`lab-week-1/`](lab-week-1/README.md) | 4 | Build (Month 1) | Understand & Build: design system, app shell |
+| [`lab-week-2/`](lab-week-2/README.md) | 5 | Build (Month 1) | Data & Security: database, sign-in, route protection |
+| [`lab-week-3/`](lab-week-3/README.md) | 6 | Build (Month 1) | Application Logic: API, flashcards, quiz |
+| [`lab-week-4/`](lab-week-4/README.md) | 7 | Build (Month 1) | Product Integration: dashboard, lessons, practice player |
+| [`templates/`](templates/) | — | Audit & Feedback | Copy-paste templates: bug report, product assessment, technical system assessment |
 
-## Assessment phase (Weeks 1–3)
+## Weeks 1–3: Audit & Feedback
 
 ### Week 1 — Product QA
 
@@ -52,7 +52,7 @@ Full detail: [`week-2/README.md`](week-2/README.md).
 
 Full detail: [`week-3/README.md`](week-3/README.md).
 
-## Month 1 — Doshomik Lab (Weeks 1–4 of the Lab)
+## Weeks 4–7: Build (Doshomik Lab, Month 1)
 
 Opens once all three assessment weeks are accepted. Create your own copy
 of this repo (see [the main README](../../README.md#how-it-works-in-one-minute))

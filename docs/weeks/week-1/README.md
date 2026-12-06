@@ -2,7 +2,7 @@
 
 A black-box assessment. Use [doshomikielts.com](https://doshomikielts.com)
 as a learner would, without looking at its source code yet (that's
-[Week 3](week-3-system-research.md)). Your job is to understand the
+[Week 3](../week-3/README.md)). Your job is to understand the
 product and find real problems, not to hit a quota of bugs.
 
 ## The 10 areas, split by viewport across 2 developers
@@ -55,7 +55,7 @@ Two things, kept separate on purpose — they test different skills.
 ### 1. Bug reports
 
 One per genuine, reproducible issue, using
-[the bug report template](templates/bug-report.md). Do not invent bugs to
+[the bug report template](../templates/bug-report.md). Do not invent bugs to
 fill a quota: one well-documented real issue is worth more than ten
 superficial observations, and a module that's genuinely solid is a valid
 finding too.
@@ -63,7 +63,7 @@ finding too.
 ### 2. Product assessment report
 
 Everything that isn't a reproducible bug but is still worth flagging, using
-[the product assessment template](templates/product-assessment-report.md):
+[the product assessment template](../templates/product-assessment-report.md):
 usability problems, accessibility problems, performance concerns, missing
 feedback or loading states, inconsistent experiences, and feature ideas.
 This half of the assignment is what tells a reviewer whether you're
@@ -80,5 +80,5 @@ thinking about the product, not just testing for crashes.
 
 ## Submission
 
-Follow [the assessment phase's submission guidance](README.md#submitting):
+Follow [the assessment phase's submission guidance](../README.md#submitting):
 reports live in your own repo, linked from your board.

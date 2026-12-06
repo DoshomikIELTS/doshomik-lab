@@ -21,9 +21,9 @@ calendar date.
 | Stage | Goal | You finish with | Level |
 |---|---|---|---|
 | Month 0 (self-paced) | Fill gaps in the basics | The [prerequisite checklist](../learning-path/week-0-prerequisites.md) ticked | Recruit |
-| Assessment phase (Weeks 1–3 — Observe) | Understand the real product and one real system component before touching code | Two product assessments with bug reports, and a technical system assessment — see [the assessment phase](../weeks/README.md) | Recruit |
-| Month 1 (4 weeks — Build) | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
-| Month 2 (Contribute, supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
+| Assessment phase (Weeks 1–3 — Audit & Feedback) | Understand the real product and one real system component before touching code | Two product assessments with bug reports, and a technical system assessment — see [the assessment phase](../weeks/README.md) | Recruit |
+| Month 1 (Weeks 4–7 — Build) | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
+| Month 2 (Week 8+ — Contribute, supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
 | Month 3 (Contribute, owned) | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
 
 ## Assessment phase (Weeks 1–3): Observe

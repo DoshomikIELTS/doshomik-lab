@@ -1,6 +1,6 @@
 # Week 2: Product QA, second batch
 
-The same method as [Week 1](week-1-product-qa.md), applied to the ten
+The same method as [Week 1](../week-1/README.md), applied to the ten
 areas Week 1 didn't cover: community, personalisation, identity and
 support surfaces. These get less traffic than the core learner journey,
 which is exactly why they're more likely to have unnoticed problems.
@@ -39,8 +39,8 @@ a stronger signal of where the actual root cause lives.
 
 Same two deliverables as Week 1, now covering this week's ten areas:
 
-1. **Bug reports** — [the bug report template](templates/bug-report.md), one per genuine issue.
-2. **Product assessment report** — [the template](templates/product-assessment-report.md), covering usability, accessibility, performance, missing feedback states, inconsistency, and feature ideas for these areas.
+1. **Bug reports** — [the bug report template](../templates/bug-report.md), one per genuine issue.
+2. **Product assessment report** — [the template](../templates/product-assessment-report.md), covering usability, accessibility, performance, missing feedback states, inconsistency, and feature ideas for these areas.
 
 ## Review questions
 
@@ -52,7 +52,7 @@ Same two deliverables as Week 1, now covering this week's ten areas:
 
 ## Submission
 
-Follow [the assessment phase's submission guidance](README.md#submitting):
+Follow [the assessment phase's submission guidance](../README.md#submitting):
 reports live in your own repo, linked from your board. Once Weeks 1 and 2
-are both accepted, [Week 3: System research](week-3-system-research.md)
+are both accepted, [Week 3: System research](../week-3/README.md)
 begins.

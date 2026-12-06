@@ -6,9 +6,9 @@ a real issue in Month 2 with a mentor, and a real subsystem in Month 3.
 
 ## Weeks 1–3: Observe
 
-The [assessment phase](../weeks/README.md) uses a different rubric
-from Month 1 — it isn't measuring code, so don't force code-shaped
-criteria onto it.
+The Audit & Feedback weeks (the [assessment phase](../weeks/README.md))
+use a different rubric from Month 1 — it isn't measuring code, so don't
+force code-shaped criteria onto it.
 
 | Evaluation area | Weight |
 |---|---|
