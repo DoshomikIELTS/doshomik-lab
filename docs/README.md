@@ -1,45 +1,53 @@
 # Doshomik Lab docs
 
-Everything a new student developer needs to rebuild Doshomik IELTS in Month 1
-and to understand the real system well enough to work on it in Month 2.
+Everything a new student developer needs for the ~7 weeks before
+production access (Weeks 1–3 Audit & Feedback, Weeks 4–7 build your own
+Lab) and to understand the real system well enough to work on it after.
 
 ## Start here
 
-Read these in order on your first day:
+Read these in order on your first day, then come back to **1** every
+single day after that:
 
-1. [The program README](../README.md): what Month 1 is (Observe, then Build) and how tasks are submitted
-2. [Weeks](weeks/README.md): one folder per week, what to do this week, right now — start here every day
-3. [The roadmap](roadmap/README.md): where you are going, week by week, and after Month 1
-4. [The learning path](learning-path/README.md): what to learn before and during each Lab task
-5. [The developer guide](guide/README.md): set-up, workflow, conventions and definition of done
+1. [Weeks](weeks/README.md) — one folder per week, what to do right now. This is your daily entry point.
+2. [The program README](../README.md) — the whole shape of the programme, in one page.
+3. [The roadmap](roadmap/README.md) — the big picture: stages, levels, weekly rhythm, what comes after Week 7.
+4. [The learning path](learning-path/README.md) — what to learn before and during each Lab task.
+5. [The developer guide](guide/README.md) — set-up, workflow, conventions, definition of done.
 
-Then skim the [system design handbook](system-design/README.md) once. You do
-not need to understand all of it on day one. Come back to the chapter that
-matches your current task.
+Then skim the [system design handbook](system-design/README.md) once. You
+do not need to understand all of it on day one. Come back to the chapter
+that matches your current task.
 
 ## Map of this folder
 
+**For every developer:**
+
 | Folder | What it is | When to read it |
 |---|---|---|
-| [`weeks/`](weeks/README.md) | One folder per week — Weeks 1–3 (Observe: product QA, then system research), Lab Weeks 1–4 (Build) — each with that week's instructions | Every week, as your first read |
-| [`roadmap/`](roadmap/README.md) | The Month 0 → Month 3 plan, week-by-week milestones and the skills you need for each level | Day one, then at the start of every week |
-| [`learning-path/`](learning-path/README.md) | Week-by-week study plan: concepts, reading order, self-checks and common mistakes for every task | Before you start each Lab task |
+| [`weeks/`](weeks/README.md) | One folder per week (`week-1`..`week-3`, `lab-week-1`..`lab-week-4`) — the exact issue, what to read, what to submit, this week | Every day — this is the one you keep open |
+| [`roadmap/`](roadmap/README.md) | The big picture: stages Month 0 → Month 3, levels, weekly rhythm, what happens after Week 7 | Day one, then whenever you want the overview |
+| [`learning-path/`](learning-path/README.md) | Week-by-week study plan for the Lab: concepts, reading order, self-checks and common mistakes | Before you start each Lab task |
 | [`system-design/`](system-design/README.md) | How Doshomik IELTS is built: layers, data model, auth, request lifecycle, learning engine, content, deployment, decisions | While building, and before Task 10's architecture write-up |
 | [`guide/`](guide/README.md) | How to work: set-up, branches, PRs, conventions | Whenever you open a PR |
-| [`team/`](team/README.md) | For leads: communication, developer assignment and the evaluation framework | Before inviting developers, and every week after |
 | [`glossary.md`](glossary.md) | Words used across the program and the codebase | When a word is unfamiliar |
+
+**For program leads** — not needed to do the work, only to run the program:
+
+| Folder | What it is |
+|---|---|
+| [`team/`](team/README.md) | Communication structure, how to split work across 2–3 developers, the evaluation framework, the day-one announcement, and the component-learning template for Month 2 |
 
 ## How the pieces fit
 
 ```mermaid
 flowchart LR
-  R[Roadmap<br/>where am I going?] --> O[Assessment<br/>Observe the real product and system]
-  O --> L[Learning path<br/>what do I learn this week?]
-  L --> T[Task issue<br/>what do I build?]
-  T --> S[System design<br/>how does the real system do it?]
-  S --> P[Your PR<br/>your own version]
+  W[Weeks<br/>what do I do right now?] --> T[Issue<br/>what do I build or investigate?]
+  T --> L[Learning path / system design<br/>what do I need to know first?]
+  L --> P[Your PR or report<br/>your own version]
   P --> B[Board review<br/>doshomikielts.com/dev/board]
-  B -->|accepted| L
+  B -->|accepted| W
+  R[Roadmap<br/>where is this all going?] -.-> W
 ```
 
 ## The one rule

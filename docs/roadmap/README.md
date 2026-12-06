@@ -26,63 +26,29 @@ calendar date.
 | Month 2 (Week 8+ — Contribute, supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
 | Month 3 (Contribute, owned) | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
 
-## Assessment phase (Weeks 1–3): Observe
+## Weeks 1–7, day by day
 
-Before anyone opens Task 1, two weeks of product QA against the live site,
-then a week of system research with read-only repo access — see
-[the assessment phase](../weeks/README.md) for the full assignments
-and deliverable templates.
+This page is the big picture. For what to actually do each week — the
+exact issue, what to read first, what to submit — see
+[`docs/weeks/`](../weeks/README.md): one folder per week (`week-1`,
+`week-2`, `week-3`, then `lab-week-1` through `lab-week-4`), in order.
+[Developer assignment](../team/developer-assignment.md) covers how
+Weeks 1–2's 40 issues split between 2 developers and how Week 3's
+components and the Lab's first tasks get assigned.
 
-| Week | Focus | Deliverable | Guide |
-|---|---|---|---|
-| 1 | Product QA on the live site, 20 issues split by viewport | A product assessment report and bug reports | [Week 1](../weeks/week-1/README.md) |
-| 2 | Product QA, second batch, another 20 issues | A product assessment report and bug reports | [Week 2](../weeks/week-2/README.md) |
-| 3 | System research on one assigned component | A technical system assessment and an implementation proposal | [Week 3](../weeks/week-3/README.md) |
+## Weekly rhythm
 
-See [developer assignment](../team/developer-assignment.md) for how
-Weeks 1–2's 40 issues split between 2 developers by viewport, and how
-Week 3's components get assigned.
+How to pace each type of week — what the issue tells you to build is one
+thing, when to do which part of it is another:
 
-## Month 1 (4 weeks): Build (Doshomik Lab)
+| Day | Audit & Feedback (Weeks 1–3) | Build (Weeks 4–7) |
+|---|---|---|
+| Monday | Read the week's assessment assignment. Weeks 1–2: start testing your assigned viewport. Week 3: read your assigned component's entry point files. | Read the week's learning path and the task issue. Read the real system files it lists. Write a short plan in a draft PR. |
+| Tue – Thu | Test, investigate and take notes daily — log bugs as you find them, not all at once at the end. Ask in the team channel after one hour stuck. | Build in small commits. Test as you go. Ask in the team channel after one hour stuck. |
+| Friday | Finish the report, present findings in the weekly discussion, submit on the board. | Run `lint`, `test` and `build`, check the preview on a phone and in dark mode, fill in the PR template, submit on the board. |
+| Weekend | Read one [system design chapter](../system-design/README.md) relevant to your assigned area. | Review one other student's PR if you're a reviewer; otherwise read one [system design chapter](../system-design/README.md). |
 
-Once the assessment phase is done, the ten Lab tasks, over a full month.
-
-```mermaid
-flowchart LR
-  subgraph W1[Week 1 · Understand & Build]
-    T1[1 Design system] --> T2[2 App shell]
-  end
-  subgraph W2[Week 2 · Data & Security]
-    T3[3 Database and vocabulary] --> T4[4 Sign-in] --> T5[5 Route protection]
-  end
-  subgraph W3[Week 3 · Application Logic]
-    T6[6 API and services] --> T7[7 Flashcard study] --> T8[8 Vocabulary quiz]
-  end
-  subgraph W4[Week 4 · Product Integration]
-    T9[9 Progress dashboard] --> T10[10 Lessons and player]
-  end
-  T2 --> T3
-  T5 --> T6
-  T8 --> T9
-```
-
-| Week | Phase | Tasks | Milestone at the end of the week | Learning path |
-|---|---|---|---|---|
-| 1 | Understand & Build | 1, 2 | A themed, accessible, responsive shell live on Vercel | [Week 1](../learning-path/week-1-foundations.md) |
-| 2 | Data & Security | 3, 4, 5 | Real data from Postgres, Google sign-in, protected routes, first test suite | [Week 2](../learning-path/week-2-data-and-auth.md) |
-| 3 | Application Logic | 6, 7, 8 | A learner can study a set with flashcards and a quiz, and progress is saved | [Week 3](../learning-path/week-3-learning-engine.md) |
-| 4 | Product Integration | 9, 10 | Dashboard with XP, streaks and reviews; lessons and an exam player; architecture write-up | [Week 4](../learning-path/week-4-progress-and-content.md) |
-
-The days are a guide, not a deadline. Week 2 and Week 3 are the heaviest. If
-you fall behind, finish the acceptance criteria first and leave stretch
-goals for later. These are weekly learning targets, not ten equally sized
-tasks — sign-in, the API layer and the practice player are considerably
-more demanding than the others, so working at different speeds across a
-team is expected, not a problem to fix. See
-[developer assignment](../team/developer-assignment.md) for how to run this
-across 2–3 developers.
-
-### Levels
+## Levels
 
 Accepted tasks raise your level on the [board](https://doshomikielts.com/dev/board):
 
@@ -97,24 +63,6 @@ Accepted tasks raise your level on the [board](https://doshomikielts.com/dev/boa
 Task N unlocks once Task N−1 has been submitted, so you can start the next
 task while a review is pending. Fix review comments before you go two tasks
 ahead.
-
-### Observe weekly rhythm
-
-| Day | Do |
-|---|---|
-| Monday | Read the week's assessment assignment. For Weeks 1–2, start testing your assigned viewport against the live site; for Week 3, read your assigned component's entry point files. |
-| Tuesday – Thursday | Test, investigate and take notes daily. Log bugs and observations as you find them, not all at once at the end. Ask in the team channel after one hour of being stuck. |
-| Friday | Finish the report (bug reports, or the technical system assessment), present findings in the weekly discussion, submit on the board. |
-| Weekend | Read one [system design chapter](../system-design/README.md) relevant to your assigned area. |
-
-### Lab weekly rhythm
-
-| Day | Do |
-|---|---|
-| Monday | Read the week's learning path and the task issue. Read the real system files listed in the issue. Write a short plan in a draft PR. |
-| Tuesday – Thursday | Build in small commits. Test as you go. Ask in the team channel after one hour of being stuck. |
-| Friday | Run `lint`, `test` and `build`, check the preview on a phone and in dark mode, fill in the PR template, submit on the board. |
-| Weekend | Review one other student's PR if you are a reviewer; otherwise read one [system design chapter](../system-design/README.md). |
 
 ## After Month 1
 
