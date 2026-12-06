@@ -4,7 +4,7 @@ Tasks 1 and 2. By Friday your lab looks like Doshomik, works in both themes,
 and has the navigation every page will use.
 
 System design chapter for this week:
-[07 Frontend architecture](../system-design/07-frontend-architecture.md).
+[07 Frontend architecture](../../system-design/07-frontend-architecture.md).
 
 ---
 
@@ -127,10 +127,10 @@ System design chapter for this week:
 
 ---
 
-## End of week 1 checklist
+## End of week 4 checklist
 
 - [ ] Both tasks submitted on the board
 - [ ] Lighthouse accessibility ≥ 95 on `/`
-- [ ] You can explain the [Apprentice skills](../roadmap/skills.md#apprentice-tasks-12-accepted)
+- [ ] You can explain the [Apprentice skills](../../roadmap/skills.md#apprentice-tasks-12-accepted)
 
-Next: [Week 5: data and auth](week-5-data-and-auth.md).
+Next: [Week 5: data and auth](../week-5/learning-path.md).

@@ -5,7 +5,8 @@ in the assessment weeks too, not just the ten Doshomik Lab tasks),
 conventions and definition of done. Read it once on day one and come back
 when you get stuck.
 
-For what to study before each task, see the [learning path](../learning-path/README.md).
+For what to study before each Lab task, see that week's own
+`learning-path.md` in [its folder](../weeks/README.md).
 For how the real system works, see the [system design handbook](../system-design/README.md).
 
 ## 1. Set up
@@ -158,3 +159,41 @@ fine. Reviewers check that you understand your code, not that it matches ours.
 - Stuck for an hour: ask in the team channel with what you tried.
 - A task is unclear: comment on its issue in this repo.
 - Review feedback you disagree with: reply on your PR and explain why.
+
+## 7. How to study, for Doshomik Lab tasks
+
+Each Lab week's `learning-path.md` (in its `docs/weeks/week-N/` folder)
+lays out what to learn before the task, docs worth reading, the real-system
+files that explain the idea, a build order, a self-check, common mistakes
+and stretch goals. How to actually use it:
+
+1. **Concept before code.** Spend the first hour of a task on "Learn first".
+   Write down, in your own words, what each concept is for.
+2. **Read the real system second.** Open the files listed in the issue. Find
+   the one idea that matters (a token, a hook, a state machine). Close the tab.
+3. **Build in thin slices.** Get the smallest version working end to end,
+   deploy it, then add details. A working ugly version beats a beautiful
+   half version.
+4. **Test the logic, check the UI.** Pure functions get unit tests. Screens
+   get checked by hand on a phone, with the keyboard and in dark mode.
+5. **Explain it.** Fill in "What I learned" in the PR template. If you cannot
+   explain a line, rewrite it until you can.
+
+### Free resources used throughout
+
+| Topic | Resource |
+|---|---|
+| Web basics | [MDN Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development) |
+| JavaScript | [javascript.info](https://javascript.info/) |
+| TypeScript | [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) |
+| React | [react.dev Learn](https://react.dev/learn) |
+| Next.js | [Next.js docs (App Router)](https://nextjs.org/docs/app) and the [Next.js Learn course](https://nextjs.org/learn) |
+| Tailwind v4 | [tailwindcss.com/docs](https://tailwindcss.com/docs) |
+| Prisma | [Prisma docs](https://www.prisma.io/docs) |
+| PostgreSQL | [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html) |
+| Better Auth | [better-auth.com/docs](https://www.better-auth.com/docs) |
+| Zod | [zod.dev](https://zod.dev/) |
+| Vitest | [vitest.dev/guide](https://vitest.dev/guide/) |
+| Accessibility | [web.dev Learn Accessibility](https://web.dev/learn/accessibility) and [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) |
+| Security | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) |
+| Git | [Pro Git book](https://git-scm.com/book/en/v2) |

@@ -17,7 +17,7 @@ Build functional features, manage state and implement business logic.
 
 ## Before you start
 
-Read [the learning path for this week](../../learning-path/week-6-learning-engine.md).
+Read [the learning path for this week](learning-path.md).
 Task 6 is the backbone every later screen calls into — get its state
 machine right before building on top of it.
 

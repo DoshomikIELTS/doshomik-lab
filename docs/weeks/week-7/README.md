@@ -18,7 +18,7 @@ architecture.
 
 ## Before you start
 
-Read [the learning path for this week](../../learning-path/week-7-progress-and-content.md).
+Read [the learning path for this week](learning-path.md).
 Task 10 ends with `docs/ARCHITECTURE.md` in your own lab — start thinking
 about that write-up while you build, not after.
 

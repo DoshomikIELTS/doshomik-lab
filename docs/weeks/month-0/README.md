@@ -117,5 +117,5 @@ Product principles to keep in mind for every task:
 
 ## Ready?
 
-When the [Recruit checklist](../roadmap/skills.md#recruit-before-task-1) is
-ticked, start [Week 4](week-4-foundations.md).
+When the [Recruit checklist](../../roadmap/skills.md#recruit-before-task-1) is
+ticked, start [Week 4](../week-4/learning-path.md).

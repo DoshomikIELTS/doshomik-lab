@@ -25,16 +25,28 @@ yet.
   use [this sorted view](https://github.com/DoshomikIELTS/doshomik-lab/issues?q=is%3Aopen+sort%3Acreated-asc) —
   GitHub's default "Newest" sort shows them backwards.
 
-| Folder | Overall week | Phase | Goal |
-|---|---|---|---|
-| [`week-1/`](week-1/README.md) | 1 | Audit & Feedback | Product QA: explore the live site, file bug reports |
-| [`week-2/`](week-2/README.md) | 2 | Audit & Feedback | Product QA, second batch: the rest of the site |
-| [`week-3/`](week-3/README.md) | 3 | Audit & Feedback | System research: one real component, read-only |
-| [`week-4/`](week-4/README.md) | 4 | Build (Month 1) | Understand & Build: design system, app shell |
-| [`week-5/`](week-5/README.md) | 5 | Build (Month 1) | Data & Security: database, sign-in, route protection |
-| [`week-6/`](week-6/README.md) | 6 | Build (Month 1) | Application Logic: API, flashcards, quiz |
-| [`week-7/`](week-7/README.md) | 7 | Build (Month 1) | Product Integration: dashboard, lessons, practice player |
-| [`templates/`](templates/) | — | Audit & Feedback | Copy-paste templates: bug report, product assessment, technical system assessment |
+Each week's folder holds everything that week needs and nothing else does
+— the issue to open, what to read, what to submit — so you never have to
+jump to a different top-level folder to finish it.
+
+| Folder | Overall week | Phase | Goal | Also contains |
+|---|---|---|---|---|
+| [`month-0/`](month-0/README.md) | — (self-paced, before Week 1) | Prerequisites | Fill gaps in the basics | — |
+| [`week-1/`](week-1/README.md) | 1 | Audit & Feedback | Product QA: explore the live site, file bug reports | — |
+| [`week-2/`](week-2/README.md) | 2 | Audit & Feedback | Product QA, second batch: the rest of the site | — |
+| [`week-3/`](week-3/README.md) | 3 | Audit & Feedback | System research: one real component, read-only | — |
+| [`week-4/`](week-4/README.md) | 4 | Build (Month 1) | Understand & Build: design system, app shell | `learning-path.md` |
+| [`week-5/`](week-5/README.md) | 5 | Build (Month 1) | Data & Security: database, sign-in, route protection | `learning-path.md` |
+| [`week-6/`](week-6/README.md) | 6 | Build (Month 1) | Application Logic: API, flashcards, quiz | `learning-path.md` |
+| [`week-7/`](week-7/README.md) | 7 | Build (Month 1) | Product Integration: dashboard, lessons, practice player | `learning-path.md` |
+| [`templates/`](templates/) | — (used by Weeks 1–3) | Audit & Feedback | Shared copy-paste templates: bug report, product assessment, technical system assessment | — |
+
+Each `week-4`..`week-7` folder's `learning-path.md` is the concept-first
+study guide for that week specifically — what to learn before the task,
+official docs worth reading, the real-system files that explain the idea,
+a suggested build order, a self-check, common mistakes and stretch goals.
+It used to live in a separate top-level `learning-path/` folder; it's here
+now so a week's folder is the one place with everything for that week.
 
 ## Weeks 1–3: Audit & Feedback
 
@@ -80,8 +92,28 @@ if you haven't already, then build in it, one pull request per task.
 | [`week-6/`](week-6/README.md) | [6](https://github.com/DoshomikIELTS/doshomik-lab/issues/6) API and services, [7](https://github.com/DoshomikIELTS/doshomik-lab/issues/7) Flashcard study, [8](https://github.com/DoshomikIELTS/doshomik-lab/issues/8) Vocabulary quiz |
 | [`week-7/`](week-7/README.md) | [9](https://github.com/DoshomikIELTS/doshomik-lab/issues/9) Progress dashboard, [10](https://github.com/DoshomikIELTS/doshomik-lab/issues/10) Lessons and practice player |
 
-Full detail: [the developer guide](../guide/README.md) and
-[the learning path](../learning-path/README.md).
+What each task needs from earlier ones:
+
+```mermaid
+flowchart TD
+  T1[1 Design system] --> T2[2 App shell]
+  T2 --> T3[3 Database and vocabulary]
+  T3 --> T4[4 Sign-in]
+  T4 --> T5[5 Route protection]
+  T3 --> T6[6 API and services]
+  T5 --> T6
+  T6 --> T7[7 Flashcard study]
+  T6 --> T8[8 Vocabulary quiz]
+  T7 --> T9[9 Progress dashboard]
+  T8 --> T9
+  T1 --> T10[10 Lessons and player]
+  T5 --> T10
+  T9 --> T10
+```
+
+Full detail: each week's own `learning-path.md` (linked in the table
+above), and [the developer guide](../guide/README.md) for set-up,
+workflow and conventions.
 
 ## Submitting
 

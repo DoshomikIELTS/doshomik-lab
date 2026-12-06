@@ -19,7 +19,7 @@ design and deployment — by building the shell every later task sits on.
 
 ## Before you start
 
-Read [the learning path for this week](../../learning-path/week-4-foundations.md)
+Read [the learning path for this week](learning-path.md)
 first — concepts, reading order and self-checks, in that order, before you
 write code. Set up your own `doshomik-lab` copy per
 [the developer guide](../../guide/README.md#1-set-up) if you haven't yet.

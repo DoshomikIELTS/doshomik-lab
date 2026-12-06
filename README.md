@@ -20,7 +20,7 @@ too, in three stages, roughly 6–7 weeks before any production access:
 
 | Weeks | Stage | What you do |
 |---|---|---|
-| **1–3** | **Audit & Feedback** (Observe) | Use, test and investigate the real **product and system** at [doshomikielts.com](https://doshomikielts.com) No code of your own, and no access to the real codebase yet. |
+| **1–3** | **Audit & Feedback** (Observe) | Use, test and investigate the real **product and system** at [doshomikielts.com](https://doshomikielts.com). No code of your own, and no access to the real codebase yet. |
 | **4–7** | **Build your own Lab** (Doshomik Lab, Month 1) | Rebuild a small version of what you just investigated, in your own repo, task by task. |
 | **8+** | **Work in the real system** (Contribute) | Supervised, then owned, work in the real production codebase. |
 
@@ -30,12 +30,12 @@ and seen some of the engineering problems behind it — so the Lab tasks
 read as "now build the thing you just investigated," not "follow these
 instructions blindly."
 
-- **Week by week, one page:** [weekly instructions](docs/weeks/README.md) — what to do this week, right now
+- **Week by week, one folder each:** [`docs/weeks/`](docs/weeks/README.md) — everything that week needs, what to do right now
 - **Issues, in order:** the three week trackers are [pinned to the top](../../issues), and every issue has a [milestone](../../milestones) for its week — see [finding the right issue](docs/weeks/README.md#finding-the-right-issue-in-order)
 - **Weeks 1–3, Audit & Feedback:** [the assessment phase](docs/weeks/README.md) — two weeks of product QA, then system research
 - **Weeks 4–7, Build:** the ten [Lab issues](../../issues) (Task 1 to Task 10, Month 1)
 - **Where you are going:** [the roadmap](docs/roadmap/README.md) (Month 0 → Month 3) and [skills by level](docs/roadmap/skills.md)
-- **What to learn for each Lab task:** [the learning path](docs/learning-path/README.md), week by week
+- **What to learn for each Lab task:** that week's own `learning-path.md`, inside [its folder in `docs/weeks/`](docs/weeks/README.md)
 - **How the real system is built:** [the system design handbook](docs/system-design/README.md)
 - **How to work:** [the developer guide](docs/guide/README.md)
 - **For program leads:** [team docs](docs/team/README.md) — communication, assignment and evaluation

@@ -9,11 +9,10 @@ Lab) and to understand the real system well enough to work on it after.
 Read these in order on your first day, then come back to **1** every
 single day after that:
 
-1. [Weeks](weeks/README.md) — one folder per week, what to do right now. This is your daily entry point.
+1. [Weeks](weeks/README.md) — one folder per week, everything that week needs, what to do right now. This is your daily entry point. Each Lab week's folder has its own `learning-path.md` for what to study before that task.
 2. [The program README](../README.md) — the whole shape of the programme, in one page.
 3. [The roadmap](roadmap/README.md) — the big picture: stages, levels, weekly rhythm, what comes after Week 7.
-4. [The learning path](learning-path/README.md) — what to learn before and during each Lab task.
-5. [The developer guide](guide/README.md) — set-up, workflow, conventions, definition of done.
+4. [The developer guide](guide/README.md) — set-up, workflow, conventions, definition of done, how to study.
 
 Then skim the [system design handbook](system-design/README.md) once. You
 do not need to understand all of it on day one. Come back to the chapter
@@ -25,11 +24,10 @@ that matches your current task.
 
 | Folder | What it is | When to read it |
 |---|---|---|
-| [`weeks/`](weeks/README.md) | One folder per week (`week-1`..`week-7`) — the exact issue, what to read, what to submit, this week | Every day — this is the one you keep open |
+| [`weeks/`](weeks/README.md) | One folder per week (`month-0`, `week-1`..`week-7`) — the exact issue, what to read, what to submit, this week. Lab weeks (`week-4`..`week-7`) each include their own `learning-path.md`: concepts, reading order, self-checks and common mistakes for that week | Every day — this is the one you keep open |
 | [`roadmap/`](roadmap/README.md) | The big picture: stages Month 0 → Month 3, levels, weekly rhythm, what happens after Week 7 | Day one, then whenever you want the overview |
-| [`learning-path/`](learning-path/README.md) | Week-by-week study plan for the Lab: concepts, reading order, self-checks and common mistakes | Before you start each Lab task |
 | [`system-design/`](system-design/README.md) | How Doshomik IELTS is built: layers, data model, auth, request lifecycle, learning engine, content, deployment, decisions | While building, and before Task 10's architecture write-up |
-| [`guide/`](guide/README.md) | How to work: set-up, branches, PRs, conventions | Whenever you open a PR |
+| [`guide/`](guide/README.md) | How to work: set-up, branches, PRs, conventions, how to study | Whenever you open a PR |
 | [`glossary.md`](glossary.md) | Words used across the program and the codebase | When a word is unfamiliar |
 
 **For program leads** — not needed to do the work, only to run the program:
