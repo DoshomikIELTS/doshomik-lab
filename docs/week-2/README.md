@@ -9,9 +9,12 @@ which is exactly why they're more likely to have unnoticed problems.
 
 Ten areas, each tested separately on mobile and desktop — 20 sub-issues
 under [the Week 2 tracker](https://github.com/DoshomikIELTS/doshomik-lab/issues/12).
-Same split as Week 1: **Developer A owns every Mobile issue, Developer B
-owns every Desktop issue** (10 each), so each developer ends the two weeks
-with 20 issues total — all Mobile, or all Desktop.
+Same rule as Week 1: split by viewport, alternating area by area, so
+nobody owns both views of the same area and nobody is stuck on one
+viewport the whole time. **kzmdsamir** and **mdmonjurulislam2071** each
+get 10 more issues here (20 total across both weeks) — the checklist on
+[issue #12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12)
+says who has which one.
 
 | # | Area | Paths |
 |---|---|---|

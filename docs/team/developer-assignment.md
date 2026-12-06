@@ -38,8 +38,8 @@ implementation independently:
 
 | Developer | Initial ownership |
 |---|---|
-| Developer A | Tasks 1–2: own implementation |
-| Developer B | Tasks 1–2: own implementation |
+| kzmdsamir | Tasks 1–2: own implementation |
+| mdmonjurulislam2071 | Tasks 1–2: own implementation |
 | Developer C (if joining) | Tasks 1–2: own implementation |
 
 They can research and discuss together, but each one implements and

@@ -9,9 +9,13 @@ product and find real problems, not to hit a quota of bugs.
 
 Ten core-journey areas, each tested separately on mobile and desktop — 20
 sub-issues under [the Week 1 tracker](https://github.com/DoshomikIELTS/doshomik-lab/issues/11).
-Split by **viewport, not by area**: **Developer A owns every Mobile
-issue, Developer B owns every Desktop issue** (10 each), so nobody ends up
-owning both views of the same area.
+Split by **viewport, not by area**, so nobody ends up owning both views
+of the same area — but who gets which viewport **alternates area by
+area**, so each developer ends the week with a genuine mix of both (5
+mobile, 5 desktop), not 10 of the same one. **kzmdsamir** and
+**mdmonjurulislam2071** each get 10 issues; the checklist on
+[issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)
+says who has which one.
 
 | # | Area | Paths |
 |---|---|---|
@@ -26,12 +30,12 @@ owning both views of the same area.
 | 9 | Mock tests | `/mock-tests`, `/mock-tests/[mockId]` |
 | 10 | Practice | `/practice`, `/practice/[setId]` |
 
-Each area gets its own mobile-view issue (Developer A) and desktop-view
-issue (Developer B) — see the checklist on
-[issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11) for
-the exact issue numbers. Compare notes with your teammate on an area once
-you're both done with it — a bug that looks mobile-only or desktop-only
-sometimes isn't.
+Each area gets its own mobile-view issue and desktop-view issue, assigned
+to whichever of you doesn't have the other one for that area — see the
+checklist on [issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)
+for the exact issue numbers and names. Compare notes with your teammate
+on an area once you're both done with it — a bug that looks mobile-only
+or desktop-only sometimes isn't.
 
 ## Assignments
 
