@@ -30,10 +30,10 @@ yet.
 | [`week-1/`](week-1/README.md) | 1 | Audit & Feedback | Product QA: explore the live site, file bug reports |
 | [`week-2/`](week-2/README.md) | 2 | Audit & Feedback | Product QA, second batch: the rest of the site |
 | [`week-3/`](week-3/README.md) | 3 | Audit & Feedback | System research: one real component, read-only |
-| [`lab-week-1/`](lab-week-1/README.md) | 4 | Build (Month 1) | Understand & Build: design system, app shell |
-| [`lab-week-2/`](lab-week-2/README.md) | 5 | Build (Month 1) | Data & Security: database, sign-in, route protection |
-| [`lab-week-3/`](lab-week-3/README.md) | 6 | Build (Month 1) | Application Logic: API, flashcards, quiz |
-| [`lab-week-4/`](lab-week-4/README.md) | 7 | Build (Month 1) | Product Integration: dashboard, lessons, practice player |
+| [`week-4/`](week-4/README.md) | 4 | Build (Month 1) | Understand & Build: design system, app shell |
+| [`week-5/`](week-5/README.md) | 5 | Build (Month 1) | Data & Security: database, sign-in, route protection |
+| [`week-6/`](week-6/README.md) | 6 | Build (Month 1) | Application Logic: API, flashcards, quiz |
+| [`week-7/`](week-7/README.md) | 7 | Build (Month 1) | Product Integration: dashboard, lessons, practice player |
 | [`templates/`](templates/) | — | Audit & Feedback | Copy-paste templates: bug report, product assessment, technical system assessment |
 
 ## Weeks 1–3: Audit & Feedback
@@ -73,12 +73,12 @@ Opens once all three assessment weeks are accepted. Create your own copy
 of this repo (see [the main README](../../README.md#how-it-works-in-one-minute))
 if you haven't already, then build in it, one pull request per task.
 
-| Lab week | Tasks |
+| Week | Tasks |
 |---|---|
-| [`lab-week-1/`](lab-week-1/README.md) | [1](https://github.com/DoshomikIELTS/doshomik-lab/issues/1) Design system, [2](https://github.com/DoshomikIELTS/doshomik-lab/issues/2) App shell |
-| [`lab-week-2/`](lab-week-2/README.md) | [3](https://github.com/DoshomikIELTS/doshomik-lab/issues/3) Database and vocabulary, [4](https://github.com/DoshomikIELTS/doshomik-lab/issues/4) Sign-in, [5](https://github.com/DoshomikIELTS/doshomik-lab/issues/5) Route protection |
-| [`lab-week-3/`](lab-week-3/README.md) | [6](https://github.com/DoshomikIELTS/doshomik-lab/issues/6) API and services, [7](https://github.com/DoshomikIELTS/doshomik-lab/issues/7) Flashcard study, [8](https://github.com/DoshomikIELTS/doshomik-lab/issues/8) Vocabulary quiz |
-| [`lab-week-4/`](lab-week-4/README.md) | [9](https://github.com/DoshomikIELTS/doshomik-lab/issues/9) Progress dashboard, [10](https://github.com/DoshomikIELTS/doshomik-lab/issues/10) Lessons and practice player |
+| [`week-4/`](week-4/README.md) | [1](https://github.com/DoshomikIELTS/doshomik-lab/issues/1) Design system, [2](https://github.com/DoshomikIELTS/doshomik-lab/issues/2) App shell |
+| [`week-5/`](week-5/README.md) | [3](https://github.com/DoshomikIELTS/doshomik-lab/issues/3) Database and vocabulary, [4](https://github.com/DoshomikIELTS/doshomik-lab/issues/4) Sign-in, [5](https://github.com/DoshomikIELTS/doshomik-lab/issues/5) Route protection |
+| [`week-6/`](week-6/README.md) | [6](https://github.com/DoshomikIELTS/doshomik-lab/issues/6) API and services, [7](https://github.com/DoshomikIELTS/doshomik-lab/issues/7) Flashcard study, [8](https://github.com/DoshomikIELTS/doshomik-lab/issues/8) Vocabulary quiz |
+| [`week-7/`](week-7/README.md) | [9](https://github.com/DoshomikIELTS/doshomik-lab/issues/9) Progress dashboard, [10](https://github.com/DoshomikIELTS/doshomik-lab/issues/10) Lessons and practice player |
 
 Full detail: [the developer guide](../guide/README.md) and
 [the learning path](../learning-path/README.md).

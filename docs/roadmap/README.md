@@ -31,7 +31,7 @@ calendar date.
 This page is the big picture. For what to actually do each week — the
 exact issue, what to read first, what to submit — see
 [`docs/weeks/`](../weeks/README.md): one folder per week (`week-1`,
-`week-2`, `week-3`, then `lab-week-1` through `lab-week-4`), in order.
+`week-2` .. `week-7`), in order.
 [Developer assignment](../team/developer-assignment.md) covers how
 Weeks 1–2's 40 issues split between 2 developers and how Week 3's
 components and the Lab's first tasks get assigned.

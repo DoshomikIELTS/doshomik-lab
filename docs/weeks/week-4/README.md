@@ -1,4 +1,4 @@
-# Lab Week 1 — Understand & Build
+# Week 4 — Understand & Build (Doshomik Lab, Lab Week 1)
 
 Month 1's first week. Opens once the assessment phase (Weeks 1–3) is
 accepted — until then [Task 1](https://github.com/DoshomikIELTS/doshomik-lab/issues/1)

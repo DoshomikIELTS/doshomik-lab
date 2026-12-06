@@ -1,6 +1,6 @@
-# Lab Week 4 — Product Integration
+# Week 7 — Product Integration (Doshomik Lab, Lab Week 4)
 
-Opens once Lab Week 3 is submitted. Until then, Tasks 9–10 are closed, not
+Opens once Week 6 is submitted. Until then, Tasks 9–10 are closed, not
 missing — a lead reopens each one when its week starts. Final week of
 Month 1.
 

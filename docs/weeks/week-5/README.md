@@ -1,6 +1,6 @@
-# Lab Week 2 — Data & Security
+# Week 5 — Data & Security (Doshomik Lab, Lab Week 2)
 
-Opens once Lab Week 1 is submitted. Until then, Tasks 3–5 are closed, not
+Opens once Week 4 is submitted. Until then, Tasks 3–5 are closed, not
 missing — a lead reopens each one when its week starts.
 
 ## Goal

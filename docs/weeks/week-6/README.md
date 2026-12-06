@@ -1,6 +1,6 @@
-# Lab Week 3 — Application Logic
+# Week 6 — Application Logic (Doshomik Lab, Lab Week 3)
 
-Opens once Lab Week 2 is submitted. Until then, Tasks 6–8 are closed, not
+Opens once Week 5 is submitted. Until then, Tasks 6–8 are closed, not
 missing — a lead reopens each one when its week starts.
 
 ## Goal

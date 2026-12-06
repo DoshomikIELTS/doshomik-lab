@@ -25,7 +25,7 @@ that matches your current task.
 
 | Folder | What it is | When to read it |
 |---|---|---|
-| [`weeks/`](weeks/README.md) | One folder per week (`week-1`..`week-3`, `lab-week-1`..`lab-week-4`) — the exact issue, what to read, what to submit, this week | Every day — this is the one you keep open |
+| [`weeks/`](weeks/README.md) | One folder per week (`week-1`..`week-7`) — the exact issue, what to read, what to submit, this week | Every day — this is the one you keep open |
 | [`roadmap/`](roadmap/README.md) | The big picture: stages Month 0 → Month 3, levels, weekly rhythm, what happens after Week 7 | Day one, then whenever you want the overview |
 | [`learning-path/`](learning-path/README.md) | Week-by-week study plan for the Lab: concepts, reading order, self-checks and common mistakes | Before you start each Lab task |
 | [`system-design/`](system-design/README.md) | How Doshomik IELTS is built: layers, data model, auth, request lifecycle, learning engine, content, deployment, decisions | While building, and before Task 10's architecture write-up |
