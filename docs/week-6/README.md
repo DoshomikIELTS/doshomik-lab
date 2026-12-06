@@ -25,4 +25,4 @@ machine right before building on top of it.
 
 One PR per task, into your own `main`. Milestone at the end of the week: a
 learner can study a set with flashcards and a quiz, and progress is saved.
-See [the developer guide](../../guide/README.md#3-the-development-cycle).
+See [the developer guide](../guide/README.md#3-the-development-cycle).

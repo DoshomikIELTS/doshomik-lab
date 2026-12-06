@@ -27,10 +27,10 @@ about that write-up while you build, not after.
 One PR per task, into your own `main`. Milestone at the end of the week:
 dashboard with XP, streaks and reviews; lessons and an exam player;
 architecture write-up. See
-[the developer guide](../../guide/README.md#3-the-development-cycle).
+[the developer guide](../guide/README.md#3-the-development-cycle).
 
 ## Done with Month 1
 
 When all ten tasks are accepted you reach **Contributor**: a lead gives you
 access to the production codebase and your first real issue. See
-[the roadmap](../../roadmap/README.md#after-month-1).
+[the roadmap](../roadmap/README.md#after-month-1).

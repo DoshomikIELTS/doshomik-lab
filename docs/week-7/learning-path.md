@@ -5,9 +5,9 @@ can read lessons and take an exam-style test, and you have written down how
 your whole system works.
 
 System design chapters for this week:
-[05 Learning engine](../../system-design/05-learning-engine.md),
-[06 Content and practice player](../../system-design/06-content-and-practice-player.md)
-and [09 Design decisions](../../system-design/09-design-decisions.md).
+[05 Learning engine](../system-design/05-learning-engine.md),
+[06 Content and practice player](../system-design/06-content-and-practice-player.md)
+and [09 Design decisions](../system-design/09-design-decisions.md).
 
 ---
 
@@ -133,6 +133,6 @@ and [09 Design decisions](../../system-design/09-design-decisions.md).
 
 - [ ] All 10 tasks accepted: you are a **Contributor**
 - [ ] Your lab's `docs/ARCHITECTURE.md` explains your system to a stranger
-- [ ] You can explain the [Contributor skills](../../roadmap/skills.md#contributor-all-10-tasks-accepted)
+- [ ] You can explain the [Contributor skills](../roadmap/skills.md#contributor-all-10-tasks-accepted)
 
-Next: [Month 2 in the roadmap](../../roadmap/README.md#month-2-production-codebase).
+Next: [Month 2 in the roadmap](../roadmap/README.md#month-2-production-codebase).

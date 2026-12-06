@@ -25,4 +25,4 @@ the acceptance criteria before chasing stretch goals.
 
 One PR per task, into your own `main`. Milestone at the end of the week:
 real data from Postgres, Google sign-in, protected routes, your first test
-suite. See [the developer guide](../../guide/README.md#3-the-development-cycle).
+suite. See [the developer guide](../guide/README.md#3-the-development-cycle).

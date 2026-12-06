@@ -5,8 +5,8 @@ quiz, and every answer updates their word progress in the database. This is
 the heart of the product.
 
 System design chapters for this week:
-[04 Request lifecycle](../../system-design/04-request-lifecycle.md) and
-[05 Learning engine](../../system-design/05-learning-engine.md).
+[04 Request lifecycle](../system-design/04-request-lifecycle.md) and
+[05 Learning engine](../system-design/05-learning-engine.md).
 
 ---
 
@@ -198,6 +198,6 @@ System design chapters for this week:
 - [ ] Tasks 6–8 submitted
 - [ ] Every transition of your state machine has a test
 - [ ] A learner can study, quiz, and see progress saved after reload
-- [ ] You can explain the [Engineer skills](../../roadmap/skills.md#engineer-tasks-57-accepted)
+- [ ] You can explain the [Engineer skills](../roadmap/skills.md#engineer-tasks-57-accepted)
 
 Next: [Week 7: progress and content](../week-7/learning-path.md).

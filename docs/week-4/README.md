@@ -22,11 +22,11 @@ design and deployment — by building the shell every later task sits on.
 Read [the learning path for this week](learning-path.md)
 first — concepts, reading order and self-checks, in that order, before you
 write code. Set up your own `doshomik-lab` copy per
-[the developer guide](../../guide/README.md#1-set-up) if you haven't yet.
+[the developer guide](../guide/README.md#1-set-up) if you haven't yet.
 
 ## Submission
 
 One PR per task, into your own `main`. Milestone at the end of the week: a
 themed, accessible, responsive shell live on Vercel. See
-[the developer guide](../../guide/README.md#3-the-development-cycle) for
+[the developer guide](../guide/README.md#3-the-development-cycle) for
 the full nine-step cycle.

@@ -5,8 +5,8 @@ learners in with Google, and protects private pages. This is the heaviest
 week: start Task 3 on Monday.
 
 System design chapters for this week:
-[02 Data model](../../system-design/02-data-model.md) and
-[03 Auth and route protection](../../system-design/03-auth-and-route-protection.md).
+[02 Data model](../system-design/02-data-model.md) and
+[03 Auth and route protection](../system-design/03-auth-and-route-protection.md).
 
 ---
 
@@ -189,6 +189,6 @@ System design chapters for this week:
 - [ ] Tasks 3–5 submitted
 - [ ] `npm test` runs in under 10 seconds
 - [ ] Nothing secret in the repo history
-- [ ] You can explain the [Builder skills](../../roadmap/skills.md#builder-tasks-34-accepted)
+- [ ] You can explain the [Builder skills](../roadmap/skills.md#builder-tasks-34-accepted)
 
 Next: [Week 6: learning engine](../week-6/learning-path.md).

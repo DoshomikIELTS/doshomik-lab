@@ -30,12 +30,12 @@ and seen some of the engineering problems behind it — so the Lab tasks
 read as "now build the thing you just investigated," not "follow these
 instructions blindly."
 
-- **Week by week, one folder each:** [`docs/weeks/`](docs/weeks/README.md) — everything that week needs, what to do right now
-- **Issues, in order:** the three week trackers are [pinned to the top](../../issues), and every issue has a [milestone](../../milestones) for its week — see [finding the right issue](docs/weeks/README.md#finding-the-right-issue-in-order)
-- **Weeks 1–3, Audit & Feedback:** [the assessment phase](docs/weeks/README.md) — two weeks of product QA, then system research
+- **Week by week, one folder each:** [`docs/`](docs/README.md) — everything that week needs, what to do right now
+- **Issues, in order:** the three week trackers are [pinned to the top](../../issues), and every issue has a [milestone](../../milestones) for its week — see [finding the right issue](docs/README.md#finding-the-right-issue-in-order)
+- **Weeks 1–3, Audit & Feedback:** [the assessment phase](docs/README.md) — two weeks of product QA, then system research
 - **Weeks 4–7, Build:** the ten [Lab issues](../../issues) (Task 1 to Task 10, Month 1)
 - **Where you are going:** [the roadmap](docs/roadmap/README.md) (Month 0 → Month 3) and [skills by level](docs/roadmap/skills.md)
-- **What to learn for each Lab task:** that week's own `learning-path.md`, inside [its folder in `docs/weeks/`](docs/weeks/README.md)
+- **What to learn for each Lab task:** that week's own `learning-path.md`, inside [its week folder](docs/README.md)
 - **How the real system is built:** [the system design handbook](docs/system-design/README.md)
 - **How to work:** [the developer guide](docs/guide/README.md)
 - **For program leads:** [team docs](docs/team/README.md) — communication, assignment and evaluation
@@ -53,11 +53,11 @@ system research:
 
 | Week | Assignment | Deliverable |
 |---|---|---|
-| 1 | [Product QA](docs/weeks/week-1/README.md) ([issue #11](../../issues/11), 20 sub-issues) — use the real site, find and document real bugs and usability issues | A product assessment report and your bug reports |
-| 2 | [Product QA, second batch](docs/weeks/week-2/README.md) ([issue #12](../../issues/12), 20 sub-issues) — the rest of the site | A product assessment report and your bug reports |
-| 3 | [System research](docs/weeks/week-3/README.md) ([issue #13](../../issues/13)) — read-only access to one real component, trace its architecture and data flow | A technical system assessment and an implementation proposal for a bug you found in Weeks 1–2 |
+| 1 | [Product QA](docs/week-1/README.md) ([issue #11](../../issues/11), 20 sub-issues) — use the real site, find and document real bugs and usability issues | A product assessment report and your bug reports |
+| 2 | [Product QA, second batch](docs/week-2/README.md) ([issue #12](../../issues/12), 20 sub-issues) — the rest of the site | A product assessment report and your bug reports |
+| 3 | [System research](docs/week-3/README.md) ([issue #13](../../issues/13)) — read-only access to one real component, trace its architecture and data flow | A technical system assessment and an implementation proposal for a bug you found in Weeks 1–2 |
 
-See [the assessment phase](docs/weeks/README.md) for the full
+See [the assessment phase](docs/README.md) for the full
 assignments, templates and what reviewers look for. Once this phase is
 done, Weeks 4–7 — Doshomik Lab — begins.
 

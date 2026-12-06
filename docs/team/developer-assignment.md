@@ -26,7 +26,7 @@ the other found on the viewport they didn't personally test that area on.
 ## Week 3 (system research): one component each
 
 Assign one real system component per developer (see
-[Week 3: system research](../weeks/week-3/README.md)) —
+[Week 3: system research](../week-3/README.md)) —
 ideally the component closest to the areas they personally tested in
 Weeks 1–2, since they already have context on it. Then rotate or assign a
 second component if time allows.

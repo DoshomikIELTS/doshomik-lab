@@ -39,8 +39,8 @@ a stronger signal of where the actual root cause lives.
 
 Same two deliverables as Week 1, now covering this week's ten areas:
 
-1. **Bug reports** — [the bug report template](../templates/bug-report.md), one per genuine issue.
-2. **Product assessment report** — [the template](../templates/product-assessment-report.md), covering usability, accessibility, performance, missing feedback states, inconsistency, and feature ideas for these areas.
+1. **Bug reports** — [the bug report template](templates/bug-report.md), one per genuine issue.
+2. **Product assessment report** — [the template](templates/product-assessment-report.md), covering usability, accessibility, performance, missing feedback states, inconsistency, and feature ideas for these areas.
 
 ## Review questions
 

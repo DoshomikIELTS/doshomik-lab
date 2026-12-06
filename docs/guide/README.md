@@ -6,7 +6,7 @@ conventions and definition of done. Read it once on day one and come back
 when you get stuck.
 
 For what to study before each Lab task, see that week's own
-`learning-path.md` in [its folder](../weeks/README.md).
+`learning-path.md` in [its folder](../README.md).
 For how the real system works, see the [system design handbook](../system-design/README.md).
 
 ## 1. Set up
@@ -162,7 +162,7 @@ fine. Reviewers check that you understand your code, not that it matches ours.
 
 ## 7. How to study, for Doshomik Lab tasks
 
-Each Lab week's `learning-path.md` (in its `docs/weeks/week-N/` folder)
+Each Lab week's `learning-path.md` (in its `docs/week-N/` folder)
 lays out what to learn before the task, docs worth reading, the real-system
 files that explain the idea, a build order, a self-check, common mistakes
 and stretch goals. How to actually use it:

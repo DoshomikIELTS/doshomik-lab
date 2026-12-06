@@ -55,7 +55,7 @@ Two things, kept separate on purpose — they test different skills.
 ### 1. Bug reports
 
 One per genuine, reproducible issue, using
-[the bug report template](../templates/bug-report.md). Do not invent bugs to
+[the bug report template](templates/bug-report.md). Do not invent bugs to
 fill a quota: one well-documented real issue is worth more than ten
 superficial observations, and a module that's genuinely solid is a valid
 finding too.
@@ -63,7 +63,7 @@ finding too.
 ### 2. Product assessment report
 
 Everything that isn't a reproducible bug but is still worth flagging, using
-[the product assessment template](../templates/product-assessment-report.md):
+[the product assessment template](templates/product-assessment-report.md):
 usability problems, accessibility problems, performance concerns, missing
 feedback or loading states, inconsistent experiences, and feature ideas.
 This half of the assignment is what tells a reviewer whether you're

@@ -3,7 +3,7 @@
 Weeks 1–2 told you whether a developer can use and evaluate the product.
 Week 3 tells you whether they can think like a software engineer. You get
 **read-only** access to [`DoshomikIELTS/intro`](https://github.com/DoshomikIELTS/intro)
-and the [system design handbook](../../system-design/README.md), and connect
+and the [system design handbook](../system-design/README.md), and connect
 what you observed on the live site to how it's actually built.
 
 ## Assignment A: component exploration
@@ -54,7 +54,7 @@ where you'll practise shipping the fix.
 
 ## Deliverable
 
-[The technical system assessment template](../templates/technical-system-assessment.md),
+[The technical system assessment template](templates/technical-system-assessment.md),
 filled in for your assigned component.
 
 **One important distinction:** Week 1 alone only tests black-box product

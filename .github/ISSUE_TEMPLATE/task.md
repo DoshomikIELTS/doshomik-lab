@@ -8,7 +8,7 @@ assignees: ""
 
 **Week N+3 · Unlocks:** after Task N−1 is submitted (absolute week —
 Tasks 1–2 are Week 4, 3–5 are Week 5, 6–8 are Week 6, 9–10 are Week 7;
-see `docs/weeks/`)
+see `docs/`)
 
 ## Objective
 
