@@ -1,7 +1,8 @@
 # Day-one announcement
 
-Send this (or your own version of it) wherever your team talks —
-`#announcements` if you've set up [the suggested channels](communication.md).
+Send this (or your own version of it) in `#development` on
+[the Doshomik Discord](https://discord.gg/Vvz6GxWCd) — see
+[where the team actually talks](communication.md#where-we-actually-talk).
 It explains the Observe → Build → Contribute philosophy before pointing
 anyone at the live site, so nobody is surprised two weeks in when Doshomik
 Lab asks them to actually build something.
@@ -89,11 +90,11 @@ understand a problem, find a solution and ship reliable software.
 Please complete these steps:
 
 1. Read the onboarding guide.
-2. Introduce yourself in `#introductions`.
+2. Join the Doshomik Discord and introduce yourself in `#development`: [discord.gg/Vvz6GxWCd](https://discord.gg/Vvz6GxWCd).
 3. Set up your GitHub and Vercel accounts (you'll need Vercel from Month 1 onward).
 4. Explore [doshomikielts.com](https://doshomikielts.com) as a learner.
 5. Read the Week 1 assignment and start your product assessment.
-6. Share your setup confirmation in `#daily-progress`.
+6. Share your setup confirmation in `#development` too.
 
 **A few ground rules:**
 

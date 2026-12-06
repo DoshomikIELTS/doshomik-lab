@@ -156,7 +156,7 @@ fine. Reviewers check that you understand your code, not that it matches ours.
 
 ## 6. Getting help
 
-- Stuck for an hour: ask in the team channel with what you tried.
+- Stuck for an hour: ask in [the team's Discord `#development` channel](../team/communication.md#where-we-actually-talk) with what you tried.
 - A task is unclear: comment on its issue in this repo.
 - Review feedback you disagree with: reply on your PR and explain why.
 

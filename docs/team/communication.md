@@ -1,22 +1,31 @@
 # Communication
 
 **GitHub stays the source of truth** for tasks, code, pull requests and
-technical decisions. Chat (Discord, Slack, whatever the team already uses)
-is for communication and coordination, not a parallel record of work. If a
-decision or a technical discussion happened in chat, it belongs as a comment
-on the relevant issue or PR too, or it will be lost.
+technical decisions. Chat is for communication and coordination, not a
+parallel record of work. If a decision or a technical discussion happened
+in chat, it belongs as a comment on the relevant issue or PR too, or it
+will be lost.
 
 Don't make developers report everything in chat. The daily update (see
 [the developer guide](../guide/README.md#daily-progress-update)) is a few
 lines, not a meeting.
 
+## Where we actually talk
+
+The Doshomik Discord server, `#development` channel:
+**[discord.gg/Vvz6GxWCd](https://discord.gg/Vvz6GxWCd)**. This is the one
+real channel in use today for development-related communication — give
+new developers this link on day one. Everything below "Suggested channel
+structure" is a plan for splitting it up as the team grows, not something
+already set up.
+
 ## Suggested channel structure
 
-For a team of 2–3 developers this is already more structure than you
-strictly need — start with fewer channels and split them when a single
-channel gets noisy, not before. The programme has two stages with
-different channel needs: the assessment phase (Weeks 1–3) and Month 1
-onward (Doshomik Lab and beyond).
+For a team of 2–3 developers, one channel (`#development`) is already
+enough — don't split it into the structure below until it's genuinely
+getting noisy. The programme has two stages with different channel needs
+once you do split it: the assessment phase (Weeks 1–3) and Month 1 onward
+(Doshomik Lab and beyond).
 
 **Start here**
 - `#announcements` — official instructions and programme changes, read-only for developers
