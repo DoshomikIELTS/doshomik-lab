@@ -4,6 +4,35 @@ The goal is not "who wrote the most code" or "who finished first." It is
 identifying who is becoming a reliable engineer — someone who can be handed
 a real issue in Month 2 with a mentor, and a real subsystem in Month 3.
 
+## Weeks 1–2: Observe
+
+The [assessment phase](../assessment/README.md) uses a different rubric
+from Month 1 — it isn't measuring code, so don't force code-shaped
+criteria onto it.
+
+| Evaluation area | Weight |
+|---|---|
+| Bug identification | 15% |
+| Problem-solving | 20% |
+| Technical research | 20% |
+| System understanding | 20% |
+| Documentation | 10% |
+| Communication | 10% |
+| Product thinking | 5% |
+| **Total** | **100%** |
+
+Don't judge developers by the number of bugs they find — some modules are
+genuinely stable, and a report that correctly says so is a valid result.
+Watch instead for:
+
+- **Ownership:** do they investigate problems themselves, or wait to be
+  pointed at one?
+- **Judgment:** can they tell a real defect apart from expected behaviour?
+- **Learning speed:** can they make sense of a component they've never
+  touched, in a week?
+
+## Month 1 onward: Build and beyond
+
 ## Dimensions and weights
 
 | Evaluation area | Weight |

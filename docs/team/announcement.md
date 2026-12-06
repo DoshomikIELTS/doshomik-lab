@@ -2,66 +2,76 @@
 
 Send this (or your own version of it) wherever your team talks —
 `#announcements` if you've set up [the suggested channels](communication.md).
-It explains the philosophy of the programme before pointing anyone at Task
-1, so the "rebuild a whole platform" framing in the repo doesn't land as a
-surprise against what was discussed at interview.
+It explains the Observe → Build → Contribute philosophy before pointing
+anyone at the live site, so nobody is surprised two weeks in when Doshomik
+Lab asks them to actually build something.
 
 ---
 
-## Welcome to the Doshomik Developer Team!
+## Doshomik Developer Onboarding
 
-Welcome aboard! 👋
+**Phase 1: Understand the Product. Phase 2: Understand the System. Phase 3: Build.**
 
-We're excited to have you join the engineering team at **Doshomik**.
+Welcome to the Doshomik engineering team! 👋
 
 Before we start working on our existing products and production systems,
-we'll spend the first month building a shared engineering foundation.
+we'll spend the next several weeks building a shared engineering
+foundation. We believe good engineers understand the product and the
+system they're working on, not just write code based on instructions — so
+that's where we start.
 
-### 🚀 Introducing Doshomik Lab
+### Week 1 — Product exploration & QA
 
-Doshomik Lab is our Month 1 engineering onboarding programme.
+You'll explore our existing Doshomik IELTS platform and evaluate its
+functionality, usability and overall experience, just like a real learner
+would.
 
-Instead of immediately assigning tasks inside our production codebases,
-you'll first work on a smaller implementation of Doshomik IELTS.
+Your activities will include:
 
-You'll have 10 progressive engineering tasks covering:
+- Exploring the platform and its user journeys
+- Testing available features and workflows
+- Identifying reproducible bugs
+- Evaluating responsive behaviour and UI consistency
+- Documenting usability issues and potential improvements
+- Researching possible solutions
 
-- Frontend architecture and design systems
-- Application structure and responsive interfaces
-- Database design and authentication
-- API development and backend services
-- Application logic and interactive features
-- Testing, deployment and architecture
+**Deliverable:** an individual product assessment report and documented
+bug reports.
 
-This is a hands-on programme. You'll research, implement, test, deploy and
-submit your work through GitHub.
+### Week 2 (sometimes into Week 3) — Technical research & system understanding
 
-### 🛠 How we'll work
+We'll move from the product interface into its underlying engineering
+architecture, with read-only access to the real codebase and docs.
 
-Our development workflow will be:
+Your activities will include:
 
-1. Pick an assigned task from the Doshomik Lab repository.
-2. Understand the requirements and research the necessary concepts.
-3. Implement the solution in your own repository.
-4. Open a pull request.
-5. Deploy your implementation on Vercel.
-6. Submit your PR and live demo through the developer board.
-7. Receive feedback, make improvements and get your work reviewed.
+- Exploring an assigned system component
+- Understanding frontend and backend architecture
+- Investigating API and data flows
+- Understanding dependencies and integrations
+- Analysing the technical issues you identified in Week 1
+- Researching possible implementation approaches
 
-Every task should represent something you can demonstrate and explain.
+**Deliverable:** a technical system assessment and an implementation
+proposal.
 
-### 🧭 What happens after Month 1?
+### Month 1 — Doshomik Lab
 
-Doshomik Lab is only the beginning.
+After understanding the product and its architecture, we'll move into
+practical engineering assignments. You'll work through Doshomik Lab, where
+you'll independently build, test and deploy progressively challenging
+application components over a full month, through ten tasks covering
+frontend architecture, data and auth, application logic, and integration.
 
-As we progress, you'll gradually become familiar with our actual production
-systems and their individual components.
+You'll use GitHub pull requests, Vercel previews and technical reviews
+throughout.
 
-We'll introduce real-world bug investigations, technical research, testing,
-code improvements and eventually feature development.
+### After that — Months 2 and 3
 
-You'll learn how our systems work before taking responsibility for
-modifying them.
+You'll gradually become familiar with our actual production systems and
+their individual components. We'll introduce real-world bug investigations,
+technical research, testing, code improvements and eventually feature
+development — supervised at first, then owned.
 
 Our objective is to help you become a developer who can independently
 understand a problem, find a solution and ship reliable software.
@@ -72,21 +82,24 @@ Please complete these steps:
 
 1. Read the onboarding guide.
 2. Introduce yourself in `#introductions`.
-3. Set up your GitHub and Vercel accounts.
-4. Explore the Doshomik Lab repository.
-5. Read Task 1 and understand its requirements.
+3. Set up your GitHub and Vercel accounts (you'll need Vercel from Month 1 onward).
+4. Explore [doshomikielts.com](https://doshomikielts.com) as a learner.
+5. Read the Week 1 assignment and start your product assessment.
 6. Share your setup confirmation in `#daily-progress`.
 
 **A few ground rules:**
 
-- Write and understand your own code.
-- Research before implementing.
+- Research and investigate before asking for the answer.
+- Document your findings with evidence, not just a claim.
 - Ask questions when you're stuck.
-- Keep your pull requests focused.
 - Give constructive feedback to teammates.
-- Prioritise quality over rushing through tasks.
+- Prioritise accuracy and quality over the number of things you report.
+- Once Doshomik Lab starts: write and understand your own code, keep PRs
+  focused, and never submit code you cannot explain.
 
 You are not expected to know everything from day one. Curiosity,
 consistency, ownership and the willingness to learn matter much more.
 
-**Let's learn, build and ship together. Welcome to Doshomik! 🚀**
+**Our goal is to develop engineers who can understand existing systems,
+investigate problems, make informed technical decisions and confidently
+ship software. Let's get started! 🚀**

@@ -14,28 +14,40 @@ lines, not a meeting.
 
 For a team of 2–3 developers this is already more structure than you
 strictly need — start with fewer channels and split them when a single
-channel gets noisy, not before.
+channel gets noisy, not before. The programme has two stages with
+different channel needs: the assessment phase (Weeks 1–2(–3)) and Month 1
+onward (Doshomik Lab and beyond).
 
 **Start here**
 - `#announcements` — official instructions and programme changes, read-only for developers
 - `#onboarding-guide` — repo setup, Git workflow, environment and documentation
 - `#introductions` — developers introduce themselves and their experience
 
-**Engineering**
+**Assessment phase (Weeks 1–2, sometimes 3)**
+- `#product-exploration` — the website, user journeys and product observations
+- `#bug-reports` — share reproducible bugs and testing evidence
+- `#technical-research` — research libraries, architecture, possible fixes and approaches
+- `#system-understanding` — discuss individual components and how they work
+
+**Month 1 onward (Doshomik Lab and beyond)**
+- `#doshomik-lab` — implementation and development discussions, once Month 1 starts
 - `#dev-general` — technical conversations and engineering discussions
 - `#pull-requests` — share PRs and request reviews
-- `#bugs-and-findings` — report bugs, reproduction steps and research findings
 - `#research-and-discussion` — discuss technical approaches before implementation
 - `#help-and-support` — ask for help when blocked
 
-**Developer progress**
+**Developer progress (both stages)**
 - `#daily-progress` — short daily updates
-- `#showcase-and-demos` — share deployed features and demos
-- `#weekly-reviews` — weekly feedback and progress discussion
+- `#weekly-showcase` — weekly assessment presentations, demos and progress discussion
 
 **Team leads — private**
 - `#lead-discussion`
 - `#developer-evaluations`
+
+Keep individual assessment reports (Weeks 1–2) in their own GitHub
+repositories or the board, not posted publicly in `#bug-reports` — see
+[the assessment phase](../assessment/README.md#submitting). Don't make
+developers compete publicly over bug counts.
 
 ## How each channel is meant to be used
 
@@ -44,11 +56,14 @@ channel gets noisy, not before.
 | `#announcements` | Official instructions and programme changes; read-only for developers |
 | `#onboarding-guide` | Repository setup, Git workflow, environment and documentation |
 | `#introductions` | Developers introduce themselves and their experience |
+| `#product-exploration` | The website, user journeys and product observations (Weeks 1–2) |
+| `#bug-reports` | Discuss testing evidence and reproduction steps, without posting full reports or bug counts publicly |
+| `#technical-research` | Research libraries, architecture, possible fixes and technical approaches |
+| `#system-understanding` | Discuss individual components and how they work (Week 2) |
+| `#doshomik-lab` | Implementation and development discussions once Month 1 starts |
 | `#dev-general` | Technical conversations and engineering discussions |
 | `#pull-requests` | Share PRs and request reviews |
-| `#bugs-and-findings` | Report bugs, reproduction steps and research findings |
 | `#research-and-discussion` | Discuss technical approaches before implementation |
 | `#help-and-support` | Ask for help when blocked |
 | `#daily-progress` | Short daily progress updates |
-| `#showcase-and-demos` | Share deployed features and demonstrate completed work |
-| `#weekly-reviews` | Weekly feedback and progress discussions |
+| `#weekly-showcase` | Weekly assessment presentations, demos and progress discussions |

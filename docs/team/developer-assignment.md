@@ -3,7 +3,28 @@
 Don't hand out ten separate tasks on day one and let everyone disappear into
 their own repo. Start with shared ground, then let people spread out.
 
-## Phase 1 (Tasks 1–2): shared ownership
+## Weeks 1–2 (assessment phase): split product QA, then rotate component ownership
+
+Week 1 (product QA) can be done by everyone against the same live site —
+there's no need to split it, since different people will naturally notice
+different things. Where it helps is giving each developer a different lens
+to look through, so their findings don't overlap:
+
+| Developer | Week 1 focus | Week 2 focus |
+|---|---|---|
+| Developer A | Functional QA and user journeys | Frontend architecture |
+| Developer B | Responsive UI/UX and usability | Backend/API architecture |
+| Developer C (if joining) | Cross-browser testing and performance | An assigned feature/module's architecture |
+
+For Week 2, assign one real system component per developer (see
+[system research](../assessment/week-2-system-research.md)) so each has
+individual evidence of their ability to read unfamiliar code — then rotate
+or assign a second component if time allows. Hold one joint discussion at
+the end of each week where everyone presents their findings
+(`#weekly-showcase`): this is how they also learn from each other's areas,
+not just their own.
+
+## Month 1, Phase 1 (Tasks 1–2): shared ownership
 
 Give every developer the same two tasks, each building their own
 implementation independently:

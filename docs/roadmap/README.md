@@ -5,20 +5,47 @@ production codebase.
 
 ```mermaid
 flowchart LR
-  M0[Month 0<br/>Prerequisites] --> M1[Month 1<br/>Doshomik Lab<br/>10 tasks]
-  M1 --> M2[Month 2<br/>Production codebase<br/>guided issues]
+  M0[Month 0<br/>Prerequisites] --> A[Assessment phase<br/>Weeks 1-2, sometimes 3<br/>Observe]
+  A --> M1[Month 1<br/>Doshomik Lab, 10 tasks<br/>Build]
+  M1 --> M2[Month 2<br/>Production codebase<br/>guided issues · Contribute]
   M2 --> M3[Month 3<br/>Own a feature<br/>end to end]
   M3 --> C[Core team]
 ```
 
+The whole programme is one progression: **Observe → Build → Contribute.**
+The assessment phase and Month 1 are the first two stages; Months 2–3 are
+the third. Onboarding (assessment phase + Month 1) runs 6–7 weeks in total,
+not 4 — Month 2 starts once Month 1 is actually done, not on a fixed
+calendar date.
+
 | Stage | Goal | You finish with | Level |
 |---|---|---|---|
 | Month 0 (self-paced) | Fill gaps in the basics | The [prerequisite checklist](../learning-path/week-0-prerequisites.md) ticked | Recruit |
-| Month 1 | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
-| Month 2 | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
-| Month 3 | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
+| Assessment phase (Weeks 1–2, sometimes 3 — Observe) | Understand the real product and one real system component before touching code | A product assessment, your bug reports, and a technical system assessment — see [the assessment phase](../assessment/README.md) | Recruit |
+| Month 1 (4 weeks — Build) | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
+| Month 2 (Contribute, supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
+| Month 3 (Contribute, owned) | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
 
-## Month 1, week by week
+## Assessment phase (Weeks 1–2, sometimes 3): Observe
+
+Before anyone opens Task 1, spend a week on the real product and a week on
+one real system component — see [the assessment phase](../assessment/README.md)
+for the full assignments and deliverable templates.
+
+| Week | Focus | Deliverable | Guide |
+|---|---|---|---|
+| 1 | Product exploration & QA on the live site | A product assessment report and bug reports | [Week 1](../assessment/week-1-product-qa.md) |
+| 2 | System research on one assigned component, read-only repo access | A technical system assessment and an implementation proposal | [Week 2](../assessment/week-2-system-research.md) |
+
+A third week here is fine if a developer genuinely needs more time to
+understand their assigned component — it is not fine as a way to delay
+Month 1. Use your judgment per developer, not a blanket extension for
+everyone. See [developer assignment](../team/developer-assignment.md) for
+how to split these weeks across 2–3 developers.
+
+## Month 1 (4 weeks): Build (Doshomik Lab)
+
+Once the assessment phase is done, the ten Lab tasks, over a full month.
 
 ```mermaid
 flowchart LR
@@ -47,12 +74,13 @@ flowchart LR
 | 4 | Product Integration | 9, 10 | Dashboard with XP, streaks and reviews; lessons and an exam player; architecture write-up | [Week 4](../learning-path/week-4-progress-and-content.md) |
 
 The days are a guide, not a deadline. Week 2 and Week 3 are the heaviest. If
-you fall behind, finish the acceptance criteria first and leave stretch goals
-for later. These are weekly learning targets, not ten equally sized tasks —
-sign-in, the API layer and the practice player are considerably more
-demanding than the others, so working at different speeds across a team is
-expected, not a problem to fix. See [developer assignment](../team/developer-assignment.md)
-for how to run this across 2–3 developers.
+you fall behind, finish the acceptance criteria first and leave stretch
+goals for later. These are weekly learning targets, not ten equally sized
+tasks — sign-in, the API layer and the practice player are considerably
+more demanding than the others, so working at different speeds across a
+team is expected, not a problem to fix. See
+[developer assignment](../team/developer-assignment.md) for how to run this
+across 2–3 developers.
 
 ### Levels
 
@@ -70,7 +98,16 @@ Task N unlocks once Task N−1 has been submitted, so you can start the next
 task while a review is pending. Fix review comments before you go two tasks
 ahead.
 
-### Weekly rhythm
+### Observe weekly rhythm
+
+| Day | Do |
+|---|---|
+| Monday | Read the week's assessment assignment. For Week 1, start exploring the live site; for Week 2, read your assigned component's entry point files. |
+| Tuesday – Thursday | Test, investigate and take notes daily. Log bugs and observations as you find them, not all at once at the end. Ask in the team channel after one hour of being stuck. |
+| Friday | Finish the report (bug reports, or the technical system assessment), present findings in the weekly discussion, submit on the board. |
+| Weekend | Read one [system design chapter](../system-design/README.md) relevant to your assigned area. |
+
+### Lab weekly rhythm
 
 | Day | Do |
 |---|---|
