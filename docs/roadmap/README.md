@@ -5,7 +5,7 @@ production codebase.
 
 ```mermaid
 flowchart LR
-  M0[Month 0<br/>Prerequisites] --> A[Assessment phase<br/>Weeks 1-2, sometimes 3<br/>Observe]
+  M0[Month 0<br/>Prerequisites] --> A[Assessment phase<br/>Weeks 1-3<br/>Observe]
   A --> M1[Month 1<br/>Doshomik Lab, 10 tasks<br/>Build]
   M1 --> M2[Month 2<br/>Production codebase<br/>guided issues · Contribute]
   M2 --> M3[Month 3<br/>Own a feature<br/>end to end]
@@ -21,27 +21,27 @@ calendar date.
 | Stage | Goal | You finish with | Level |
 |---|---|---|---|
 | Month 0 (self-paced) | Fill gaps in the basics | The [prerequisite checklist](../learning-path/week-0-prerequisites.md) ticked | Recruit |
-| Assessment phase (Weeks 1–2, sometimes 3 — Observe) | Understand the real product and one real system component before touching code | A product assessment, your bug reports, and a technical system assessment — see [the assessment phase](../assessment/README.md) | Recruit |
+| Assessment phase (Weeks 1–3 — Observe) | Understand the real product and one real system component before touching code | Two product assessments with bug reports, and a technical system assessment — see [the assessment phase](../assessment/README.md) | Recruit |
 | Month 1 (4 weeks — Build) | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
 | Month 2 (Contribute, supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
 | Month 3 (Contribute, owned) | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
 
-## Assessment phase (Weeks 1–2, sometimes 3): Observe
+## Assessment phase (Weeks 1–3): Observe
 
-Before anyone opens Task 1, spend a week on the real product and a week on
-one real system component — see [the assessment phase](../assessment/README.md)
-for the full assignments and deliverable templates.
+Before anyone opens Task 1, two weeks of product QA against the live site,
+then a week of system research with read-only repo access — see
+[the assessment phase](../assessment/README.md) for the full assignments
+and deliverable templates.
 
 | Week | Focus | Deliverable | Guide |
 |---|---|---|---|
-| 1 | Product exploration & QA on the live site | A product assessment report and bug reports | [Week 1](../assessment/week-1-product-qa.md) |
-| 2 | System research on one assigned component, read-only repo access | A technical system assessment and an implementation proposal | [Week 2](../assessment/week-2-system-research.md) |
+| 1 | Product QA on the live site, 20 issues split by viewport | A product assessment report and bug reports | [Week 1](../assessment/week-1-product-qa.md) |
+| 2 | Product QA, second batch, another 20 issues | A product assessment report and bug reports | [Week 2](../assessment/week-2-product-qa.md) |
+| 3 | System research on one assigned component | A technical system assessment and an implementation proposal | [Week 3](../assessment/week-3-system-research.md) |
 
-A third week here is fine if a developer genuinely needs more time to
-understand their assigned component — it is not fine as a way to delay
-Month 1. Use your judgment per developer, not a blanket extension for
-everyone. See [developer assignment](../team/developer-assignment.md) for
-how to split these weeks across 2–3 developers.
+See [developer assignment](../team/developer-assignment.md) for how
+Weeks 1–2's 40 issues split between 2 developers by viewport, and how
+Week 3's components get assigned.
 
 ## Month 1 (4 weeks): Build (Doshomik Lab)
 
@@ -102,7 +102,7 @@ ahead.
 
 | Day | Do |
 |---|---|
-| Monday | Read the week's assessment assignment. For Week 1, start exploring the live site; for Week 2, read your assigned component's entry point files. |
+| Monday | Read the week's assessment assignment. For Weeks 1–2, start testing your assigned viewport against the live site; for Week 3, read your assigned component's entry point files. |
 | Tuesday – Thursday | Test, investigate and take notes daily. Log bugs and observations as you find them, not all at once at the end. Ask in the team channel after one hour of being stuck. |
 | Friday | Finish the report (bug reports, or the technical system assessment), present findings in the weekly discussion, submit on the board. |
 | Weekend | Read one [system design chapter](../system-design/README.md) relevant to your assigned area. |

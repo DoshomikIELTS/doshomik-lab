@@ -20,36 +20,44 @@ foundation. We believe good engineers understand the product and the
 system they're working on, not just write code based on instructions — so
 that's where we start.
 
-### Week 1 — Product exploration & QA
+### Weeks 1–2 — Product exploration & QA
 
 You'll explore our existing Doshomik IELTS platform and evaluate its
 functionality, usability and overall experience, just like a real learner
-would.
+would — 20 areas of the site, 10 each week, each tested on both mobile and
+desktop.
+
+Between the two of you, this is split **by viewport, not by area**:
+Developer A owns every mobile-view issue across both weeks, Developer B
+owns every desktop-view issue — so you'll each build real depth on one
+viewport, and you'll compare notes with each other on every area, not just
+your own.
 
 Your activities will include:
 
 - Exploring the platform and its user journeys
-- Testing available features and workflows
+- Testing available features and workflows, on your assigned viewport
 - Identifying reproducible bugs
 - Evaluating responsive behaviour and UI consistency
 - Documenting usability issues and potential improvements
 - Researching possible solutions
 
 **Deliverable:** an individual product assessment report and documented
-bug reports.
+bug reports, each week.
 
-### Week 2 (sometimes into Week 3) — Technical research & system understanding
+### Week 3 — Technical research & system understanding
 
 We'll move from the product interface into its underlying engineering
 architecture, with read-only access to the real codebase and docs.
 
 Your activities will include:
 
-- Exploring an assigned system component
+- Exploring an assigned system component (chosen to connect back to what
+  you tested in Weeks 1–2)
 - Understanding frontend and backend architecture
 - Investigating API and data flows
 - Understanding dependencies and integrations
-- Analysing the technical issues you identified in Week 1
+- Analysing the technical issues you identified in Weeks 1–2
 - Researching possible implementation approaches
 
 **Deliverable:** a technical system assessment and an implementation

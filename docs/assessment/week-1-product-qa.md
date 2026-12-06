@@ -1,9 +1,37 @@
 # Week 1: Product exploration & QA
 
 A black-box assessment. Use [doshomikielts.com](https://doshomikielts.com)
-as a learner would, without looking at its source code yet (that's Week 2).
-Your job is to understand the product and find real problems, not to hit a
-quota of bugs.
+as a learner would, without looking at its source code yet (that's
+[Week 3](week-3-system-research.md)). Your job is to understand the
+product and find real problems, not to hit a quota of bugs.
+
+## The 10 areas, split by viewport across 2 developers
+
+Ten core-journey areas, each tested separately on mobile and desktop — 20
+sub-issues under [the Week 1 tracker](https://github.com/DoshomikIELTS/doshomik-lab/issues/11).
+Split by **viewport, not by area**: **Developer A owns every Mobile
+issue, Developer B owns every Desktop issue** (10 each), so nobody ends up
+owning both views of the same area.
+
+| # | Area | Paths |
+|---|---|---|
+| 1 | Landing page | `/` |
+| 2 | Register & email verification | `/register`, `/verify-email` |
+| 3 | Login & password recovery | `/login`, `/forgot-password`, `/reset-password` |
+| 4 | Dashboard | `/dashboard` |
+| 5 | Vocabulary | `/vocabulary`, `/vocabulary/[setId]` |
+| 6 | Flashcards & study | `/flashcards`, `/flashcards/[id]`, `/study/flashcards` |
+| 7 | Vocabulary quiz | `/study/vocab-quiz` |
+| 8 | Fundamentals (grammar & vocabulary lessons) | `/fundamentals`, `/fundamentals/grammar`, `/fundamentals/vocabulary` |
+| 9 | Mock tests | `/mock-tests`, `/mock-tests/[mockId]` |
+| 10 | Practice | `/practice`, `/practice/[setId]` |
+
+Each area gets its own mobile-view issue (Developer A) and desktop-view
+issue (Developer B) — see the checklist on
+[issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11) for
+the exact issue numbers. Compare notes with your teammate on an area once
+you're both done with it — a bug that looks mobile-only or desktop-only
+sometimes isn't.
 
 ## Assignments
 

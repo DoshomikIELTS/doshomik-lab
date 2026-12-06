@@ -20,7 +20,7 @@ too: **Observe → Build → Contribute.**
 
 | Stage | When | What you do |
 |---|---|---|
-| **Observe** | Weeks 1–2, sometimes 3 — the **assessment phase**, before Month 1 begins | Use, test and investigate the real **product and system** at [doshomikielts.com](https://doshomikielts.com) and `DoshomikIELTS/intro`. No code of your own yet. |
+| **Observe** | Weeks 1–3 — the **assessment phase**, before Month 1 begins | Use, test and investigate the real **product and system** at [doshomikielts.com](https://doshomikielts.com) and `DoshomikIELTS/intro`. No code of your own yet. |
 | **Build** | Month 1 (4 weeks) | Doshomik Lab: rebuild a small version of what you just investigated, in your own repo, task by task. |
 | **Contribute** | Months 2–3, starting once Month 1 is done | Supervised, then owned, work in the real production codebase. |
 
@@ -29,7 +29,7 @@ already used the real feature you're about to rebuild and seen some of the
 engineering problems behind it — so the Lab tasks read as "now build the
 thing you just investigated," not "follow these instructions blindly."
 
-- **Weeks 1–2(–3), Observe:** [the assessment phase](docs/assessment/README.md) — product QA and system research
+- **Weeks 1–3, Observe:** [the assessment phase](docs/assessment/README.md) — two weeks of product QA, then system research
 - **Month 1, Build:** the ten [Lab issues](../../issues) (Task 1 to Task 10)
 - **Where you are going:** [the roadmap](docs/roadmap/README.md) (Month 0 → Month 3) and [skills by level](docs/roadmap/skills.md)
 - **What to learn for each Lab task:** [the learning path](docs/learning-path/README.md), week by week
@@ -40,17 +40,19 @@ thing you just investigated," not "follow these instructions blindly."
 - **The real system, for reference:** [DoshomikIELTS/intro](https://github.com/DoshomikIELTS/intro)
 - **Your board, submissions and reviews:** [doshomikielts.com/dev/board](https://doshomikielts.com/dev/board)
 
-## Weeks 1–2(–3): the assessment phase (Observe)
+## Weeks 1–3: the assessment phase (Observe)
 
 Before you write a line of your own code, understand what you're rebuilding
-and why it's built that way. Two assignments, roughly a week each — stretch
-into a third week if you genuinely need it to understand a component well,
-not because you're padding the report:
+and why it's built that way. Two weeks of product QA (40 issues total,
+split by viewport between 2 developers — see
+[developer assignment](docs/team/developer-assignment.md)), then a week of
+system research:
 
 | Week | Assignment | Deliverable |
 |---|---|---|
-| 1 | [Product exploration & QA](docs/assessment/week-1-product-qa.md) ([issue](../../issues/11)) — use the real site, find and document real bugs and usability issues | A product assessment report and your bug reports |
-| 2 | [System research](docs/assessment/week-2-system-research.md) ([issue](../../issues/12)) — read-only access to one real component, trace its architecture and data flow | A technical system assessment and an implementation proposal for one issue you found in Week 1 |
+| 1 | [Product QA](docs/assessment/week-1-product-qa.md) ([issue #11](../../issues/11), 20 sub-issues) — use the real site, find and document real bugs and usability issues | A product assessment report and your bug reports |
+| 2 | [Product QA, second batch](docs/assessment/week-2-product-qa.md) ([issue #12](../../issues/12), 20 sub-issues) — the rest of the site | A product assessment report and your bug reports |
+| 3 | [System research](docs/assessment/week-3-system-research.md) ([issue #13](../../issues/13)) — read-only access to one real component, trace its architecture and data flow | A technical system assessment and an implementation proposal for a bug you found in Weeks 1–2 |
 
 See [the assessment phase](docs/assessment/README.md) for the full
 assignments, templates and what reviewers look for. Once this phase is

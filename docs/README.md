@@ -22,7 +22,7 @@ matches your current task.
 | Folder | What it is | When to read it |
 |---|---|---|
 | [`roadmap/`](roadmap/README.md) | The Month 0 → Month 3 plan, week-by-week milestones and the skills you need for each level | Day one, then at the start of every week |
-| [`assessment/`](assessment/README.md) | Weeks 1–2(–3): the Observe phase — product QA and system research, before Doshomik Lab | Before Task 1, in your program's first weeks |
+| [`assessment/`](assessment/README.md) | Weeks 1–3: the Observe phase — two weeks of product QA, then system research, before Doshomik Lab | Before Task 1, in your program's first weeks |
 | [`learning-path/`](learning-path/README.md) | Week-by-week study plan: concepts, reading order, self-checks and common mistakes for every task | Before you start each Lab task |
 | [`system-design/`](system-design/README.md) | How Doshomik IELTS is built: layers, data model, auth, request lifecycle, learning engine, content, deployment, decisions | While building, and before Task 10's architecture write-up |
 | [`guide/`](guide/README.md) | How to work: set-up, branches, PRs, conventions | Whenever you open a PR |

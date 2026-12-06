@@ -1,9 +1,8 @@
 # The assessment phase: Observe
 
-Weeks 1–2 of the onboarding programme (sometimes 3 — see below), before
-Month 1 — [Doshomik Lab](../../README.md) — begins. You investigate the
-**real** Doshomik IELTS, as a user and then as an engineer, without
-changing its source code.
+Three weeks, before Month 1 — [Doshomik Lab](../../README.md) — begins. You
+investigate the **real** Doshomik IELTS, as a user and then as an
+engineer, without changing its source code.
 
 This is the "Observe" stage of the programme's **Observe → Build →
 Contribute** progression: understand the product and the system you're
@@ -13,14 +12,19 @@ follow blindly.
 
 | Week | Doc | Deliverable |
 |---|---|---|
-| 1 | [Product exploration & QA](week-1-product-qa.md) | A product assessment report and bug reports |
-| 2 | [System research](week-2-system-research.md) | A technical system assessment and an implementation proposal |
+| 1 | [Product exploration & QA](week-1-product-qa.md) ([issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11), 20 sub-issues) | A product assessment report and bug reports |
+| 2 | [Product QA, second batch](week-2-product-qa.md) ([issue #12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12), 20 sub-issues) | A product assessment report and bug reports, covering the other half of the site |
+| 3 | [System research](week-3-system-research.md) ([issue #13](https://github.com/DoshomikIELTS/doshomik-lab/issues/13)) | A technical system assessment and an implementation proposal |
 
-A third week is fine if a developer genuinely needs it to understand their
-assigned component — it is a judgment call per developer, not a default
-extension for everyone. Month 1 — [Doshomik Lab](../../README.md) — starts
-right after, and runs its own full 4 weeks regardless of whether the
-assessment phase took 2 or 3.
+Weeks 1–2 are split by **viewport**, not by area: with 2 developers,
+Developer A owns every Mobile-view issue across both weeks (20 total),
+Developer B owns every Desktop-view issue (20 total) — see
+[developer assignment](../team/developer-assignment.md). Nobody owns both
+views of the same area, so a bug has to be independently confirmed by
+someone else before it's assumed to be viewport-specific.
+
+Month 1 — [Doshomik Lab](../../README.md) — starts right after Week 3,
+and runs its own full 4 weeks.
 
 ## Why no code changes yet
 
@@ -52,5 +56,5 @@ PR and demo for every Lab task later.
 
 ## Evaluation
 
-See [the evaluation framework](../team/evaluation.md#weeks-12-observe) for
+See [the evaluation framework](../team/evaluation.md#weeks-13-observe) for
 how leads score this phase — it isn't the same rubric used for Doshomik Lab.

@@ -15,7 +15,7 @@ lines, not a meeting.
 For a team of 2–3 developers this is already more structure than you
 strictly need — start with fewer channels and split them when a single
 channel gets noisy, not before. The programme has two stages with
-different channel needs: the assessment phase (Weeks 1–2(–3)) and Month 1
+different channel needs: the assessment phase (Weeks 1–3) and Month 1
 onward (Doshomik Lab and beyond).
 
 **Start here**
@@ -23,7 +23,7 @@ onward (Doshomik Lab and beyond).
 - `#onboarding-guide` — repo setup, Git workflow, environment and documentation
 - `#introductions` — developers introduce themselves and their experience
 
-**Assessment phase (Weeks 1–2, sometimes 3)**
+**Assessment phase (Weeks 1–3)**
 - `#product-exploration` — the website, user journeys and product observations
 - `#bug-reports` — share reproducible bugs and testing evidence
 - `#technical-research` — research libraries, architecture, possible fixes and approaches

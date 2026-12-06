@@ -1,23 +1,27 @@
-# Week 2: System research
+# Week 3: System research
 
-Week 1 told you whether a developer can use and evaluate the product. Week 2
-tells you whether they can think like a software engineer. You get
+Weeks 1–2 told you whether a developer can use and evaluate the product.
+Week 3 tells you whether they can think like a software engineer. You get
 **read-only** access to [`DoshomikIELTS/intro`](https://github.com/DoshomikIELTS/intro)
 and the [system design handbook](../system-design/README.md), and connect
 what you observed on the live site to how it's actually built.
 
 ## Assignment A: component exploration
 
-Each developer is assigned one component — examples, not an assumption
-about exactly how the real codebase is organised:
+Each developer is assigned one component, chosen to connect back to the
+areas they already tested in Weeks 1–2:
 
-- Authentication and user management
-- The vocabulary and learning features
-- A mock-test or practice-player interface
-- The user dashboard and progress tracking
+| Component | Where it lives (roughly) | Connects to |
+|---|---|---|
+| Authentication & accounts | `src/app/api/auth`, `src/lib/auth.ts`, `src/services/profile.ts` | Login, register (Week 1) |
+| Vocabulary & learning | `src/services/vocabulary.ts`, `vocab-practice.ts`, `vocab-progress.ts` | Vocabulary, flashcards, quiz (Week 1) |
+| Mock tests & skill practice | `src/app/mock-tests`, `src/services/practice/`, `reading/`, `listening/`, `speaking/` | Mock tests, practice (Week 1) |
+| Dashboard & progress | `src/services/dashboard.ts`, `progress.ts`, `readiness.ts`, `study-plan.ts` | Dashboard (Week 1), study plan (Week 2) |
+| Community & notifications | `src/services/posts.ts`, `social.ts`, `notifications.ts` | Community, notifications (Week 2) |
+| Profile & achievements | `src/services/profile.ts`, `public-profile.ts`, `achievements.ts`, `team-badges.ts` | Profile, public profiles, achievements (Week 2) |
 
-Your lead will tell you which one, and point you at where it lives in the
-real repo.
+Your lead assigns the component — ideally the one closest to the areas you
+personally tested in Weeks 1–2, since you already have context on it.
 
 ## Assignment B: architecture investigation
 
