@@ -8,10 +8,11 @@ and to understand the real system well enough to work on it in Month 2.
 Read these in order on your first day:
 
 1. [The program README](../README.md): what Month 1 is (Observe, then Build) and how tasks are submitted
-2. [The roadmap](roadmap/README.md): where you are going, week by week, and after Month 1
-3. [The assessment phase](assessment/README.md): your first weeks, before you write any of your own code
-4. [The learning path](learning-path/README.md): what to learn before and during each Lab task
-5. [The developer guide](guide/README.md): set-up, workflow, conventions and definition of done
+2. [Weekly instructions](weekly-instructions.md): what to do this week, one page, no digging
+3. [The roadmap](roadmap/README.md): where you are going, week by week, and after Month 1
+4. [The assessment phase](assessment/README.md): your first weeks, before you write any of your own code
+5. [The learning path](learning-path/README.md): what to learn before and during each Lab task
+6. [The developer guide](guide/README.md): set-up, workflow, conventions and definition of done
 
 Then skim the [system design handbook](system-design/README.md) once. You do
 not need to understand all of it on day one. Come back to the chapter that
@@ -21,6 +22,7 @@ matches your current task.
 
 | Folder | What it is | When to read it |
 |---|---|---|
+| [`weekly-instructions.md`](weekly-instructions.md) | What to do this week, one page, every week in order | Every week, as your first read |
 | [`roadmap/`](roadmap/README.md) | The Month 0 → Month 3 plan, week-by-week milestones and the skills you need for each level | Day one, then at the start of every week |
 | [`assessment/`](assessment/README.md) | Weeks 1–3: the Observe phase — two weeks of product QA, then system research, before Doshomik Lab | Before Task 1, in your program's first weeks |
 | [`learning-path/`](learning-path/README.md) | Week-by-week study plan: concepts, reading order, self-checks and common mistakes for every task | Before you start each Lab task |

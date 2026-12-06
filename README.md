@@ -29,6 +29,7 @@ already used the real feature you're about to rebuild and seen some of the
 engineering problems behind it — so the Lab tasks read as "now build the
 thing you just investigated," not "follow these instructions blindly."
 
+- **Week by week, one page:** [weekly instructions](docs/weekly-instructions.md) — what to do this week, right now
 - **Weeks 1–3, Observe:** [the assessment phase](docs/assessment/README.md) — two weeks of product QA, then system research
 - **Month 1, Build:** the ten [Lab issues](../../issues) (Task 1 to Task 10)
 - **Where you are going:** [the roadmap](docs/roadmap/README.md) (Month 0 → Month 3) and [skills by level](docs/roadmap/skills.md)
