@@ -6,11 +6,11 @@ where to read about it, and how to check you have understood it.
 
 | Week | Path | Tasks |
 |---|---|---|
-| 0 | [Prerequisites](week-0-prerequisites.md) | Before Task 1 |
-| 1 | [Foundations: design system and app shell](week-1-foundations.md) | 1, 2 |
-| 2 | [Data and auth](week-2-data-and-auth.md) | 3, 4, 5 |
-| 3 | [Learning engine](week-3-learning-engine.md) | 6, 7, 8 |
-| 4 | [Progress and content](week-4-progress-and-content.md) | 9, 10 |
+| Month 0 | [Prerequisites](prerequisites.md) | Before Task 1 |
+| 4 | [Foundations: design system and app shell](week-4-foundations.md) | 1, 2 |
+| 5 | [Data and auth](week-5-data-and-auth.md) | 3, 4, 5 |
+| 6 | [Learning engine](week-6-learning-engine.md) | 6, 7, 8 |
+| 7 | [Progress and content](week-7-progress-and-content.md) | 9, 10 |
 
 ## How each task section is laid out
 

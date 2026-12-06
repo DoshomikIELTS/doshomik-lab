@@ -1,4 +1,4 @@
-# Week 3: learning engine
+# Week 6: learning engine
 
 Tasks 6, 7 and 8. By Friday a learner can study a set with flashcards and a
 quiz, and every answer updates their word progress in the database. This is
@@ -200,4 +200,4 @@ System design chapters for this week:
 - [ ] A learner can study, quiz, and see progress saved after reload
 - [ ] You can explain the [Engineer skills](../roadmap/skills.md#engineer-tasks-57-accepted)
 
-Next: [Week 4: progress and content](week-4-progress-and-content.md).
+Next: [Week 7: progress and content](week-7-progress-and-content.md).

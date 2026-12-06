@@ -1,7 +1,9 @@
 # Developer guide
 
-Everything you need to finish the ten Doshomik Lab tasks. Read it once before
-Task 1 and come back when you get stuck.
+Everything you need for the programme: set-up, the development cycle (used
+in the assessment weeks too, not just the ten Doshomik Lab tasks),
+conventions and definition of done. Read it once on day one and come back
+when you get stuck.
 
 For what to study before each task, see the [learning path](../learning-path/README.md).
 For how the real system works, see the [system design handbook](../system-design/README.md).

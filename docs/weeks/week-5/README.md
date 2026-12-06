@@ -17,7 +17,7 @@ Understand data modelling, authentication, authorisation and testing.
 
 ## Before you start
 
-Read [the learning path for this week](../../learning-path/week-2-data-and-auth.md).
+Read [the learning path for this week](../../learning-path/week-5-data-and-auth.md).
 This is the heaviest week in the Lab — budget real time for it, and finish
 the acceptance criteria before chasing stretch goals.
 

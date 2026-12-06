@@ -3,6 +3,7 @@
 | Term | Meaning |
 |---|---|
 | **App Router** | Next.js routing based on folders in `src/app/`; each `page.tsx` is a route |
+| **Audit & Feedback** | Weeks 1–3, before Month 1: testing and investigating the real product and system — no code of your own, no access to the real codebase |
 | **Board** | Your task list on [doshomikielts.com/dev/board](https://doshomikielts.com/dev/board), where you submit and see reviews |
 | **Cascade delete** | A database rule: deleting a parent row deletes its children (a set's words) |
 | **Client Component** | A React component marked `"use client"` that runs in the browser |
@@ -38,5 +39,6 @@
 | **State machine** | A fixed set of states and allowed transitions (word progress) |
 | **Streak** | Consecutive local days with study |
 | **Upsert** | Update the row if it exists, otherwise insert it |
+| **Viewport** | The visible browser area — mobile or desktop. Weeks 1–2's QA issues split by viewport, alternating area by area |
 | **XSS** | Cross-site scripting: attacker-controlled script running on your page |
 | **Zod** | A library that validates and types untrusted input |

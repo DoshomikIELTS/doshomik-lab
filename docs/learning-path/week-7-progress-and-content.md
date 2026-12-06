@@ -1,4 +1,4 @@
-# Week 4: progress and content
+# Week 7: progress and content
 
 Tasks 9 and 10. By Friday learners see why they should come back tomorrow,
 can read lessons and take an exam-style test, and you have written down how

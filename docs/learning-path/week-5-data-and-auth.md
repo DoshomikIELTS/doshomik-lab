@@ -1,4 +1,4 @@
-# Week 2: data and auth
+# Week 5: data and auth
 
 Tasks 3, 4 and 5. By Friday your lab reads real data from Postgres, signs
 learners in with Google, and protects private pages. This is the heaviest
@@ -191,4 +191,4 @@ System design chapters for this week:
 - [ ] Nothing secret in the repo history
 - [ ] You can explain the [Builder skills](../roadmap/skills.md#builder-tasks-34-accepted)
 
-Next: [Week 3: learning engine](week-3-learning-engine.md).
+Next: [Week 6: learning engine](week-6-learning-engine.md).

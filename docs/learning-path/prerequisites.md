@@ -1,4 +1,4 @@
-# Week 0: prerequisites
+# Prerequisites (Month 0)
 
 Do this before Task 1. If you already know a topic, do its self-check and
 move on. Budget: 1–2 weeks part-time if most of it is new.
@@ -118,4 +118,4 @@ Product principles to keep in mind for every task:
 ## Ready?
 
 When the [Recruit checklist](../roadmap/skills.md#recruit-before-task-1) is
-ticked, start [Week 1](week-1-foundations.md).
+ticked, start [Week 4](week-4-foundations.md).

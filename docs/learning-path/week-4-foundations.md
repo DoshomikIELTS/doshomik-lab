@@ -1,4 +1,4 @@
-# Week 1: foundations
+# Week 4: foundations
 
 Tasks 1 and 2. By Friday your lab looks like Doshomik, works in both themes,
 and has the navigation every page will use.
@@ -133,4 +133,4 @@ System design chapter for this week:
 - [ ] Lighthouse accessibility ≥ 95 on `/`
 - [ ] You can explain the [Apprentice skills](../roadmap/skills.md#apprentice-tasks-12-accepted)
 
-Next: [Week 2: data and auth](week-2-data-and-auth.md).
+Next: [Week 5: data and auth](week-5-data-and-auth.md).
