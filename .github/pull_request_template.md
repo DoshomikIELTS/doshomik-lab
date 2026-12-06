@@ -13,6 +13,16 @@ Task # :  <!-- 1 to 10, with a link to the issue in DoshomikIELTS/doshomik-lab -
 
 <!-- A few lines in plain language. What can a learner do now? -->
 
+## Research and approach
+
+<!-- What you had to look up or investigate, and why you built it the way
+     you did. If you deviated from the issue's suggested approach, say why. -->
+
+## Review questions
+
+<!-- Copy the "Review questions" from the task issue and answer them here.
+     A reviewer will also ask you to explain these live. -->
+
 ## Checks (all must pass)
 
 - [ ] `npm run lint` passes with no errors

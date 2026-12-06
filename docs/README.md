@@ -24,6 +24,7 @@ matches your current task.
 | [`learning-path/`](learning-path/README.md) | Week-by-week study plan: concepts, reading order, self-checks and common mistakes for every task | Before you start each task |
 | [`system-design/`](system-design/README.md) | How Doshomik IELTS is built: layers, data model, auth, request lifecycle, learning engine, content, deployment, decisions | While building, and before Task 10's architecture write-up |
 | [`guide/`](guide/README.md) | How to work: set-up, branches, PRs, conventions | Whenever you open a PR |
+| [`team/`](team/README.md) | For leads: communication, developer assignment and the evaluation framework | Before inviting developers, and every week after |
 | [`glossary.md`](glossary.md) | Words used across the program and the codebase | When a word is unfamiliar |
 
 ## How the pieces fit

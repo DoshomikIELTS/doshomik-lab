@@ -22,16 +22,16 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  subgraph W1[Week 1 · Foundations]
+  subgraph W1[Week 1 · Understand & Build]
     T1[1 Design system] --> T2[2 App shell]
   end
-  subgraph W2[Week 2 · Data and auth]
+  subgraph W2[Week 2 · Data & Security]
     T3[3 Database and vocabulary] --> T4[4 Sign-in] --> T5[5 Route protection]
   end
-  subgraph W3[Week 3 · Learning engine]
+  subgraph W3[Week 3 · Application Logic]
     T6[6 API and services] --> T7[7 Flashcard study] --> T8[8 Vocabulary quiz]
   end
-  subgraph W4[Week 4 · Progress and content]
+  subgraph W4[Week 4 · Product Integration]
     T9[9 Progress dashboard] --> T10[10 Lessons and player]
   end
   T2 --> T3
@@ -39,16 +39,20 @@ flowchart LR
   T8 --> T9
 ```
 
-| Week | Theme | Tasks | Milestone at the end of the week | Learning path |
+| Week | Phase | Tasks | Milestone at the end of the week | Learning path |
 |---|---|---|---|---|
-| 1 | Foundations | 1, 2 | A themed, accessible, responsive shell live on Vercel | [Week 1](../learning-path/week-1-foundations.md) |
-| 2 | Data and auth | 3, 4, 5 | Real data from Postgres, Google sign-in, protected routes, first test suite | [Week 2](../learning-path/week-2-data-and-auth.md) |
-| 3 | Learning engine | 6, 7, 8 | A learner can study a set with flashcards and a quiz, and progress is saved | [Week 3](../learning-path/week-3-learning-engine.md) |
-| 4 | Progress and content | 9, 10 | Dashboard with XP, streaks and reviews; lessons and an exam player; architecture write-up | [Week 4](../learning-path/week-4-progress-and-content.md) |
+| 1 | Understand & Build | 1, 2 | A themed, accessible, responsive shell live on Vercel | [Week 1](../learning-path/week-1-foundations.md) |
+| 2 | Data & Security | 3, 4, 5 | Real data from Postgres, Google sign-in, protected routes, first test suite | [Week 2](../learning-path/week-2-data-and-auth.md) |
+| 3 | Application Logic | 6, 7, 8 | A learner can study a set with flashcards and a quiz, and progress is saved | [Week 3](../learning-path/week-3-learning-engine.md) |
+| 4 | Product Integration | 9, 10 | Dashboard with XP, streaks and reviews; lessons and an exam player; architecture write-up | [Week 4](../learning-path/week-4-progress-and-content.md) |
 
 The days are a guide, not a deadline. Week 2 and Week 3 are the heaviest. If
 you fall behind, finish the acceptance criteria first and leave stretch goals
-for later.
+for later. These are weekly learning targets, not ten equally sized tasks —
+sign-in, the API layer and the practice player are considerably more
+demanding than the others, so working at different speeds across a team is
+expected, not a problem to fix. See [developer assignment](../team/developer-assignment.md)
+for how to run this across 2–3 developers.
 
 ### Levels
 

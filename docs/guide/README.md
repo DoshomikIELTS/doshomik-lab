@@ -41,30 +41,74 @@ The same stack as the real platform, so what you learn carries over:
 Do not add other libraries (state managers, UI kits, animation libraries)
 unless a task says so. Ask a lead first if you think you need one.
 
-## 3. Workflow for every task
+## 3. The development cycle
 
-```bash
-git switch main && git pull
-git switch -c task-03-database        # one branch per task
-# ...build...
-npm run lint && npm test && npm run build
-git push -u origin task-03-database
+Every task, research assignment, bug investigation or code reading issue
+follows the same nine steps. Skipping straight to "Develop" is the most
+common way to waste a day on the wrong approach.
+
+1. **Understand** — read the issue, its requirements and the linked docs.
+2. **Research** — investigate the concepts, libraries or code you don't
+   already know. This is expected work, not a delay.
+3. **Plan** — write down your approach and dependencies, as a comment on the
+   issue or a few lines in a draft PR, before you write code.
+4. **Develop** — branch, implement, commit in small steps:
+
+   ```bash
+   git switch main && git pull
+   git switch -c task-03-database        # one branch per task
+   # ...build...
+   ```
+
+5. **Test** — verify the acceptance criteria, check edge cases, run the suite:
+
+   ```bash
+   npm run lint && npm test && npm run build
+   git push -u origin task-03-database
+   ```
+
+6. **Deploy** — get a working Vercel preview and check it on your phone.
+7. **Submit** — open a pull request **into your own `main`**. The PR
+   template asks for what you built, how you tested it, screenshots (mobile
+   and desktop) and your answers to the issue's review questions. Then
+   submit on [your board](https://doshomikielts.com/dev/board): repo link,
+   PR link and the `https://<something>.vercel.app` demo link. A video
+   walkthrough (2 minutes max) is optional but helps reviewers.
+8. **Review & explain** — answer review comments with new commits on the
+   same branch, then resubmit. Expect to be asked to explain a line you
+   wrote; that's the review doing its job, not a sign something is wrong.
+9. **Merge & learn** — merge once the task is accepted, or once a program
+   reviewer approves the pull request on GitHub. If you have clicked
+   **Connect GitHub** on your board, an approved and merged pull request
+   clears the task automatically (the board checks GitHub when it loads, or
+   click **Check GitHub now**). Use one pull request per task, opened from
+   your own GitHub account into your own repo. Fill in "What I learned" in
+   the PR template before you move on.
+
+### Three habits
+
+- **Blocked for more than an hour?** Ask for help, and say what you already
+  tried. Nobody expects you to have the answer; they expect you to have made
+  an attempt first.
+- **Never submit code you cannot explain.** If you cannot walk a reviewer
+  through a line, rewrite it until you can.
+- **A task is not done because the UI looks right.** Check the acceptance
+  criteria, the tests and the deployed demo, not just the screen.
+
+### Daily progress update
+
+Post a short update wherever your team tracks daily progress (see
+[communication](../team/communication.md) if you are a lead setting this up):
+
+```text
+Yesterday: what did I complete?
+Today: what am I working on?
+Blockers: what am I stuck on, if anything?
+GitHub: issue / PR link
+Demo: Vercel preview link (if available)
 ```
 
-Then:
-
-1. Open a pull request **into your own `main`**. The PR template asks for
-   what you built, how you tested it and screenshots (mobile and desktop).
-2. Wait for the Vercel preview, then check it on your phone.
-3. Submit on [your board](https://doshomikielts.com/dev/board): repo link, PR
-   link and the `https://<something>.vercel.app` demo link. A video walkthrough
-   (2 minutes max) is optional but helps reviewers.
-4. Answer review comments with new commits on the same branch, then resubmit.
-5. Merge once the task is accepted, or once a program reviewer approves the
-   pull request on GitHub. If you have clicked **Connect GitHub** on your board,
-   an approved and merged pull request clears the task automatically (the board
-   checks GitHub when it loads, or click **Check GitHub now**). Use one pull
-   request per task, opened from your own GitHub account into your own repo.
+This is a status update, not a stand-up meeting. A few lines is enough.
 
 ## 4. Conventions (same as production)
 
