@@ -50,10 +50,10 @@ yet.
   [#13](https://github.com/DoshomikIELTS/doshomik-lab/issues/13)) are
   **pinned** to the top of the [issue list](https://github.com/DoshomikIELTS/doshomik-lab/issues),
   Audit 1 first, in that order — start from the top.
-- Every issue also has a **milestone**: "Week 1 — Product QA" (Audit 1),
+- Every issue also has a **milestone**: "Audit 1 — Product QA",
   "Audit 2 — Product QA, second batch", "Audit 3 — System research", or
   "Phases 1–4 — Build Doshomik Lab" for the ten build tasks. Filter the
-  issue list with `milestone:"Week 1 — Product QA"` (swap the title for
+  issue list with `milestone:"Audit 1 — Product QA"` (swap the title for
   yours), or pick it from the [Milestones tab](https://github.com/DoshomikIELTS/doshomik-lab/milestones).
 - Build task issues also carry a `phase-1` to `phase-4` label.
 - To browse the full list oldest-first, which is the same as week order,
