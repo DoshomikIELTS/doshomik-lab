@@ -50,11 +50,11 @@ yet.
   through [Week 8 #61](https://github.com/DoshomikIELTS/doshomik-lab/issues/61).
   It lists that week's issues, what to read and what "done" looks like.
   Only the current week's tracker is open.
-- The three audit trackers ([#11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11),
-  [#12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12),
-  [#13](https://github.com/DoshomikIELTS/doshomik-lab/issues/13)) are
-  **pinned** to the top of the [issue list](https://github.com/DoshomikIELTS/doshomik-lab/issues),
-  Audit 1 first, in that order — start from the top.
+- **Pinned** to the top of the [issue list](https://github.com/DoshomikIELTS/doshomik-lab/issues):
+  the Audit 1 and Audit 2 trackers ([#11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11),
+  [#12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12)) and the
+  current week's tracker ([Week 1 #54](https://github.com/DoshomikIELTS/doshomik-lab/issues/54)).
+  The Audit 3 tracker is [#13](https://github.com/DoshomikIELTS/doshomik-lab/issues/13).
 - Every issue also has a **milestone**: "Audit 1 — Product QA",
   "Audit 2 — Product QA, second batch", "Audit 3 — System research", or
   "Phases 1–4 — Build Doshomik Lab" for the ten build tasks. Filter the

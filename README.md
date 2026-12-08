@@ -46,7 +46,7 @@ read as "now build the thing you just investigated," not "follow these
 instructions blindly."
 
 - **Week by week, one folder each:** [`docs/`](docs/README.md) — everything that week needs, what to do right now
-- **Issues, in order:** the audit trackers are [pinned to the top](../../issues); each build task carries a `phase-1` to `phase-4` label and a "Who and when" table — see [finding the right issue](docs/README.md#finding-the-right-issue-in-order)
+- **Issues, in order:** the current week's tracker and the Audit 1 and 2 trackers are [pinned to the top](../../issues); each build task carries a `phase-1` to `phase-4` label and a suggested week — see [finding the right issue](docs/README.md#finding-the-right-issue-in-order)
 - **Phase 1, the audit:** [the assessment docs](docs/README.md) — two rounds of product QA, then system research
 - **Phases 1–4, Build:** the ten [Lab issues](../../issues) (Task 1 to Task 10)
 - **Where you are going:** [the roadmap](docs/roadmap/README.md) and [skills by level](docs/roadmap/skills.md)
