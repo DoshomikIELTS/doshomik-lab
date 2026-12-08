@@ -1,10 +1,13 @@
-# Week 5: data and auth
+# Phase 2: data and auth (Weeks 3–4)
 
-Tasks 3, 4 and 5. By Friday your lab reads real data from Postgres, signs
-learners in with Google, and protects private pages. This is the heaviest
-week: start Task 3 on Monday.
+Tasks 3, 4 and 5. By the end of Week 4 your lab reads real data from
+Postgres, signs learners in with Google, and protects private pages. This
+is the heaviest phase: start on the Monday of Week 3. The suggested
+order is 3 → 4 → 5. If you do Task 4 first, set up Prisma with only the
+Better Auth tables plus `LearnerProfile` and `LearnerStreak`, and add the
+vocabulary models when you reach Task 3.
 
-System design chapters for this week:
+System design chapters for this phase:
 [02 Data model](../system-design/02-data-model.md) and
 [03 Auth and route protection](../system-design/03-auth-and-route-protection.md).
 
@@ -184,11 +187,11 @@ System design chapters for this week:
 
 ---
 
-## End of week 5 checklist
+## End of Phase 2 checklist
 
 - [ ] Tasks 3–5 submitted
 - [ ] `npm test` runs in under 10 seconds
 - [ ] Nothing secret in the repo history
 - [ ] You can explain the [Builder skills](../roadmap/skills.md#builder-tasks-34-accepted)
 
-Next: [Week 6: learning engine](../week-6/learning-path.md).
+Next: [Phase 3: learning engine](../week-6/learning-path.md).

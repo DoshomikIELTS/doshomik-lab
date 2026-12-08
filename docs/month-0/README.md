@@ -1,6 +1,7 @@
 # Prerequisites (Month 0)
 
-Do this before Task 1. If you already know a topic, do its self-check and
+Do this before Week 1 if you can, and before Task 1 (Week 2) at the
+latest. If you already know a topic, do its self-check and
 move on. Budget: 1–2 weeks part-time if most of it is new.
 
 ## 1. Tools
@@ -118,4 +119,5 @@ Product principles to keep in mind for every task:
 ## Ready?
 
 When the [Recruit checklist](../roadmap/skills.md#recruit-before-task-1) is
-ticked, start [Week 4](../week-4/learning-path.md).
+ticked, start with [Audit 1](../week-1/README.md); Tasks 1–2 and
+[their learning path](../week-4/learning-path.md) follow in Week 2.

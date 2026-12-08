@@ -1,8 +1,9 @@
-# Week 7 — Product Integration (Doshomik Lab, Lab Week 4)
+# Phase 4 — Product Integration (Doshomik Lab, Tasks 9–10)
 
-Opens once Week 6 is submitted. Until then, Tasks 9–10 are closed, not
-missing — a lead reopens each one when its week starts. Final week of
-Month 1.
+This folder holds **Phase 4** (Weeks 7–8, "Progress and lessons"): Tasks
+9–10. Both open once Tasks 1–8 are submitted, and you can do them in
+either order. Until then they are closed, not missing. Final phase of the
+8-week program. The suggested order is 9 → 10.
 
 ## Goal
 
@@ -18,19 +19,19 @@ architecture.
 
 ## Before you start
 
-Read [the learning path for this week](learning-path.md).
+Read [the learning path for this phase](learning-path.md).
 Task 10 ends with `docs/ARCHITECTURE.md` in your own lab — start thinking
 about that write-up while you build, not after.
 
 ## Submission
 
-One PR per task, into your own `main`. Milestone at the end of the week:
+One PR per task, into your own `main`. Milestone at the end of Phase 4:
 dashboard with XP, streaks and reviews; lessons and an exam player;
 architecture write-up. See
 [the developer guide](../guide/README.md#3-the-development-cycle).
 
-## Done with Month 1
+## Done with the Lab
 
-When all ten tasks are accepted you reach **Contributor**: a lead gives you
-access to the production codebase and your first real issue. See
-[the roadmap](../roadmap/README.md#after-month-1).
+When all ten tasks are accepted you reach **Contributor**: from Week 9 a
+lead gives you access to the production codebase and your first real
+issue. See [the roadmap](../roadmap/README.md#after-week-8).

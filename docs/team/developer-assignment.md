@@ -1,62 +1,76 @@
-# Running this with 2–3 developers
+# Assigning work to a developer
 
-Don't hand out ten separate tasks on day one and let everyone disappear into
-their own repo. Start with shared ground, then let people spread out.
+Each student developer goes through the program on their own: they do all
+three audits and build all ten tasks in their own Lab, with a lead or
+reviewer giving feedback along the way. A lead's job is not to split the
+work up, but to make a few small decisions per developer, keep reviews
+moving, and make sure nobody works in isolation.
 
-## Weeks 1–2 (product QA): split by viewport, alternating area by area
+## Who reviews
 
-With 2 developers, Weeks 1–2 run as 40 granular GitHub issues (10 areas ×
-mobile/desktop × 2 weeks) — see [issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)
-and [#12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12). Split
-by **viewport, not by area**, so nobody ends up owning both views of the
-same page — that defeats the point of having two people look. But don't
-fix it so one developer always gets mobile and the other always gets
-desktop either: **who gets which viewport alternates area by area**, so
-each developer ends the two weeks with 20 issues, a genuine mix of both
-viewports (10 mobile, 10 desktop), not 20 of the same one. The checklist
-on #11 and #12 lists who has which issue for each area.
+Give every developer a named reviewer before Week 1. The reviewer:
 
-If a third developer joins, don't add a third viewport (there isn't one) —
-instead split one area's two issues between two people and have the third
-shadow-test both as a second pair of eyes before anything is filed. Hold
-one joint discussion at the end of each week where both developers present
-their findings (`#weekly-showcase`): this is also how each one learns what
-the other found on the viewport they didn't personally test that area on.
+- Accepts audit reports and build tasks on the
+  [board](https://doshomikielts.com/dev/board), or approves the task's pull
+  request on GitHub.
+- Answers questions on the developer's issues and PRs, and in the weekly
+  check-in (see [communication](communication.md)).
+- Asks the developer to walk through their code before accepting a task.
 
-## Week 3 (system research): one component each
+Once a developer is a few tasks in, they can start reviewing other
+students' PRs too: reading code that isn't their own is a skill they will
+need constantly in the production codebase, and the quality of the
+feedback they give is itself a signal (see [evaluation](evaluation.md)).
 
-Assign one real system component per developer (see
-[Week 3: system research](../week-3/README.md)) —
-ideally the component closest to the areas they personally tested in
-Weeks 1–2, since they already have context on it. Then rotate or assign a
-second component if time allows.
+## Audit 1 (Week 1): the core journey
 
-## Month 1, Phase 1 (Tasks 1–2): shared ownership
+Audit 1 covers ten core-journey areas, each on mobile and desktop (see
+[Audit 1](../week-1/README.md) and [issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)).
+By default a developer covers every area on both viewports. If several
+people are auditing at the same time, you can give each one a subset of
+the areas instead, so the week stays manageable — tell them which.
 
-Give every developer the same two tasks, each building their own
-implementation independently:
+## Audit 2 (Week 2): the rest of the site
 
-| Developer | Initial ownership |
+Audit 2 covers the other ten areas, again on both mobile and desktop (see
+[Audit 2](../week-2/README.md) and [issue #12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12)).
+Audit 2 shares Week 2 with Audit 3 and Tasks 1–2, so if several people
+are auditing at the same time, consider giving each one a subset of the
+areas (five is a reasonable load) rather than all ten. Their report covers
+the areas they were given.
+
+## Audit 3 (Week 2): one component
+
+Each developer traces one real system component (see
+[Audit 3](../week-3/README.md)). Let them pick one, or suggest the one
+closest to what they tested in Audits 1–2, since they already have
+context on it. Good choices:
+
+| Component | Trace |
 |---|---|
-| kzmdsamir | Tasks 1–2: own implementation |
-| mdmonjurulislam2071 | Tasks 1–2: own implementation |
-| Developer C (if joining) | Tasks 1–2: own implementation |
+| Vocabulary and learning features | Vocabulary sets → flashcard study → study events and word progress |
+| Authentication and the dashboard | Google sign-in → session → dashboard data |
+| The practice player | Lesson content → exam-style player → grading and saved attempts |
 
-They can research and discuss together, but each one implements and
-explains their own PR. This gives you a direct, same-task comparison of how
-each developer works before anyone has specialised, and it gives the
-developers a shared reference point when they start reviewing each other.
+## Build tasks (Phases 1–4)
 
-## After Phase 1: individual pace
+Every developer builds all ten tasks themselves, in their own Lab. Tasks
+open **by phase**: every task in a phase unlocks once all tasks in the
+earlier phases are submitted, and inside a phase the developer can take
+the tasks in any order (see [the roadmap](../roadmap/README.md)). The
+suggested order is the task number order. Two optional tips for doing a
+task out of order:
 
-Once Tasks 1–2 are submitted, let developers progress through Tasks 3–10
-individually, at their own pace. Task N still unlocks only after Task N−1 is
-submitted (see [the roadmap](../roadmap/README.md)), but developers do not
-need to stay in lockstep with each other.
+- **Task 4 before Task 3:** set up Prisma with only the Better Auth tables
+  plus `LearnerProfile` and `LearnerStreak`; Task 3 adds the vocabulary
+  models later.
+- **Task 8 before Task 6:** save quiz results with a server action straight
+  through Prisma, then switch to the study-event API when building Task 6.
 
-For the backend-heavy tasks (4–6), rotate who reviews whom, so developers
-get practice reading code that isn't their own — a skill they will need
-constantly once they're in the production codebase.
+The weeks are a guide, not a deadline: a developer who falls behind keeps
+going at their own pace rather than skipping ahead. Developers can research
+and discuss with other students, but each one implements and explains
+their own PR.
 
 ## Don't turn this into a race
 

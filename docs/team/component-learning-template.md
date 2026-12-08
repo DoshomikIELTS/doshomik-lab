@@ -1,8 +1,8 @@
 # Component learning document (template)
 
-Used in **Month 2 (Production Familiarisation)**. Production systems are too
-large to understand all at once — a developer should not receive an issue
-about a component they haven't been introduced to. Write one of these per
+Used from **Week 9 (Production Familiarisation)**, after the 8-week
+program. Production systems are too large to understand all at once — a
+developer should not receive an issue about a component they haven't been introduced to. Write one of these per
 production component (vocabulary, auth, study sessions, the practice
 player, …), then assign a developer that component before assigning them
 an issue in it.

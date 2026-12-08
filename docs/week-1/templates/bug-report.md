@@ -11,7 +11,7 @@
 
 **Reported by:** <!-- your GitHub username -->
 
-**Area / Issue:** <!-- which Week 1 issue this came from, e.g. #14 Landing page — Mobile QA -->
+**Area / Issue:** <!-- which Audit 1 issue this came from, e.g. #14 Landing page — Mobile QA -->
 
 **Title:** <!-- One line, specific enough to tell two bugs apart at a glance -->
 

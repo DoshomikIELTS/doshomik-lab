@@ -5,45 +5,50 @@ production codebase.
 
 ```mermaid
 flowchart LR
-  M0[Month 0<br/>Prerequisites] --> A[Assessment phase<br/>Weeks 1-3<br/>Observe]
-  A --> M1[Month 1<br/>Doshomik Lab, 10 tasks<br/>Build]
-  M1 --> M2[Month 2<br/>Production codebase<br/>guided issues · Contribute]
-  M2 --> M3[Month 3<br/>Own a feature<br/>end to end]
-  M3 --> C[Core team]
+  M0[Month 0<br/>Prerequisites] --> P1[Phase 1 · Weeks 1-2<br/>Audit and foundations<br/>Audits 1-3, Tasks 1-2]
+  P1 --> P2[Phase 2 · Weeks 3-4<br/>Data and sign-in<br/>Tasks 3-5]
+  P2 --> P3[Phase 3 · Weeks 5-6<br/>Learning features<br/>Tasks 6-8]
+  P3 --> P4[Phase 4 · Weeks 7-8<br/>Progress and lessons<br/>Tasks 9-10]
+  P4 --> W9[Week 9+<br/>Production codebase<br/>Contribute, then own a feature]
+  W9 --> C[Core team]
 ```
 
-The whole programme is one progression: **Observe → Build → Contribute.**
-The assessment phase and Month 1 are the first two stages; Months 2–3 are
-the third. Onboarding (assessment phase + Month 1) runs 6–7 weeks in total,
-not 4 — Month 2 starts once Month 1 is actually done, not on a fixed
-calendar date.
+The whole programme is one progression: **Audit → Build → Contribute.**
+Onboarding is **8 weeks in four two-week phases**: Phase 1 opens with the
+three audits and the first two Lab tasks, and Phases 2–4 finish the Lab.
+Production work starts from **Week 9**, once all ten tasks are actually
+done, not on a fixed calendar date. Month 0 is the self-paced preparation
+before Week 1.
 
 | Stage | Goal | You finish with | Level |
 |---|---|---|---|
 | Month 0 (self-paced) | Fill gaps in the basics | The [prerequisite checklist](../month-0/README.md) ticked | Recruit |
-| Assessment phase (Weeks 1–3 — Audit & Feedback) | Understand the real product and one real system component before touching code | Two product assessments with bug reports, and a technical system assessment — see [the assessment phase](../README.md) | Recruit |
-| Month 1 (Weeks 4–7 — Build) | Rebuild every core layer of Doshomik IELTS in your own lab | 10 accepted tasks, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Recruit → Contributor |
-| Month 2 (Week 8+ — Contribute, supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
-| Month 3 (Contribute, owned) | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
+| Phase 1 (Weeks 1–2 — Audit and foundations) | Understand the real product and one real system component, then start your Lab | Audits 1–3: two product assessments with bug reports, and a technical system assessment — see [the audit docs](../README.md) — plus Tasks 1–2 | Recruit → Apprentice |
+| Phase 2 (Weeks 3–4 — Data and sign-in) | Add the database, sign-in and route protection to your Lab | Tasks 3–5 accepted | Apprentice → Builder |
+| Phase 3 (Weeks 5–6 — Learning features) | Build the API layer, flashcard study and the vocabulary quiz | Tasks 6–8 accepted | Builder → Engineer |
+| Phase 4 (Weeks 7–8 — Progress and lessons) | Connect it all: progress dashboard, lessons and the practice player | Tasks 9–10 accepted, a live Vercel lab, your own `docs/ARCHITECTURE.md` | Engineer → Contributor |
+| Week 9+ — Contribute (supervised) | Work in the real codebase with a mentor | 3–5 merged production PRs (fixes, tests, small features) | Contributor |
+| Week 9+ — Own a feature | Own one feature from design to deploy | A feature doc in `docs/features/`, the feature live on doshomikielts.com | Contributor → core team |
 
-## Weeks 1–7, day by day
+## Weeks 1–8, day by day
 
 This page is the big picture. For what to actually do each week — the
 exact issue, what to read first, what to submit — see
 [the docs index](../README.md): one folder per week directly under
 `docs/` (`week-1`, `week-2` .. `week-7`), in order.
-[Developer assignment](../team/developer-assignment.md) covers how
-Weeks 1–2's 40 issues split between 2 developers and how Week 3's
-components and the Lab's first tasks get assigned.
+The folder names are older than the phases: `week-1` to `week-3` hold
+Audits 1–3, and `week-4` to `week-7` hold Phases 1–4 (Tasks 1–2, 3–5,
+6–8 and 9–10). [Developer assignment](../team/developer-assignment.md)
+covers how leads assign reviewers, audit areas and the Audit 3 component.
 
 ## Weekly rhythm
 
 How to pace each type of week — what the issue tells you to build is one
 thing, when to do which part of it is another:
 
-| Day | Audit & Feedback (Weeks 1–3) | Build (Weeks 4–7) |
+| Day | Audit weeks (Weeks 1–2) | Build weeks (Weeks 2–8) |
 |---|---|---|
-| Monday | Read the week's assessment assignment. Weeks 1–2: start testing your assigned viewport. Week 3: read your assigned component's entry point files. | Read the week's learning path and the task issue. Read the real system files it lists. Write a short plan in a draft PR. |
+| Monday | Read the audit assignment. Audits 1–2: start testing your areas, mobile and desktop. Audit 3: read your component's entry point files. | Read the week's learning path and the task issue. Read the real system files it lists. Write a short plan in a draft PR. |
 | Tue – Thu | Test, investigate and take notes daily — log bugs as you find them, not all at once at the end. Ask in the team channel after one hour stuck. | Build in small commits. Test as you go. Ask in the team channel after one hour stuck. |
 | Friday | Finish the report, present findings in the weekly discussion, submit on the board. | Run `lint`, `test` and `build`, check the preview on a phone and in dark mode, fill in the PR template, submit on the board. |
 | Weekend | Read one [system design chapter](../system-design/README.md) relevant to your assigned area. | Review one other student's PR if you're a reviewer; otherwise read one [system design chapter](../system-design/README.md). |
@@ -60,13 +65,15 @@ Accepted tasks raise your level on the [board](https://doshomikielts.com/dev/boa
 | Engineer | 7 | You can design APIs, business rules and interactive study screens |
 | Contributor | 10 | You understand the whole system and get access to the production codebase |
 
-Task N unlocks once Task N−1 has been submitted, so you can start the next
-task while a review is pending. Fix review comments before you go two tasks
-ahead.
+Audits open one after another. Build tasks open **by phase**: every task in
+a phase unlocks once all tasks in the earlier phases are submitted, and
+inside a phase you can do them in any order. Because unlocking depends on
+submission, not acceptance, you can start the next phase while a review is
+pending. Fix review comments before you go further ahead.
 
-## After Month 1
+## After Week 8
 
-### Month 2: production codebase
+### Week 9+: production codebase (Contribute)
 
 When you reach Contributor, a lead gives you access to the production
 repository and a first issue. Expect:
@@ -84,7 +91,7 @@ Good first areas, in rising difficulty:
 4. A small feature behind an existing page (a filter, an empty state)
 5. A new API route plus service plus tests
 
-### Month 3: own a feature
+### Then: own a feature
 
 You pick (or are given) one feature from the product roadmap and own it:
 
@@ -97,7 +104,7 @@ You pick (or are given) one feature from the product roadmap and own it:
 ### Where the product is going
 
 The real platform is a modular monolith that grows module by module. Areas
-where student developers will be needed after Month 1:
+where student developers will be needed from Week 9:
 
 | Area | Examples |
 |---|---|
@@ -110,5 +117,5 @@ where student developers will be needed after Month 1:
 ## More
 
 - [Skills by level](skills.md): the checklist of what you should be able to do at each level
-- [Weeks](../README.md) — each Lab week's own `learning-path.md` is in its folder
+- [Weeks](../README.md) — each build phase's own `learning-path.md` is in its folder (`week-4` to `week-7`)
 - [System design handbook](../system-design/README.md)

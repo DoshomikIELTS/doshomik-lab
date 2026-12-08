@@ -1,11 +1,11 @@
 # Developer guide
 
 Everything you need for the programme: set-up, the development cycle (used
-in the assessment weeks too, not just the ten Doshomik Lab tasks),
+in the audits too, not just the ten Doshomik Lab tasks),
 conventions and definition of done. Read it once on day one and come back
 when you get stuck.
 
-For what to study before each Lab task, see that week's own
+For what to study before each Lab task, see that phase's own
 `learning-path.md` in [its folder](../README.md).
 For how the real system works, see the [system design handbook](../system-design/README.md).
 
@@ -162,7 +162,7 @@ fine. Reviewers check that you understand your code, not that it matches ours.
 
 ## 7. How to study, for Doshomik Lab tasks
 
-Each Lab week's `learning-path.md` (in its `docs/week-N/` folder)
+Each build phase's `learning-path.md` (in its folder, `docs/week-4/` to `docs/week-7/`)
 lays out what to learn before the task, docs worth reading, the real-system
 files that explain the idea, a build order, a self-check, common mistakes
 and stretch goals. How to actually use it:

@@ -66,7 +66,7 @@ on `(userId, nextReviewAt)` once that query matters.
 
 Beyond the lab: algorithms like SM-2 (used by Anki) or FSRS adapt the
 interval per word from the learner's history. They need more data per word
-(ease factor, last interval) and are a good Month 3 project.
+(ease factor, last interval) and are a good "own a feature" project once you are in the production codebase.
 
 ## XP: derived, never stored
 

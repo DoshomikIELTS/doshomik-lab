@@ -64,7 +64,7 @@ database or a browser? If the rule lives in `src/lib`, yes.
 
 ## Domains in the real system
 
-You only rebuild the first four in Month 1. The rest are good reading.
+You only rebuild the first four in the Lab (Tasks 1–10). The rest are good reading.
 
 | Domain | Main folders | Feature doc |
 |---|---|---|

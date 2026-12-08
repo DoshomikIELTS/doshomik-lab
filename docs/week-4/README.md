@@ -1,9 +1,12 @@
-# Week 4 — Understand & Build (Doshomik Lab, Lab Week 1)
+# Phase 1 — Understand & Build (Doshomik Lab, Tasks 1–2)
 
-Month 1's first week. Opens once the assessment phase (Weeks 1–3) is
-accepted — until then [Task 1](https://github.com/DoshomikIELTS/doshomik-lab/issues/1)
+This folder holds the build half of **Phase 1** (Weeks 1–2, "Audit and
+foundations"): Tasks 1–2, done in **Week 2** alongside Audits 2 and 3.
+Until then [Task 1](https://github.com/DoshomikIELTS/doshomik-lab/issues/1)
 and [Task 2](https://github.com/DoshomikIELTS/doshomik-lab/issues/2) are
-closed, not missing. A lead reopens them when this week starts.
+closed, not missing.
+
+Task 1 comes first: Task 2's shell is built on its design system.
 
 ## Goal
 
@@ -19,14 +22,14 @@ design and deployment — by building the shell every later task sits on.
 
 ## Before you start
 
-Read [the learning path for this week](learning-path.md)
+Read [the learning path for this phase](learning-path.md)
 first — concepts, reading order and self-checks, in that order, before you
 write code. Set up your own `doshomik-lab` copy per
 [the developer guide](../guide/README.md#1-set-up) if you haven't yet.
 
 ## Submission
 
-One PR per task, into your own `main`. Milestone at the end of the week: a
+One PR per task, into your own `main`. Milestone at the end of Phase 1: a
 themed, accessible, responsive shell live on Vercel. See
 [the developer guide](../guide/README.md#3-the-development-cycle) for
 the full nine-step cycle.

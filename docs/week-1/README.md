@@ -1,26 +1,25 @@
-# Week 1: Product exploration & QA
+# Audit 1: Product exploration & QA
+
+This folder holds **Audit 1** (Phase 1, Week 1).
 
 A black-box assessment. Use [doshomikielts.com](https://doshomikielts.com)
 as a learner would, without looking at its source code yet (that's
-[Week 3](../week-3/README.md)). Your job is to understand the
+Audit 3, in [`week-3/`](../week-3/README.md)). Your job is to understand the
 product and find real problems, not to hit a quota of bugs.
 
 **Status:** this week's tracker ([#11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11))
-and its 20 sub-issues are the only ones open right now. Week 2 and Week 3's
-issues are closed as "not planned" until this week is submitted and
-accepted - they get reopened then, not before, so don't start them early.
+and its 20 sub-issues are the only ones open right now. Audit 2 and
+Audit 3's issues (and the build tasks) are closed as "not planned" until
+Audit 1 is submitted - audits open one after another, so don't start them
+early.
 
-## The 10 areas, split by viewport across 2 developers
+## The 10 areas, on mobile and desktop
 
 Ten core-journey areas, each tested separately on mobile and desktop — 20
-sub-issues under [the Week 1 tracker](https://github.com/DoshomikIELTS/doshomik-lab/issues/11).
-Split by **viewport, not by area**, so nobody ends up owning both views
-of the same area — but who gets which viewport **alternates area by
-area**, so each developer ends the week with a genuine mix of both (5
-mobile, 5 desktop), not 10 of the same one. **kzmdsamir** and
-**mdmonjurulislam2071** each get 10 issues; the checklist on
-[issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)
-says who has which one.
+sub-issues under [the Audit 1 tracker](https://github.com/DoshomikIELTS/doshomik-lab/issues/11).
+You cover both viewports of every area. (If several people are auditing
+at the same time, your lead may give you a subset of the areas instead —
+then cover both viewports of the areas you were given.)
 
 The table is ordered **easiest to most complex** — work through it top to
 bottom instead of jumping around. Static/view-only pages and single-step
@@ -43,12 +42,11 @@ visible straight from the GitHub issue list without opening anything.
 | 9 | Practice | `/practice`, `/practice/[setId]` |
 | 10 | Mock tests | `/mock-tests`, `/mock-tests/[mockId]` |
 
-Each area gets its own mobile-view issue and desktop-view issue, assigned
-to whichever of you doesn't have the other one for that area — see the
+Each area has its own mobile-view issue and desktop-view issue — see the
 checklist on [issue #11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11)
-for the exact issue numbers and names. Compare notes with your teammate
-on an area once you're both done with it — a bug that looks mobile-only
-or desktop-only sometimes isn't.
+for the exact issue numbers and names. When you finish both views of an
+area, compare what you saw on each: a bug that looks mobile-only or
+desktop-only sometimes isn't.
 
 ## Assignments
 
@@ -97,5 +95,5 @@ thinking about the product, not just testing for crashes.
 
 ## Submission
 
-Follow [the assessment phase's submission guidance](../README.md#submitting):
+Follow [the audits' submission guidance](../README.md#submitting):
 reports live in your own repo, linked from your board.

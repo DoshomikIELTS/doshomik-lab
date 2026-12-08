@@ -1,19 +1,19 @@
 # Product Assessment Report
 
 > **How to use this:** one copy of this file for the whole week, covering
-> all 10 of your assigned sub-issues — not one per issue (that's what
+> all of your sub-issues — not one per issue (that's what
 > `bug-report.md` is for). Save it in your own repo as
 > `reports/week-1/product-assessment.md` and link it from your board once
 > done. In each list section below, use the `[Area — Viewport]` tag so a
-> reader can tell which of your 10 issues an entry came from without
+> reader can tell which of your issues an entry came from without
 > asking. "No issues found" is a valid entry for a section — write what
 > you actually checked, not nothing.
 
 **Developer:** <!-- your GitHub username -->
 
-**Week:** 1
+**Audit:** 1 (Phase 1, Week 1)
 
-**Areas covered:** <!-- list your 10 issue numbers, e.g. #14, #17, #18, ... -->
+**Areas covered:** <!-- list your issue numbers, e.g. #14, #15, #16, ... -->
 
 ## 1. Product overview
 

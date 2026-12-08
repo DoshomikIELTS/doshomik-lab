@@ -2,12 +2,13 @@
 
 The goal is not "who wrote the most code" or "who finished first." It is
 identifying who is becoming a reliable engineer — someone who can be handed
-a real issue in Month 2 with a mentor, and a real subsystem in Month 3.
+a real issue in the production codebase with a mentor from Week 9, and
+then a real subsystem of their own.
 
-## Weeks 1–3: Observe
+## Audits 1–3
 
-The Audit & Feedback weeks (the [assessment phase](../README.md))
-use a different rubric from Month 1 — it isn't measuring code, so don't
+The three audits in Phase 1 (Weeks 1–2, see [the audit docs](../README.md))
+use a different rubric from the build tasks — they aren't measuring code, so don't
 force code-shaped criteria onto it.
 
 | Evaluation area | Weight |
@@ -31,7 +32,10 @@ Watch instead for:
 - **Learning speed:** can they make sense of a component they've never
   touched, in a week?
 
-## Month 1 onward: Build and beyond
+Judge each report against what that developer was asked to cover (all
+areas, or the subset their lead gave them) and the component they chose.
+
+## Build tasks (Phases 1–4) and beyond
 
 ## Dimensions and weights
 
@@ -65,8 +69,8 @@ Watch instead for:
   for problem-solving and the ability to explain decisions, not just a
   working demo.
 - **Weekly reviews** (`#weekly-reviews` in [communication](communication.md))
-  — a short, regular checkpoint rather than a surprise at the end of the
-  month.
+  — a short, regular checkpoint rather than a surprise at the end of a
+  phase.
 - **Review rotation** — once developers start reviewing each other's PRs
   (see [developer assignment](developer-assignment.md)), the quality of the
   feedback they give is itself a signal, for both communication and the

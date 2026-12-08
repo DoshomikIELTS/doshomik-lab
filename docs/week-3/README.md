@@ -1,31 +1,37 @@
-# Week 3: System research
+# Audit 3: System research
 
-Weeks 1–2 told you whether a developer can use and evaluate the product.
-Week 3 tells you whether they can think like a software engineer. You get
+This folder holds **Audit 3** (Phase 1, Week 2). It runs in the same week
+as Audit 2 and Tasks 1–2.
+
+Audits 1–2 told you whether a developer can use and evaluate the product.
+Audit 3 tells you whether they can think like a software engineer. You get
 **read-only** access to [`DoshomikIELTS/intro`](https://github.com/DoshomikIELTS/intro)
 and the [system design handbook](../system-design/README.md), and connect
 what you observed on the live site to how it's actually built.
 
 ## Assignment A: component exploration
 
-Each developer is assigned one component, chosen to connect back to the
-areas they already tested in Weeks 1–2:
+You trace one component: pick one, or take the one your lead suggests —
+ideally one that connects back to areas you already tested in Audits 1–2:
 
 | Component | Where it lives (roughly) | Connects to |
 |---|---|---|
-| Authentication & accounts | `src/app/api/auth`, `src/lib/auth.ts`, `src/services/profile.ts` | Login, register (Week 1) |
-| Vocabulary & learning | `src/services/vocabulary.ts`, `vocab-practice.ts`, `vocab-progress.ts` | Vocabulary, flashcards, quiz (Week 1) |
-| Mock tests & skill practice | `src/app/mock-tests`, `src/services/practice/`, `reading/`, `listening/`, `speaking/` | Mock tests, practice (Week 1) |
-| Dashboard & progress | `src/services/dashboard.ts`, `progress.ts`, `readiness.ts`, `study-plan.ts` | Dashboard (Week 1), study plan (Week 2) |
-| Community & notifications | `src/services/posts.ts`, `social.ts`, `notifications.ts` | Community, notifications (Week 2) |
-| Profile & achievements | `src/services/profile.ts`, `public-profile.ts`, `achievements.ts`, `team-badges.ts` | Profile, public profiles, achievements (Week 2) |
+| Authentication & accounts | `src/app/api/auth`, `src/lib/auth.ts`, `src/services/profile.ts` | Login, register (Audit 1) |
+| Vocabulary & learning | `src/services/vocabulary.ts`, `vocab-practice.ts`, `vocab-progress.ts` | Vocabulary, flashcards, quiz (Audit 1) |
+| Mock tests & skill practice | `src/app/mock-tests`, `src/services/practice/`, `reading/`, `listening/`, `speaking/` | Mock tests, practice (Audit 1) |
+| Dashboard & progress | `src/services/dashboard.ts`, `progress.ts`, `readiness.ts`, `study-plan.ts` | Dashboard (Audit 1), study plan (Audit 2) |
+| Community & notifications | `src/services/posts.ts`, `social.ts`, `notifications.ts` | Community, notifications (Audit 2) |
+| Profile & achievements | `src/services/profile.ts`, `public-profile.ts`, `achievements.ts`, `team-badges.ts` | Profile, public profiles, achievements (Audit 2) |
 
-Your lead assigns the component — ideally the one closest to the areas you
-personally tested in Weeks 1–2, since you already have context on it.
+Some good end-to-end traces to start from:
+
+- **Vocabulary and learning features:** vocabulary sets → flashcard study → study events and word progress
+- **Authentication and the dashboard:** Google sign-in → session → dashboard data
+- **The practice player:** a practice set → the exam-style player → grading and saved attempts
 
 ## Assignment B: architecture investigation
 
-Document, for your assigned component:
+Document, for your component:
 
 1. What does this component do?
 2. Where does its frontend implementation live?
@@ -38,7 +44,7 @@ Document, for your assigned component:
 
 ## Assignment C: technical research
 
-Take one or two genuine issues from your Week 1 bug reports that touch this
+Take one or two genuine issues from your Audit 1–2 bug reports that touch this
 component (or the closest component you can find one for) and investigate
 possible solutions:
 
@@ -55,10 +61,10 @@ where you'll practise shipping the fix.
 ## Deliverable
 
 [The technical system assessment template](templates/technical-system-assessment.md),
-filled in for your assigned component.
+filled in for your component.
 
-**One important distinction:** Week 1 alone only tests black-box product
-QA. This week is what actually tells a reviewer whether you understand a
+**One important distinction:** Audits 1–2 only test black-box product
+QA. This audit is what actually tells a reviewer whether you understand a
 real system — don't skip straight to "recommendations" without reading the
 actual code.
 
@@ -73,5 +79,5 @@ actual code.
 
 ## Submission
 
-Follow [the assessment phase's submission guidance](../README.md#submitting):
+Follow [the audits' submission guidance](../README.md#submitting):
 reports live in your own repo, linked from your board.

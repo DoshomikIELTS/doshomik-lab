@@ -1,9 +1,10 @@
-# Week 4: foundations
+# Phase 1: foundations (Week 2)
 
-Tasks 1 and 2. By Friday your lab looks like Doshomik, works in both themes,
-and has the navigation every page will use.
+Tasks 1 and 2, in Week 2 alongside Audits 2 and 3. By the end of the week
+your lab looks like Doshomik, works in both themes, and has the navigation
+every page will use.
 
-System design chapter for this week:
+System design chapter for this phase:
 [07 Frontend architecture](../system-design/07-frontend-architecture.md).
 
 ---
@@ -127,10 +128,10 @@ System design chapter for this week:
 
 ---
 
-## End of week 4 checklist
+## End of Phase 1 checklist
 
 - [ ] Both tasks submitted on the board
 - [ ] Lighthouse accessibility ≥ 95 on `/`
 - [ ] You can explain the [Apprentice skills](../roadmap/skills.md#apprentice-tasks-12-accepted)
 
-Next: [Week 5: data and auth](../week-5/learning-path.md).
+Next: [Phase 2: data and auth](../week-5/learning-path.md).

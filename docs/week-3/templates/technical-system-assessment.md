@@ -24,7 +24,7 @@
 ## 5. Identified issues
 
 <!-- Bugs, technical limitations and potential improvements you found while
-     reading, including anything from your Week 1 bug reports that lives
+     reading, including anything from your Audit 1–2 bug reports that lives
      in this component. -->
 
 ## 6. Technical research

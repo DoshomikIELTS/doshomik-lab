@@ -60,7 +60,7 @@ list when they ask you questions about your PR.
 - [ ] Draw the system's layers and trace one user action from the click to the database row
 - [ ] Explain three trade-offs in your design and what you would change at 100× the users
 
-## Beyond Month 1
+## Beyond the Lab (Week 9+)
 
 What the core team expects over time:
 

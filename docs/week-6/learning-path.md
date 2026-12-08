@@ -1,10 +1,13 @@
-# Week 6: learning engine
+# Phase 3: learning engine (Weeks 5–6)
 
-Tasks 6, 7 and 8. By Friday a learner can study a set with flashcards and a
-quiz, and every answer updates their word progress in the database. This is
-the heart of the product.
+Tasks 6, 7 and 8. By the end of Week 6 a learner can study a set with
+flashcards and a quiz, and every answer updates their word progress in the
+database. This is the heart of the product. The suggested order is
+6 → 7 → 8. If you do Task 8 first, save quiz results with a server
+action straight through Prisma, then switch to the study-event API when
+you build Task 6.
 
-System design chapters for this week:
+System design chapters for this phase:
 [04 Request lifecycle](../system-design/04-request-lifecycle.md) and
 [05 Learning engine](../system-design/05-learning-engine.md).
 
@@ -193,11 +196,11 @@ System design chapters for this week:
 
 ---
 
-## End of week 6 checklist
+## End of Phase 3 checklist
 
 - [ ] Tasks 6–8 submitted
 - [ ] Every transition of your state machine has a test
 - [ ] A learner can study, quiz, and see progress saved after reload
 - [ ] You can explain the [Engineer skills](../roadmap/skills.md#engineer-tasks-57-accepted)
 
-Next: [Week 7: progress and content](../week-7/learning-path.md).
+Next: [Phase 4: progress and content](../week-7/learning-path.md).

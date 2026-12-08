@@ -2,7 +2,9 @@
 
 **Developer:**
 
-**Week:** 1
+**Audit:** 2 (Phase 1, Week 2)
+
+**Areas covered:** <!-- your areas, each on both mobile and desktop -->
 
 ## 1. Product overview
 

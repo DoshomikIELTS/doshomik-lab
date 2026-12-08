@@ -20,7 +20,7 @@ File paths in these chapters refer to that repository unless they say "your lab"
 | 07 | [Frontend architecture](07-frontend-architecture.md): tokens, themes, Server vs Client Components, hooks, mobile and accessibility | Task 1, 2, 7 |
 | 08 | [Deployment and operations](08-deployment-and-operations.md): Vercel for the lab, the production server, CI, migrations, environment | Every task |
 | 09 | [Design decisions](09-design-decisions.md): why things are the way they are, with trade-offs | Task 10 write-up |
-| 10 | [System design exercises](10-exercises.md): questions to practise scaling and trade-off thinking | After Month 1 |
+| 10 | [System design exercises](10-exercises.md): questions to practise scaling and trade-off thinking | During Phases 2–4 and from Week 9 |
 
 ## The system in one picture
 
@@ -73,8 +73,8 @@ flowchart TB
 | Vocabulary quiz (distractors, fuzzy answers) | Yes | 8 |
 | Dashboard (XP, streaks, spaced repetition) | Yes | 9 |
 | Lessons and exam-style player | Yes, simplified | 10 |
-| Grammar library, Skill Academy, mock tests | Read only | Month 2 |
-| Speaking with Dot, voice APIs | Read only | Month 2+ |
-| Community, notifications, profiles, achievements | Read only | Month 2+ |
-| Admin, hiring, dev program | Read only | Month 2+ |
-| Production server, CI deploy, backups | Read only | Month 2+ |
+| Grammar library, Skill Academy, mock tests | Read only | Week 9+ |
+| Speaking with Dot, voice APIs | Read only | Week 9+ |
+| Community, notifications, profiles, achievements | Read only | Week 9+ |
+| Admin, hiring, dev program | Read only | Week 9+ |
+| Production server, CI deploy, backups | Read only | Week 9+ |

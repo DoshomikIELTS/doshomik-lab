@@ -1,10 +1,10 @@
-# Week 7: progress and content
+# Phase 4: progress and content (Weeks 7–8)
 
-Tasks 9 and 10. By Friday learners see why they should come back tomorrow,
-can read lessons and take an exam-style test, and you have written down how
-your whole system works.
+Tasks 9 and 10, in either order. By the end of Week 8 learners see why
+they should come back tomorrow, can read lessons and take an exam-style
+test, and you have written down how your whole system works.
 
-System design chapters for this week:
+System design chapters for this phase:
 [05 Learning engine](../system-design/05-learning-engine.md),
 [06 Content and practice player](../system-design/06-content-and-practice-player.md)
 and [09 Design decisions](../system-design/09-design-decisions.md).
@@ -129,10 +129,10 @@ and [09 Design decisions](../system-design/09-design-decisions.md).
 
 ---
 
-## End of Month 1
+## End of Phase 4
 
 - [ ] All 10 tasks accepted: you are a **Contributor**
 - [ ] Your lab's `docs/ARCHITECTURE.md` explains your system to a stranger
 - [ ] You can explain the [Contributor skills](../roadmap/skills.md#contributor-all-10-tasks-accepted)
 
-Next: [Month 2 in the roadmap](../roadmap/README.md#month-2-production-codebase).
+Next: [Week 9+ in the roadmap](../roadmap/README.md#week-9-production-codebase-contribute).

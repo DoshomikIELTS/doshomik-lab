@@ -3,6 +3,20 @@
 The training environment for the **Doshomik Engineering Onboarding**
 programme: four two-week phases, 8 weeks in all ([doshomikielts.com/dev](https://doshomikielts.com/dev)).
 
+## Who this is for
+
+Student developers who want real engineering experience on a product people
+actually use. You don't need to know the whole stack yet: you need to be
+curious, willing to read unfamiliar code, and happy to ask questions. Over
+8 weeks you go from testing the live product to rebuilding its core
+features in your own repo, with a reviewer giving feedback on every task.
+Finish all ten tasks and you join the real codebase.
+
+Interested? Start at [doshomikielts.com/dev](https://doshomikielts.com/dev)
+and press **Join the team**. A lead approves you, and from then on a
+reviewer gives you feedback on every audit and task you submit. You work
+at your own desk, on your own repo, at your own pace within each phase.
+
 ## What this is, and what it is not
 
 Doshomik Lab is where you build the engineering foundation you need before
@@ -12,8 +26,7 @@ small version of Doshomik IELTS from scratch, in your own repo.
 
 **This is not a request to rebuild the production platform in eight weeks,**
 and it is not even where the program starts. What you are building toward — and
-what the role actually looks like day to day — is closer to what came up at
-your interview: reading unfamiliar code, investigating and reproducing
+what the work actually looks like day to day — is reading unfamiliar code, investigating and reproducing
 bugs, researching an approach before writing it, and eventually shipping
 small, well-defined changes to a real codebase. So the program starts there
 too: **four phases of two weeks each, 8 weeks before any production access.**
@@ -45,28 +58,22 @@ instructions blindly."
 - **The real system, for reference:** [DoshomikIELTS/intro](https://github.com/DoshomikIELTS/intro)
 - **Your board, submissions and reviews:** [doshomikielts.com/dev/board](https://doshomikielts.com/dev/board)
 
-## Each week, you work on different things
+## Your 8 weeks
 
-From Audit 2 on, the two of you never work on the same thing in the same
-week. Audits are split between you; in each build phase you start on
-different tasks and swap halfway, so you each still build all ten tasks in
-your own Lab.
+| Week | Phase | What you do |
+|---|---|---|
+| 1 | 1 | **Audit 1:** test the core learner journey on mobile and desktop, and report what you find |
+| 2 | 1 | **Audit 2:** test the rest of the site · **Audit 3:** trace one real component end to end · **Task 1** Design system → **Task 2** App shell |
+| 3–4 | 2 | **Tasks 3–5:** database and vocabulary, sign-in, route protection |
+| 5–6 | 3 | **Tasks 6–8:** API and services, flashcard study, vocabulary quiz |
+| 7–8 | 4 | **Tasks 9–10:** progress dashboard, lessons and practice player |
+| 9+ | — | Work in the real codebase |
 
-| Week | Phase | kzmdsamir | mdmonjurulislam2071 |
-|---|---|---|---|
-| 1 | 1 | Audit 1 (split by viewport) | Audit 1 (split by viewport) |
-| 2 | 1 | Audit 2 (areas 1–5) · Audit 3 (learning features) · Task 1 → Task 2 | Audit 2 (areas 6–10) · Audit 3 (auth & dashboard) · Task 1 → Task 2 |
-| 3 | 2 | Task 3 | Task 4 |
-| 4 | 2 | Task 4 → Task 5 | Task 3 → Task 5 |
-| 5 | 3 | Task 6 | Task 8 |
-| 6 | 3 | Task 7 → Task 8 | Task 6 → Task 7 |
-| 7 | 4 | Task 9 | Task 10 |
-| 8 | 4 | Task 10 | Task 9 |
-
-When you do a task out of the usual order (for example Task 4 before
-Task 3), its issue has a note on what to set up first. See
-[developer assignment](docs/team/developer-assignment.md) for how work is
-split.
+Inside a phase, take the tasks in number order unless you have a reason not
+to; the board lets you do them in any order. A couple of tasks have tips
+in their issue for when you do them out of order (for example Task 4
+before Task 3). Stuck or behind? Say so early on Discord or to your lead:
+the weeks are a guide, and a well-finished task beats a rushed one.
 
 ## Phase 1: Audit & Feedback (Weeks 1–2)
 
@@ -74,11 +81,11 @@ Before you write much code of your own, understand what you're rebuilding
 and why it's built that way: two rounds of product QA, then system
 research, alongside your first two Lab tasks.
 
-| Audit | When | Assignment | Split | Deliverable |
-|---|---|---|---|---|
-| 1 | Week 1 | [Product QA](docs/week-1/README.md) ([issue #11](../../issues/11), 20 sub-issues) — use the real site, find and document real bugs and usability issues | By viewport: same areas, one of you on mobile, the other on desktop | A product assessment report and your bug reports |
-| 2 | Week 2 | [Product QA, second batch](docs/week-2/README.md) ([issue #12](../../issues/12), 20 sub-issues) — the rest of the site | By area: five areas each, both viewports | A product assessment report for your areas and your bug reports |
-| 3 | Week 2 | [System research](docs/week-3/README.md) ([issue #13](../../issues/13)) — read-only access to one real component, trace its architecture and data flow | One component each | A technical system assessment and an implementation proposal for a bug you found in Audits 1–2 |
+| Audit | When | Assignment | Deliverable |
+|---|---|---|---|
+| 1 | Week 1 | [Product QA](docs/week-1/README.md) ([issue #11](../../issues/11), 20 sub-issues) — use the real site, find and document real bugs and usability issues | A product assessment report and your bug reports |
+| 2 | Week 2 | [Product QA, second batch](docs/week-2/README.md) ([issue #12](../../issues/12), 20 sub-issues) — the rest of the site | A product assessment report and your bug reports |
+| 3 | Week 2 | [System research](docs/week-3/README.md) ([issue #13](../../issues/13)) — read-only access to one real component, trace its architecture and data flow | A technical system assessment and an implementation proposal for a bug you found in Audits 1–2 |
 
 See [the assessment docs](docs/README.md) for the full assignments,
 templates and what reviewers look for. (The doc folders keep their
