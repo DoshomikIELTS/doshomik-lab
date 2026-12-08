@@ -60,14 +60,20 @@ instructions blindly."
 
 ## Your 8 weeks
 
-| Week | Phase | What you do |
-|---|---|---|
-| 1 | 1 | **Audit 1:** test the core learner journey on mobile and desktop, and report what you find |
-| 2 | 1 | **Audit 2:** test the rest of the site · **Audit 3:** trace one real component end to end · **Task 1** Design system → **Task 2** App shell |
-| 3–4 | 2 | **Tasks 3–5:** database and vocabulary, sign-in, route protection |
-| 5–6 | 3 | **Tasks 6–8:** API and services, flashcard study, vocabulary quiz |
-| 7–8 | 4 | **Tasks 9–10:** progress dashboard, lessons and practice player |
-| 9+ | — | Work in the real codebase |
+Each week has a tracker issue with that week's checklist, reading and
+end-of-week goals. Start each week by opening its tracker.
+
+| Week | Phase | Tracker | What you do |
+|---|---|---|---|
+| 1 | 1 | [#54](../../issues/54) | **Audit 1:** test the core learner journey on mobile and desktop, and report what you find |
+| 2 | 1 | [#55](../../issues/55) | **Audit 2:** test the rest of the site · **Audit 3:** trace one real component end to end · **Task 1** Design system → **Task 2** App shell |
+| 3 | 2 | [#56](../../issues/56) | **Task 3** Database and vocabulary · **Task 4** Sign-in |
+| 4 | 2 | [#57](../../issues/57) | **Task 5** Route protection, and finish Phase 2 |
+| 5 | 3 | [#58](../../issues/58) | **Task 6** API and services · **Task 7** Flashcard study |
+| 6 | 3 | [#59](../../issues/59) | **Task 8** Vocabulary quiz, and finish Phase 3 |
+| 7 | 4 | [#60](../../issues/60) | **Task 9** Progress dashboard |
+| 8 | 4 | [#61](../../issues/61) | **Task 10** Lessons and practice player, and wrap up |
+| 9+ | — | — | Work in the real codebase |
 
 Inside a phase, take the tasks in number order unless you have a reason not
 to; the board lets you do them in any order. A couple of tasks have tips

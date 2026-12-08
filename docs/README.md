@@ -45,6 +45,11 @@ for later phases are intentionally closed until you reach them — see
 below. If you can't find an issue you expect, you're not meant to have it
 yet.
 
+- **Each week has a tracker issue** (labelled `tracker` and `week-1` to
+  `week-8`): [Week 1 #54](https://github.com/DoshomikIELTS/doshomik-lab/issues/54)
+  through [Week 8 #61](https://github.com/DoshomikIELTS/doshomik-lab/issues/61).
+  It lists that week's issues, what to read and what "done" looks like.
+  Only the current week's tracker is open.
 - The three audit trackers ([#11](https://github.com/DoshomikIELTS/doshomik-lab/issues/11),
   [#12](https://github.com/DoshomikIELTS/doshomik-lab/issues/12),
   [#13](https://github.com/DoshomikIELTS/doshomik-lab/issues/13)) are
