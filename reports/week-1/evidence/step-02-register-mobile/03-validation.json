@@ -1,0 +1,29 @@
+{
+  "formExists": false,
+  "totalInputs": 1,
+  "inputs": [
+    {
+      "name": "",
+      "type": "search",
+      "placeholder": "Search lessons, vocabulary, mock tests…",
+      "required": false,
+      "disabled": false,
+      "id": ""
+    }
+  ],
+  "emptyValidation": [
+    {
+      "name": "",
+      "type": "search",
+      "required": false,
+      "valid": true,
+      "valueMissing": false
+    }
+  ],
+  "invalidEmailResult": {
+    "tested": false,
+    "reason": "Email input not found"
+  },
+  "passwordFields": [],
+  "note": "These checks inspect native field validation. Application-specific validation and registration submission require further testing."
+}

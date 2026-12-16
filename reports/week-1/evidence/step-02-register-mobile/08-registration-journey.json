@@ -1,0 +1,166 @@
+{
+  "requestedURL": "https://doshomikielts.com/register",
+  "responseStatus": 200,
+  "navigationHistory": [
+    "https://doshomikielts.com/register",
+    "https://doshomikielts.com/register"
+  ],
+  "currentURL": "https://doshomikielts.com/register",
+  "heading": [
+    "Create your account"
+  ],
+  "visibleControls": [
+    {
+      "tag": "A",
+      "text": "দশমিক.\nIELTS",
+      "type": null,
+      "href": "/",
+      "placeholder": null,
+      "ariaLabel": "Doshomik IELTS home"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "href": null,
+      "placeholder": null,
+      "ariaLabel": "Menu"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Continue with Google",
+      "type": "button",
+      "href": null,
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Facebook\nCOMING SOON",
+      "type": "button",
+      "href": null,
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "BUTTON",
+      "text": "X\nCOMING SOON",
+      "type": "button",
+      "href": null,
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Terms",
+      "type": null,
+      "href": "/terms",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Privacy Policy",
+      "type": null,
+      "href": "/privacy",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Sign in",
+      "type": null,
+      "href": "/login",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Doshomik.\nIELTS",
+      "type": null,
+      "href": "/",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "type": null,
+      "href": "https://github.com/DoshomikIELTS/doshomik-lab",
+      "placeholder": null,
+      "ariaLabel": "Doshomik Lab on GitHub (opens in a new tab)"
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "type": null,
+      "href": "https://discord.gg/2H9bSDtKA",
+      "placeholder": null,
+      "ariaLabel": "Doshomik IELTS on Discord (opens in a new tab)"
+    },
+    {
+      "tag": "A",
+      "text": "About",
+      "type": null,
+      "href": "/about",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Team",
+      "type": null,
+      "href": "/team",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Contact",
+      "type": null,
+      "href": "/contact",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Careers",
+      "type": null,
+      "href": "/hiring",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Privacy",
+      "type": null,
+      "href": "/privacy",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Terms",
+      "type": null,
+      "href": "/terms",
+      "placeholder": null,
+      "ariaLabel": null
+    },
+    {
+      "tag": "A",
+      "text": "Data deletion",
+      "type": null,
+      "href": "/data-deletion",
+      "placeholder": null,
+      "ariaLabel": null
+    }
+  ],
+  "formsFound": 0,
+  "inputsFound": [
+    {
+      "type": "search",
+      "name": "",
+      "placeholder": "Search lessons, vocabulary, mock tests…"
+    }
+  ]
+}

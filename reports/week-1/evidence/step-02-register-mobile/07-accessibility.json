@@ -1,0 +1,349 @@
+{
+  "totalElements": 28,
+  "elements": [
+    {
+      "tag": "A",
+      "text": "দশমিক.\nIELTS",
+      "href": "/",
+      "ariaLabel": "Doshomik IELTS home",
+      "title": null,
+      "targetWidth": 68,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Home",
+      "href": "/",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Fundamentals",
+      "href": "/fundamentals",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Skill Academy",
+      "href": "/skill-academy",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Mock Tests",
+      "href": "/mock-tests",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Community",
+      "href": "/community",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Careers",
+      "href": "/hiring",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "href": null,
+      "ariaLabel": "Search (Ctrl+K)",
+      "title": "Search (Ctrl+K)",
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "href": null,
+      "ariaLabel": "Toggle dark mode",
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Sign In",
+      "href": "/login",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "href": null,
+      "ariaLabel": "Menu",
+      "title": null,
+      "targetWidth": 34,
+      "targetHeight": 34,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "text": "",
+      "href": null,
+      "ariaLabel": "Search lessons, vocabulary sets and mock tests",
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Esc",
+      "href": null,
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 0,
+      "targetHeight": 0,
+      "visible": false,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Continue with Google",
+      "href": null,
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 261,
+      "targetHeight": 48,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Facebook\nCOMING SOON",
+      "href": null,
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 261,
+      "targetHeight": 48,
+      "visible": true,
+      "disabled": true
+    },
+    {
+      "tag": "BUTTON",
+      "text": "X\nCOMING SOON",
+      "href": null,
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 261,
+      "targetHeight": 48,
+      "visible": true,
+      "disabled": true
+    },
+    {
+      "tag": "A",
+      "text": "Terms",
+      "href": "/terms",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 33,
+      "targetHeight": 15,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Privacy Policy",
+      "href": "/privacy",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 73,
+      "targetHeight": 15,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Sign in",
+      "href": "/login",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 43,
+      "targetHeight": 18,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Doshomik.\nIELTS",
+      "href": "/",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 102,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "https://github.com/DoshomikIELTS/doshomik-lab",
+      "ariaLabel": "Doshomik Lab on GitHub (opens in a new tab)",
+      "title": "GitHub",
+      "targetWidth": 40,
+      "targetHeight": 40,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "About",
+      "href": "/about",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 35,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Team",
+      "href": "/team",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 32,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Contact",
+      "href": "/contact",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 45,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Careers",
+      "href": "/hiring",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 45,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Privacy",
+      "href": "/privacy",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 42,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Terms",
+      "href": "/terms",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 36,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Data deletion",
+      "href": "/data-deletion",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 78,
+      "targetHeight": 36,
+      "visible": true,
+      "disabled": false
+    }
+  ],
+  "potentialSmallTargets": [
+    {
+      "tag": "A",
+      "text": "Terms",
+      "href": "/terms",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 33,
+      "targetHeight": 15,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Privacy Policy",
+      "href": "/privacy",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 73,
+      "targetHeight": 15,
+      "visible": true,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Sign in",
+      "href": "/login",
+      "ariaLabel": null,
+      "title": null,
+      "targetWidth": 43,
+      "targetHeight": 18,
+      "visible": true,
+      "disabled": false
+    }
+  ],
+  "note": "Potentially small targets require manual verification of spacing, overlap, and ease of tapping."
+}
