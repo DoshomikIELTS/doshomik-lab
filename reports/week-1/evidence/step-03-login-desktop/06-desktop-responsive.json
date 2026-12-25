@@ -1,0 +1,23 @@
+[
+  {
+    "width": 1280,
+    "height": 800,
+    "viewportWidth": 1280,
+    "documentWidth": 1280,
+    "horizontalOverflow": false
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "viewportWidth": 1440,
+    "documentWidth": 1440,
+    "horizontalOverflow": false
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "viewportWidth": 1920,
+    "documentWidth": 1920,
+    "horizontalOverflow": false
+  }
+]

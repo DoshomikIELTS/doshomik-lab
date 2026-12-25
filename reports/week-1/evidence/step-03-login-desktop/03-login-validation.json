@@ -1,0 +1,14 @@
+{
+  "forms": 0,
+  "inputs": [
+    {
+      "type": "search",
+      "name": "",
+      "required": false,
+      "placeholder": "Search lessons, vocabulary, mock tests…",
+      "validWhenEmpty": true,
+      "valueMissing": false
+    }
+  ],
+  "note": "Native validation inspection only; no credentials submitted."
+}

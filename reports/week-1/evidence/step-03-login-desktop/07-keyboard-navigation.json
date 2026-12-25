@@ -1,0 +1,602 @@
+[
+  {
+    "tab": 1,
+    "focused": {
+      "tag": "A",
+      "text": "দশমিক.\nIELTS",
+      "ariaLabel": "Doshomik IELTS home",
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 2,
+    "focused": {
+      "tag": "A",
+      "text": "Home",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 3,
+    "focused": {
+      "tag": "A",
+      "text": "Fundamentals",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 4,
+    "focused": {
+      "tag": "A",
+      "text": "Skill Academy",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 5,
+    "focused": {
+      "tag": "A",
+      "text": "Mock Tests",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 6,
+    "focused": {
+      "tag": "A",
+      "text": "Community",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 7,
+    "focused": {
+      "tag": "A",
+      "text": "Careers",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 8,
+    "focused": {
+      "tag": "BUTTON",
+      "text": "",
+      "ariaLabel": "Search (Ctrl+K)",
+      "type": "button",
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 9,
+    "focused": {
+      "tag": "BUTTON",
+      "text": "",
+      "ariaLabel": "Toggle dark mode",
+      "type": "button",
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 10,
+    "focused": {
+      "tag": "A",
+      "text": "Sign In",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 11,
+    "focused": {
+      "tag": "BUTTON",
+      "text": "Sign in with Google",
+      "ariaLabel": null,
+      "type": "button",
+      "outlineStyle": "auto",
+      "outlineWidth": "3px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 12,
+    "focused": {
+      "tag": "INPUT",
+      "text": "",
+      "ariaLabel": null,
+      "type": "email",
+      "outlineStyle": "none",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 13,
+    "focused": {
+      "tag": "A",
+      "text": "Sign up",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 14,
+    "focused": {
+      "tag": "A",
+      "text": "Doshomik.\nIELTS",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 15,
+    "focused": {
+      "tag": "A",
+      "text": "",
+      "ariaLabel": "Doshomik Lab on GitHub (opens in a new tab)",
+      "type": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 16,
+    "focused": {
+      "tag": "A",
+      "text": "",
+      "ariaLabel": "Doshomik IELTS on Discord (opens in a new tab)",
+      "type": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 17,
+    "focused": {
+      "tag": "A",
+      "text": "About",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 18,
+    "focused": {
+      "tag": "A",
+      "text": "Team",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 19,
+    "focused": {
+      "tag": "A",
+      "text": "Contact",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 20,
+    "focused": {
+      "tag": "A",
+      "text": "Careers",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 21,
+    "focused": {
+      "tag": "A",
+      "text": "Privacy",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 22,
+    "focused": {
+      "tag": "A",
+      "text": "Terms",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 23,
+    "focused": {
+      "tag": "A",
+      "text": "Data deletion",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 24,
+    "focused": {
+      "tag": "BODY",
+      "text": "দশমিক.\nIELTS\nHome\nFundamentals\nSkill Academy\nMock Tests\nCommunity\nCareers\nSign I",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 25,
+    "focused": {
+      "tag": "A",
+      "text": "দশমিক.\nIELTS",
+      "ariaLabel": "Doshomik IELTS home",
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 26,
+    "focused": {
+      "tag": "A",
+      "text": "Home",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 27,
+    "focused": {
+      "tag": "A",
+      "text": "Fundamentals",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 28,
+    "focused": {
+      "tag": "A",
+      "text": "Skill Academy",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 29,
+    "focused": {
+      "tag": "A",
+      "text": "Mock Tests",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 30,
+    "focused": {
+      "tag": "A",
+      "text": "Community",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 31,
+    "focused": {
+      "tag": "A",
+      "text": "Careers",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 32,
+    "focused": {
+      "tag": "BUTTON",
+      "text": "",
+      "ariaLabel": "Search (Ctrl+K)",
+      "type": "button",
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 33,
+    "focused": {
+      "tag": "BUTTON",
+      "text": "",
+      "ariaLabel": "Toggle dark mode",
+      "type": "button",
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 34,
+    "focused": {
+      "tag": "A",
+      "text": "Sign In",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 35,
+    "focused": {
+      "tag": "BUTTON",
+      "text": "Sign in with Google",
+      "ariaLabel": null,
+      "type": "button",
+      "outlineStyle": "auto",
+      "outlineWidth": "3px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 36,
+    "focused": {
+      "tag": "INPUT",
+      "text": "",
+      "ariaLabel": null,
+      "type": "email",
+      "outlineStyle": "none",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 37,
+    "focused": {
+      "tag": "A",
+      "text": "Sign up",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 38,
+    "focused": {
+      "tag": "A",
+      "text": "Doshomik.\nIELTS",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 39,
+    "focused": {
+      "tag": "A",
+      "text": "",
+      "ariaLabel": "Doshomik Lab on GitHub (opens in a new tab)",
+      "type": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 40,
+    "focused": {
+      "tag": "A",
+      "text": "",
+      "ariaLabel": "Doshomik IELTS on Discord (opens in a new tab)",
+      "type": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 41,
+    "focused": {
+      "tag": "A",
+      "text": "About",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 42,
+    "focused": {
+      "tag": "A",
+      "text": "Team",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 43,
+    "focused": {
+      "tag": "A",
+      "text": "Contact",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 44,
+    "focused": {
+      "tag": "A",
+      "text": "Careers",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 45,
+    "focused": {
+      "tag": "A",
+      "text": "Privacy",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 46,
+    "focused": {
+      "tag": "A",
+      "text": "Terms",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 47,
+    "focused": {
+      "tag": "A",
+      "text": "Data deletion",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 48,
+    "focused": {
+      "tag": "BODY",
+      "text": "দশমিক.\nIELTS\nHome\nFundamentals\nSkill Academy\nMock Tests\nCommunity\nCareers\nSign I",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 49,
+    "focused": {
+      "tag": "A",
+      "text": "দশমিক.\nIELTS",
+      "ariaLabel": "Doshomik IELTS home",
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  },
+  {
+    "tab": 50,
+    "focused": {
+      "tag": "A",
+      "text": "Home",
+      "ariaLabel": null,
+      "type": null,
+      "outlineStyle": "auto",
+      "outlineWidth": "1px",
+      "visible": true
+    }
+  }
+]

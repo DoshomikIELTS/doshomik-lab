@@ -1,0 +1,165 @@
+{
+  "url": "https://doshomikielts.com/login",
+  "headings": [],
+  "visibleControls": [
+    {
+      "tag": "A",
+      "text": "দশমিক.\nIELTS",
+      "type": null,
+      "href": "/",
+      "ariaLabel": "Doshomik IELTS home",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Home",
+      "type": null,
+      "href": "/",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Fundamentals",
+      "type": null,
+      "href": "/fundamentals",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Skill Academy",
+      "type": null,
+      "href": "/skill-academy",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Mock Tests",
+      "type": null,
+      "href": "/mock-tests",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Community",
+      "type": null,
+      "href": "/community",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Careers",
+      "type": null,
+      "href": "/hiring",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "href": null,
+      "ariaLabel": "Search (Ctrl+K)",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "type": "button",
+      "href": null,
+      "ariaLabel": "Toggle dark mode",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Sign In",
+      "type": null,
+      "href": "/login",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Doshomik.\nIELTS",
+      "type": null,
+      "href": "/",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "type": null,
+      "href": "https://github.com/DoshomikIELTS/doshomik-lab",
+      "ariaLabel": "Doshomik Lab on GitHub (opens in a new tab)",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "About",
+      "type": null,
+      "href": "/about",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Team",
+      "type": null,
+      "href": "/team",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Contact",
+      "type": null,
+      "href": "/contact",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Careers",
+      "type": null,
+      "href": "/hiring",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Privacy",
+      "type": null,
+      "href": "/privacy",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Terms",
+      "type": null,
+      "href": "/terms",
+      "ariaLabel": null,
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "text": "Data deletion",
+      "type": null,
+      "href": "/data-deletion",
+      "ariaLabel": null,
+      "disabled": false
+    }
+  ],
+  "formsFound": 0,
+  "inputsFound": [
+    {
+      "type": "search",
+      "placeholder": "Search lessons, vocabulary, mock tests…"
+    }
+  ]
+}

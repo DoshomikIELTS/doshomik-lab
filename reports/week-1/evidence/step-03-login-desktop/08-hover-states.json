@@ -1,0 +1,287 @@
+[
+  {
+    "index": 1,
+    "text": "দশমিক.\nIELTS",
+    "before": {
+      "color": "rgb(13, 13, 13)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(13, 13, 13)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 2,
+    "text": "Home",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 3,
+    "text": "Fundamentals",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(100, 100, 100)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": true
+  },
+  {
+    "index": 4,
+    "text": "Skill Academy",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(100, 100, 100)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": true
+  },
+  {
+    "index": 5,
+    "text": "Mock Tests",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 6,
+    "text": "Community",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(100, 100, 100)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": true
+  },
+  {
+    "index": 7,
+    "text": "Careers",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 8,
+    "text": "",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 9,
+    "text": "",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 10,
+    "text": "Sign In",
+    "before": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(12, 12, 12)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(12, 12, 12)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 11,
+    "text": "Sign in with Google",
+    "before": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(43, 171, 90)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(43, 171, 90)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 12,
+    "text": "Facebook\nCOMING SOON",
+    "before": {
+      "color": "oklch(0.708 0 0)",
+      "background": "oklch(0.205 0 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "oklch(0.708 0 0)",
+      "background": "oklch(0.205 0 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 13,
+    "text": "X\nCOMING SOON",
+    "before": {
+      "color": "oklch(0.708 0 0)",
+      "background": "oklch(0.205 0 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "oklch(0.708 0 0)",
+      "background": "oklch(0.205 0 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 14,
+    "text": "Email me a sign-in link",
+    "before": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(13, 13, 13)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(13, 13, 13)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 15,
+    "text": "Sign up",
+    "before": {
+      "color": "rgb(13, 13, 13)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(13, 13, 13)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "underline"
+    },
+    "styleChanged": true
+  },
+  {
+    "index": 16,
+    "text": "Doshomik.\nIELTS",
+    "before": {
+      "color": "rgb(13, 13, 13)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(13, 13, 13)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 17,
+    "text": "",
+    "before": {
+      "color": "rgb(12, 12, 12)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(12, 12, 12)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 18,
+    "text": "",
+    "before": {
+      "color": "rgb(12, 12, 12)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(12, 12, 12)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "styleChanged": false
+  },
+  {
+    "index": 19,
+    "text": "About",
+    "before": {
+      "color": "rgb(107, 107, 107)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "none"
+    },
+    "after": {
+      "color": "rgb(104, 104, 104)",
+      "background": "rgba(0, 0, 0, 0)",
+      "decoration": "underline"
+    },
+    "styleChanged": true
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "errors": [],
+  "controls": [
+    {
+      "tag": "A",
+      "label": "Doshomik IELTS home",
+      "text": "দশমিক.\nIELTS",
+      "width": 68,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Home",
+      "width": 38,
+      "height": 18,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Fundamentals",
+      "width": 90,
+      "height": 18,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Skill Academy",
+      "width": 88,
+      "height": 18,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Mock Tests",
+      "width": 70,
+      "height": 18,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Community",
+      "width": 72,
+      "height": 18,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Careers",
+      "width": 49,
+      "height": 18,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "label": "Search (Ctrl+K)",
+      "text": "",
+      "width": 34,
+      "height": 34,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "label": "Toggle dark mode",
+      "text": "",
+      "width": 34,
+      "height": 34,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Sign In",
+      "width": 83,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "BUTTON",
+      "label": "Menu",
+      "text": "",
+      "width": 0,
+      "height": 0,
+      "visible": false
+    },
+    {
+      "tag": "INPUT",
+      "label": "Search lessons, vocabulary sets and mock tests",
+      "text": "",
+      "width": 0,
+      "height": 0,
+      "visible": false
+    },
+    {
+      "tag": "BUTTON",
+      "label": null,
+      "text": "Esc",
+      "width": 0,
+      "height": 0,
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Doshomik.\nIELTS",
+      "width": 102,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": "Doshomik Lab on GitHub (opens in a new tab)",
+      "text": "",
+      "width": 44,
+      "height": 44,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "About",
+      "width": 35,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Team",
+      "width": 32,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Contact",
+      "width": 45,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Careers",
+      "width": 45,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Privacy",
+      "width": 42,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Terms",
+      "width": 36,
+      "height": 36,
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "label": null,
+      "text": "Data deletion",
+      "width": 78,
+      "height": 36,
+      "visible": true
+    }
+  ]
+}

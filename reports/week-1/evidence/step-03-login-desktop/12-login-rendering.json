@@ -1,0 +1,108 @@
+[
+  {
+    "delay": 0,
+    "url": "https://doshomikielts.com/login",
+    "bodyText": "দশমিক.\nIELTS\nHome\nFundamentals\nSkill Academy\nMock Tests\nCommunity\nCareers\nSign In\nDoshomik.\nIELTS\n\n© 2026 Doshomik IELTS. All rights reserved.\n\nAbout\nTeam\nContact\nCareers\nPrivacy\nTerms\nData deletion",
+    "forms": 0,
+    "inputs": [
+      {
+        "type": "search",
+        "placeholder": "Search lessons, vocabulary, mock tests…"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "ariaLabel": "Search (Ctrl+K)"
+      },
+      {
+        "text": "",
+        "ariaLabel": "Toggle dark mode"
+      }
+    ]
+  },
+  {
+    "delay": 2000,
+    "url": "https://doshomikielts.com/login",
+    "bodyText": "দশমিক.\nIELTS\nHome\nFundamentals\nSkill Academy\nMock Tests\nCommunity\nCareers\nSign In\nWelcome back\n\nSign in to continue your IELTS journey.\n\nSign in with Google\nFacebook\nCOMING SOON\nX\nCOMING SOON\nOR\nEmail a sign-in link\nEmail me a sign-in link\n\nDon’t have an account? Sign up\n\nDoshomik.\nIELTS\n\n© 2026 Doshomik IELTS. All rights reserved.\n\nAbout\nTeam\nContact\nCareers\nPrivacy\nTerms\nData deletion",
+    "forms": 1,
+    "inputs": [
+      {
+        "type": "search",
+        "placeholder": "Search lessons, vocabulary, mock tests…"
+      },
+      {
+        "type": "email",
+        "placeholder": "you@example.com"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "ariaLabel": "Search (Ctrl+K)"
+      },
+      {
+        "text": "",
+        "ariaLabel": "Toggle dark mode"
+      },
+      {
+        "text": "Sign in with Google",
+        "ariaLabel": null
+      },
+      {
+        "text": "Facebook\nCOMING SOON",
+        "ariaLabel": null
+      },
+      {
+        "text": "X\nCOMING SOON",
+        "ariaLabel": null
+      },
+      {
+        "text": "Email me a sign-in link",
+        "ariaLabel": null
+      }
+    ]
+  },
+  {
+    "delay": 5000,
+    "url": "https://doshomikielts.com/login",
+    "bodyText": "দশমিক.\nIELTS\nHome\nFundamentals\nSkill Academy\nMock Tests\nCommunity\nCareers\nSign In\nWelcome back\n\nSign in to continue your IELTS journey.\n\nSign in with Google\nFacebook\nCOMING SOON\nX\nCOMING SOON\nOR\nEmail a sign-in link\nEmail me a sign-in link\n\nDon’t have an account? Sign up\n\nDoshomik.\nIELTS\n\n© 2026 Doshomik IELTS. All rights reserved.\n\nAbout\nTeam\nContact\nCareers\nPrivacy\nTerms\nData deletion",
+    "forms": 1,
+    "inputs": [
+      {
+        "type": "search",
+        "placeholder": "Search lessons, vocabulary, mock tests…"
+      },
+      {
+        "type": "email",
+        "placeholder": "you@example.com"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "ariaLabel": "Search (Ctrl+K)"
+      },
+      {
+        "text": "",
+        "ariaLabel": "Toggle dark mode"
+      },
+      {
+        "text": "Sign in with Google",
+        "ariaLabel": null
+      },
+      {
+        "text": "Facebook\nCOMING SOON",
+        "ariaLabel": null
+      },
+      {
+        "text": "X\nCOMING SOON",
+        "ariaLabel": null
+      },
+      {
+        "text": "Email me a sign-in link",
+        "ariaLabel": null
+      }
+    ]
+  }
+]

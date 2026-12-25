@@ -1,0 +1,32 @@
+[
+  {
+    "viewport": 1920,
+    "documentWidth": 1920,
+    "overflow": false
+  },
+  {
+    "viewport": 1600,
+    "documentWidth": 1600,
+    "overflow": false
+  },
+  {
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "overflow": false
+  },
+  {
+    "viewport": 1280,
+    "documentWidth": 1280,
+    "overflow": false
+  },
+  {
+    "viewport": 1100,
+    "documentWidth": 1100,
+    "overflow": false
+  },
+  {
+    "viewport": 900,
+    "documentWidth": 900,
+    "overflow": false
+  }
+]
