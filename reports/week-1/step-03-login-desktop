@@ -1,307 +1,164 @@
-# Audit 1 – Phase 1, Week 1
-## Step 3/10: Login & Password Recovery (Desktop)
+# Step 3/10: Login & Password Recovery (Desktop)
 
+**Audit:** Audit 1, Phase 1, Week 1  
 **Issue:** #19  
+**Area:** Login & Password Recovery  
+**Viewport:** Desktop  
 **Website:** https://doshomikielts.com  
 **Paths:** `/login`, `/forgot-password`, `/reset-password`  
 **Testing Tool:** Playwright  
-**Viewport:** Desktop  
-**Resolutions Tested:** 1280 × 800, 1440 × 900, 1920 × 1080  
-**Audit Status:** Partially Complete
+**Status:** Partially Complete
 
 ---
 
-## 1. Objective
+## 1. Overview
 
-Evaluate the Login & Password Recovery experience on Desktop from a learner's perspective.
+This folder contains automated testing evidence for the Doshomik IELTS Login & Password Recovery Desktop audit.
 
-The audit focuses on authentication options, navigation, responsiveness, keyboard accessibility, hover interactions, and potential usability issues.
+The audit investigates:
+
+- Login functionality
+- Authentication methods
+- Password recovery navigation
+- Desktop responsiveness
+- Keyboard accessibility
+- Hover states
+- Browser resizing
+- Console errors
+- UI/UX consistency
 
 ---
 
-## 2. Testing Performed
+## 2. Automated Testing Summary
 
-Twelve Playwright tests were executed successfully.
+**Total Tests:** 12  
+**Passed:** 12  
+**Failed:** 0
 
-### Login Page Inspection
+### Findings
 
-- Login page loaded successfully.
-- Initial inspection identified 22 interactive elements.
-- Login-specific controls appeared after the initial page content.
-- Google authentication was available.
-- Passwordless email sign-in was available.
+- Google sign-in and passwordless email sign-in options were identified.
 - Facebook and X authentication options were marked "COMING SOON".
+- No conventional password field was detected after the login interface rendered.
+- `/forgot-password` redirected to `/login`.
+- `/reset-password` redirected to `/login`.
+- No horizontal overflow was detected at 1280px, 1440px, or 1920px.
+- Additional browser resizing checks found no horizontal overflow.
+- 50 keyboard Tab presses were recorded.
+- 19 interactive elements were inspected for hover behavior.
+- No JavaScript console or page errors were recorded.
 
-**Result:** Login interface inspected successfully.
+**Confirmed reproducible bugs:** None from the available automated evidence.
 
-### Authentication Methods
+---
 
-The login page provides two available sign-in methods:
+## 3. Screenshot Evidence
 
-1. Sign in with Google.
-2. Email a sign-in link.
+### Login Page
 
-The email sign-in interface includes:
-- Email input field.
-- Email me a sign-in link button.
+![Login Page](01-login-page.png)
 
-No conventional password field was identified.
+### Login Form Investigation
 
-**Result:** Authentication methods identified. Successful login not verified.
+![Login Validation](03-login-validation.png)
 
-### Password Recovery
+### Forgot Password
 
-Direct navigation to password-recovery routes produced:
+![Forgot Password](04-forgot-password.png)
 
-| Requested Path | Actual Destination |
+### Reset Password
+
+![Reset Password](05-reset-password.png)
+
+### Desktop Layout: 1280px
+
+![Desktop 1280px](06-desktop-1280.png)
+
+### Desktop Layout: 1440px
+
+![Desktop 1440px](06-desktop-1440.png)
+
+### Desktop Layout: 1920px
+
+![Desktop 1920px](06-desktop-1920.png)
+
+### Login Methods
+
+![Login Methods](11-login-method.png)
+
+### Login Content Rendering
+
+![Login Rendering](12-login-rendering.png)
+
+---
+
+## 4. Playwright JSON Evidence
+
+| Test | Evidence |
 |---|---|
-| `/forgot-password` | `/login` |
-| `/reset-password` | `/login` |
-
-These redirects may be consistent with the passwordless authentication approach.
-
-**Result:** Redirect behavior observed. No confirmed bug.
-
-### Desktop Responsiveness
-
-| Viewport Width | Document Width | Horizontal Overflow |
-|---|---|---|
-| 1280px | 1280px | No |
-| 1440px | 1440px | No |
-| 1920px | 1920px | No |
-
-Additional resizing checks were performed at:
-
-- 900px
-- 1100px
-- 1280px
-- 1440px
-- 1600px
-- 1920px
-
-No horizontal overflow was detected at these widths.
-
-**Result:** PASS for horizontal overflow.
-
-### Keyboard Navigation
-
-- 50 Tab presses were recorded.
-- Keyboard focus information was collected.
-- Results were saved as JSON evidence.
-
-**Result:** Keyboard navigation exercised. Focus visibility and logical order require further review.
-
-### Hover States
-
-- 19 interactive elements were inspected.
-- Hover-state information was recorded.
-
-**Result:** Hover testing executed. Visual feedback requires further review.
-
-### Console Errors
-
-- JavaScript console/page errors detected: 0.
-
-**Result:** PASS.
+| Login page inspection | [01-login-inspection.json](01-login-inspection.json) |
+| Interactive elements | [02-interactive-elements.json](02-interactive-elements.json) |
+| Form validation investigation | [03-login-validation.json](03-login-validation.json) |
+| Forgot password | [04-forgot-password.json](04-forgot-password.json) |
+| Reset password | [05-reset-password.json](05-reset-password.json) |
+| Desktop responsiveness | [06-desktop-responsive.json](06-desktop-responsive.json) |
+| Keyboard navigation | [07-keyboard-navigation.json](07-keyboard-navigation.json) |
+| Hover states | [08-hover-states.json](08-hover-states.json) |
+| Browser resizing | [09-browser-resize.json](09-browser-resize.json) |
+| Console and accessibility | [10-console-accessibility.json](10-console-accessibility.json) |
+| Login method investigation | [11-login-method.json](11-login-method.json) |
+| Login rendering | [12-login-rendering.json](12-login-rendering.json) |
 
 ---
 
-## 3. UI/UX Assessment
+## 5. Responsive Testing
 
-### Strengths
+| Viewport | Horizontal Overflow |
+|---|---|
+| 1280 × 800 | None detected |
+| 1440 × 900 | None detected |
+| 1920 × 1080 | None detected |
 
-- Google and email-link authentication methods are available.
-- Unavailable social authentication methods are clearly marked.
-- The login page provides alternatives to conventional password-based authentication.
-- No horizontal overflow was detected at the tested desktop widths.
+Additional widths tested:
 
-### UX Observation 1: Passwordless Authentication
+900px, 1100px, 1280px, 1440px, 1600px, and 1920px.
 
-The login page uses Google authentication and email sign-in links instead of a conventional email/password form.
-
-First-time learners expecting a password field may initially find this unfamiliar.
-
-**Classification:** UX observation, not a functional bug.
-
-### UX Observation 2: Password Recovery Redirects
-
-Direct access to `/forgot-password` and `/reset-password` redirects to `/login`.
-
-This behavior may be intentional because the observed login interface does not use a conventional password field.
-
-**Classification:** Expected-behavior candidate requiring confirmation.
-
-### UX Observation 3: Login Content Rendering
-
-The initial automated inspection did not detect authentication controls.
-
-A subsequent rendering test confirmed that the login interface appeared after the initial page content.
-
-This explains why the earlier tests did not detect the login form.
-
-**Classification:** Test-timing observation, not a confirmed defect.
+No horizontal overflow was detected.
 
 ---
 
-## 4. Functional Findings
+## 6. UI/UX Observations
 
-### Passed Checks
+### Passwordless Authentication
 
-- Login page availability.
-- Interactive-element inventory.
-- Authentication-method identification.
-- Login interface rendering investigation.
-- Password-recovery route inspection.
-- Desktop horizontal-overflow testing.
-- Browser resizing checks.
-- Keyboard navigation recording.
-- Hover-state inspection.
-- Console error monitoring.
+The login page offers Google sign-in and email sign-in links instead of conventional password-based authentication.
 
-### Checks Requiring Further Verification
+This may initially be unfamiliar to learners expecting an email/password form.
 
-- Successful Google authentication.
-- Email sign-in link submission and delivery.
-- Invalid email validation.
-- Authentication failure feedback.
-- Keyboard focus visibility.
-- Logical Tab order.
-- Hover feedback consistency.
-- Visual layout inspection.
-- Comparison with Mobile Issue #18.
+### Password Recovery Redirects
+
+Direct navigation to `/forgot-password` and `/reset-password` redirects to `/login`.
+
+These redirects may be expected because the observed login interface uses passwordless authentication.
+
+### Login Interface Rendering
+
+The login interface appeared after the initial page content during automated testing.
+
+A later rendering check confirmed that the authentication controls became available.
+
+This was not established as a functional defect.
 
 ---
 
-## 5. Bugs Found
+## 7. Testing Limitations
 
-No confirmed reproducible functional bugs were identified from the available automated evidence.
+The following checks remain unverified behavior, keyboard navigation, hover inspection, and console monitoring.
 
-The password-recovery redirects and delayed authentication-interface rendering were investigated but were not established as defects.
+No horizontal overflow or JavaScript console errors were detected during the completed checks.
 
-No bug report was created.
+No reproducible functional bugs were confirmed.
 
----
+**Audit Status:** Partially Complete.
 
-## 6. Product Improvements
-
-### Improvement 1: Clearer Sign-In Instructions
-
-Consider adding a brief explanation that users can sign in using Google or an email sign-in link without entering a password.
-
-**Benefit:** Helps first-time learners understand the authentication process.
-
-### Improvement 2: Password Recovery Guidance
-
-Consider providing clear guidance when users access password-recovery URLs.
-
-**Benefit:** Helps users understand the available sign-in methods and reduces confusion.
-
----
-
-## 7. Cross-Device Notes
-
-### Desktop Findings
-
-- Google and email-link authentication methods identified.
-- Login interface rendered after initial page content.
-- Password-recovery routes redirected to `/login`.
-- No horizontal overflow at tested desktop widths.
-- No JavaScript console errors detected.
-
-### Mobile Comparison
-
-Corresponding issue: #18.
-
-Mobile comparison results were not available for this report.
-
-**Confirmed Desktop-only bugs:** None.
-
-**Confirmed shared bugs:** None.
-
----
-
-## 8. Review Questions
-
-### Q1. What is the one thing most likely to confuse a first-time learner on Desktop specifically?
-
-The absence of a conventional password field may initially confuse learners who expect traditional email/password authentication.
-
-The website instead provides Google sign-in and passwordless email sign-in links.
-
-Clearer instructions could make these options easier to understand.
-
-### Q2. If no bugs were found, what was actually tested?
-
-Twelve Playwright tests were executed:
-
-1. Login page inspection.
-2. Interactive-element inventory.
-3. Login form investigation.
-4. Forgot-password route.
-5. Reset-password route.
-6. Desktop responsive layout.
-7. Keyboard navigation.
-8. Hover states.
-9. Browser resizing.
-10. Console errors and accessibility inventory.
-11. Login method investigation.
-12. Login content rendering.
-
-No reproducible functional defects were confirmed from the checks completed.
-
----
-
-## 9. Evidence
-
-**Evidence Folder:** `evidence/step-03-login-desktop/`
-
-### Screenshot Evidence
-
-- `01-login-page.png`
-- `03-login-validation.png`
-- `04-forgot-password.png`
-- `05-reset-password.png`
-- `06-desktop-1280.png`
-- `06-desktop-1440.png`
-- `06-desktop-1920.png`
-- `11-login-method.png`
-- `12-login-rendering.png`
-
-### Playwright JSON Evidence
-
-- `01-login-inspection.json`
-- `02-interactive-elements.json`
-- `03-login-validation.json`
-- `04-forgot-password.json`
-- `05-reset-password.json`
-- `06-desktop-responsive.json`
-- `07-keyboard-navigation.json`
-- `08-hover-states.json`
-- `09-browser-resize.json`
-- `10-console-accessibility.json`
-- `11-login-method.json`
-- `12-login-rendering.json`
-
-### Automated Test Summary
-
-- Tests executed: 12
-- Tests passed: 12
-- Tests failed: 0
-
----
-
-## 10. Conclusion
-
-The Login & Password Recovery Desktop audit examined the available authentication methods, password-recovery routes, responsive layout, keyboard navigation, hover interactions, and login-interface rendering.
-
-The login page provides Google authentication and passwordless email sign-in links. Facebook and X authentication options are marked as upcoming features.
-
-Responsive testing confirmed no horizontal overflow at 1280px, 1440px, and 1920px, including additional resizing checks.
-
-No JavaScript console or page errors were recorded.
-
-No reproducible functional defects were confirmed from the available automated evidence.
-
-The full authentication journey, email-link delivery, keyboard focus visibility, and mobile comparison remain unverified.
-
-**Final Audit Status: Partially Complete.**
+The remaining authentication and usability checks must be verified before marking Issue #19 complete.
